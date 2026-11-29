@@ -50,7 +50,7 @@ def parse_feed(xml_text: str, outlets: dict[str, int]) -> list[dict]:
             "id": article_id(raw_title),
             "title": title,
             "link": item.findtext("link", "").strip(),
-            "outlet": (src.text or domain).strip(),
+            "outlet": re.sub(r"\.com$", "", (src.text or domain).strip()),
             "domain": domain,
             "tier": outlets[domain],
             "published": published.strftime("%Y-%m-%dT%H:%M:%SZ"),

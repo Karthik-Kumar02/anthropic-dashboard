@@ -34,6 +34,11 @@ def test_drops_unlisted_outlet_and_maps_www_to_tier_1():
     assert len(a["id"]) == 12
 
 
+def test_outlet_label_drops_dot_com():
+    xml = JUNK.replace('<source url="https://www.wsj.com">WSJ</source>', '<source url="https://www.bloomberg.com">Bloomberg.com</source>')
+    assert parse_feed(xml, OUTLETS)[0]["outlet"] == "Bloomberg"
+
+
 def test_query_url():
     u = unquote(build_query_url(["wsj.com", "ft.com"], days=2))
     assert "Anthropic (site:wsj.com OR site:ft.com) when:2d" in u

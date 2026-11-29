@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ANT morning sheet</title>
+  <meta name="description" content="A morning read on Anthropic (Nasdaq: ANT) after its IPO: last close against the $83 issue price, a sourced brief, finance news and milestones.">
+  <meta name="theme-color" content="#eef2ee">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2312402f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='19' text-anchor='middle' fill='%23eef2ee'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#news">Skip to news</a>
+
+  <main>
+    <section class="cert" aria-labelledby="cert-title">
+      <svg class="guilloche-frame" aria-hidden="true" focusable="false"></svg>
+      <div class="cert-inner">
+        <header class="cert-head">
+          <h1 id="cert-title">Anthropic, PBC</h1>
+          <p class="cert-class">Class A common stock <span class="sep">·</span> Nasdaq: ANT</p>
+          <p class="serial" aria-label="Sheet number"><span data-serial>No. ANT</span></p>
+        </header>
+
+        <div class="face">
+          <div class="denomination">
+            <svg class="rosette" aria-hidden="true" focusable="false"></svg>
+            <p class="close-label" data-close-label>Last close</p>
+            <p class="close" data-close>$&thinsp;--</p>
+            <dl class="moves">
+              <div><dt>On the previous close</dt><dd data-move-prev>--</dd></div>
+              <div><dt>On the $83 issue price</dt><dd data-move-ipo>--</dd></div>
+            </dl>
+          </div>
+
+          <figure class="chart" aria-labelledby="chart-title">
+            <h2 id="chart-title" class="visually-hidden">Daily closes since the IPO</h2>
+            <div class="chart-plot" data-chart></div>
+            <table class="visually-hidden" data-chart-table>
+              <caption>ANT daily closes</caption>
+              <thead><tr><th scope="col">Date</th><th scope="col">Close</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </figure>
+        </div>
+
+        <section class="brief" aria-labelledby="brief-title">
+          <h2 id="brief-title">This morning</h2>
+          <ol class="brief-lines" data-brief></ol>
+          <p class="brief-empty" data-brief-empty hidden></p>
+        </section>
+
+        <p class="status" data-status role="status"></p>
+      </div>
+    </section>
+
+    <section class="milestones" aria-labelledby="ms-title">
+      <div class="wrap">
+        <h2 id="ms-title">Milestones</h2>
+        <p class="next" data-next></p>
+        <ol class="coupons" data-coupons></ol>
+      </div>
+    </section>
+
+    <section class="ledger" id="news" aria-labelledby="news-title" tabindex="-1">
+      <div class="wrap">
+        <div class="ledger-head">
+          <h2 id="news-title">News</h2>
+          <p class="ledger-count" data-count></p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter news" data-filters></div>
+        <div class="days" data-days aria-live="polite"></div>
+        <button class="more" type="button" data-more hidden>Show 50 more stories</button>
+        <p class="ledger-empty" data-ledger-empty hidden>No stories match this filter.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Headlines from Google News, limited to Bloomberg, WSJ, Reuters, FT, CNBC, Barron's, MarketWatch, Fortune, The Economist, Axios, The Information and The New York Times. Links open on the publisher's site, where paywalls apply. Prices from Yahoo Finance. Milestone dates marked "est." are estimates from the S-1/A lock-up terms. Not investment advice.</p>
+    </div>
+  </footer>
+</body>
+</html>

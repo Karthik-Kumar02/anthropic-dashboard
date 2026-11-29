@@ -3,3 +3,7 @@ __pycache__/
 .venv/
 .pytest_cache/
 .DS_Store
+.impeccable/config.local.json
+.impeccable/review/
+.impeccable/build/
+.taste-skill/
