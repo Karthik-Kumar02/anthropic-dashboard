@@ -1,9 +1,58 @@
 [
-  {"date": "2026-10-26", "title": "S-1 filed with the SEC", "status": "past", "estimated": false, "link": "", "origin": "seed"},
-  {"date": "2026-11-17", "title": "S-1/A Amendment 3 sets the range at $70 to $78", "status": "past", "estimated": false, "link": "", "origin": "seed"},
-  {"date": "2026-11-18", "title": "IPO priced at $83, above the range", "status": "past", "estimated": false, "link": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/", "origin": "seed"},
-  {"date": "2026-11-19", "title": "Trading starts on Nasdaq as ANT, opens at $111.50", "status": "past", "estimated": false, "link": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo", "origin": "seed"},
-  {"date": "2026-12-21", "title": "Due to join the Nasdaq-100", "status": "upcoming", "estimated": false, "link": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo", "origin": "seed"},
-  {"date": "2027-05-17", "title": "180-day lock-up ends for most holders", "status": "upcoming", "estimated": true, "link": "", "origin": "seed"},
-  {"date": "2027-11-18", "title": "365-day lock-up ends for co-founders and holders above 0.5%", "status": "upcoming", "estimated": true, "link": "", "origin": "seed"}
+  {
+    "date": "2026-10-26",
+    "title": "S-1 filed with the SEC",
+    "status": "past",
+    "estimated": false,
+    "link": "",
+    "origin": "seed"
+  },
+  {
+    "date": "2026-11-17",
+    "title": "S-1/A Amendment 3 sets the range at $70 to $78",
+    "status": "past",
+    "estimated": false,
+    "link": "",
+    "origin": "seed"
+  },
+  {
+    "date": "2026-11-18",
+    "title": "IPO priced at $83, above the range",
+    "status": "past",
+    "estimated": false,
+    "link": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
+    "origin": "seed"
+  },
+  {
+    "date": "2026-11-19",
+    "title": "Trading starts on Nasdaq as ANT, opens at $111.50",
+    "status": "past",
+    "estimated": false,
+    "link": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo",
+    "origin": "seed"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Due to join the Nasdaq-100",
+    "status": "upcoming",
+    "estimated": false,
+    "link": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo",
+    "origin": "seed"
+  },
+  {
+    "date": "2027-05-17",
+    "title": "180-day lock-up ends for most holders",
+    "status": "upcoming",
+    "estimated": true,
+    "link": "",
+    "origin": "seed"
+  },
+  {
+    "date": "2027-11-18",
+    "title": "365-day lock-up ends for co-founders and holders above 0.5%",
+    "status": "upcoming",
+    "estimated": true,
+    "link": "",
+    "origin": "seed"
+  }
 ]
