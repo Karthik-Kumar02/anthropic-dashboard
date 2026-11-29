@@ -17,11 +17,9 @@ from .store import _SUFFIX, article_id, normalise_title
 UA = "Mozilla/5.0 (compatible; anthropic-dashboard)"
 
 
-def build_query_url(domains: list[str], days: int | None = 2, after: str | None = None,
-                    before: str | None = None) -> str:
+def build_query_url(domains: list[str], days: int = 2) -> str:
     sites = " OR ".join(f"site:{d}" for d in domains)
-    window = f"after:{after}" + (f" before:{before}" if before else "") if after else f"when:{days}d"
-    q = quote(f"Anthropic ({sites}) {window}")
+    q = quote(f"Anthropic ({sites}) when:{days}d")
     return f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
 
 
@@ -64,9 +62,14 @@ def parse_feed(xml_text: str, outlets: dict[str, int]) -> list[dict]:
     return out
 
 
-def fetch(days: int | None = 2, after: str | None = None, before: str | None = None) -> list[dict]:
-    """Google caps a feed at 100 items, so backfill callers pass short after/before windows."""
+def fetch(days: int = 2, per_outlet: bool = False) -> list[dict]:
+    """Google caps each feed at 100 items and ignores after:/before:, so a backfill
+    (per_outlet=True) runs one query per outlet to get up to 100 from each."""
     outlets = load_outlets()
-    req = urllib.request.Request(build_query_url(list(outlets), days, after, before), headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return parse_feed(r.read().decode("utf-8"), outlets)
+    groups = [[d] for d in outlets] if per_outlet else [list(outlets)]
+    out = []
+    for g in groups:
+        req = urllib.request.Request(build_query_url(g, days), headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            out += parse_feed(r.read().decode("utf-8"), outlets)
+    return out

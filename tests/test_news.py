@@ -34,10 +34,6 @@ def test_drops_unlisted_outlet_and_maps_www_to_tier_1():
     assert len(a["id"]) == 12
 
 
-def test_query_url_rolling_and_backfill():
+def test_query_url():
     u = unquote(build_query_url(["wsj.com", "ft.com"], days=2))
-    assert "site:wsj.com OR site:ft.com" in u and "when:2d" in u
-    b = unquote(build_query_url(["wsj.com"], days=None, after="2026-11-18"))
-    assert "after:2026-11-18" in b and "when:" not in b
-    w = unquote(build_query_url(["wsj.com"], days=None, after="2026-11-18", before="2026-11-20"))
-    assert "after:2026-11-18 before:2026-11-20" in w
+    assert "Anthropic (site:wsj.com OR site:ft.com) when:2d" in u
