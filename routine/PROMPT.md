@@ -37,4 +37,5 @@ You screen finance news about Anthropic (Nasdaq: ANT, IPO price $83, first trade
 
 - Commit as `github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>`. Run `git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "chore: morning screen"`.
 - Do not add Co-Authored-By trailers or any Claude attribution to commits.
+- Run `git pull --rebase origin main` before you push.
 - Push directly to `main`. Do not open a pull request. Do not create another branch.

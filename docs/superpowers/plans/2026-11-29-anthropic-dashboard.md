@@ -248,3 +248,15 @@ Before writing, load the `impeccable` skill and the `taste-skill:design-taste-fr
 - [ ] **Step 4:** Ask Karthik to add the secret himself: `gh secret set ANTHROPIC_API_KEY --repo Karthik-Kumar02/anthropic-dashboard`. Wait for confirmation.
 - [ ] **Step 5:** Trigger `gh workflow run sweep.yml -f backfill=2026-11-18`, watch it with `gh run watch`, then open `https://karthik-kumar02.github.io/anthropic-dashboard/` in the browser pane and check every section has data.
 - [ ] **Step 6:** Report what is live, what failed, and the Haiku token usage from the run log.
+
+---
+
+## Changes made during the build (29 Nov 2026)
+
+- **Screener:** Karthik switched from API Haiku to a Claude Code cloud routine on his plan (no API billing). Task 4 became `sweep/screen.py` (validation) plus `sweep/apply.py` (applies `data/screen_result.json`), with instructions in `routine/PROMPT.md`. `sweep/run.py` queues new ids in `data/pending.json` instead of calling a model. No `anthropic` dependency and no API key secret.
+- **Links:** Google News links resolve only through JavaScript, so `resolve_link` was dropped and Google links are kept.
+- **Backfill:** Google ignores `after:`/`before:`, so a backfill runs one query per outlet over 14 days and keeps stories from 18 Nov 2026 on.
+- **Price backup:** Stooq serves a bot-check page, so Nasdaq's quote API replaced it.
+- **Sources files:** stories are filed by publication date (UTC) on every run, not only on backfill.
+- **Page:** default news filter "About Anthropic" (screened stories plus unscreened headlines naming Anthropic, Claude or Amodei).
+- **Attribution:** no Claude co-author lines anywhere; automated commits use the github-actions[bot] identity.
