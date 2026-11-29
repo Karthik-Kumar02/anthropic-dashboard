@@ -165,10 +165,22 @@
     const fresh = lines.length && meta.screen !== "pending" && meta.screen !== "failed";
     if (fresh) {
       $("[data-matters-title]").textContent = "What matters this morning";
+      const byLink = new Map(articles.map((a) => [a.link, a]));
+      const when = (a) => `${fDayShort.format(new Date(a.published))} ${fTime.format(new Date(a.published))}`;
       list.replaceChildren(...lines.slice(0, 5).map((l) => {
-        const li = el("li"), t = el("p", "t", l.text + " ");
-        (l.links || []).forEach((href, i) => t.append(link(href, `[${i + 1}]`, "src")));
-        li.append(t); return li;
+        const links = l.links || [], main = byLink.get(links[0]);
+        const li = el("li", main && isNew(main) ? "lit" : null), t = el("p", "t");
+        if (links[0]) t.append(link(links[0], l.text)); else t.textContent = l.text;
+        li.append(t);
+        const s = el("p", "s");
+        if (main) s.append(`${main.outlet} · ${when(main)}`);
+        links.slice(1).forEach((href, i) => {
+          const a = byLink.get(href);
+          s.append(s.childNodes.length ? " · also: " : "Also: ");
+          s.append(link(href, a ? a.outlet : `source ${i + 2}`, "also"));
+        });
+        if (s.childNodes.length) li.append(s);
+        return li;
       }));
       if (brief.date) { note.hidden = false; note.textContent = `Ranked by this morning's screening, ${calFmt(brief.date, { day: "numeric", month: "short" })}. Every line links to its source.`; }
       return;
