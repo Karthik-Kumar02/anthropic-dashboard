@@ -102,6 +102,7 @@ ol { padding: 0; list-style: none; }
 .plot .ipo { stroke: var(--ink); stroke-dasharray: 4 3; stroke-width: 1; }
 .plot .ipo-label { fill: var(--ink); font-weight: 650; }
 .plot .vol { fill: var(--mute); opacity: .38; }
+.plot .vol-label { paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }
 .plot .c-up { stroke: var(--up); fill: var(--paper); stroke-width: 1.5; }
 .plot .c-down { stroke: var(--down); fill: var(--down); stroke-width: 1.5; }
 .plot .bar { transform-box: fill-box; transform-origin: center; transition: opacity .2s; }
@@ -126,10 +127,9 @@ ol { padding: 0; list-style: none; }
 .lit { background: var(--lit); }
 
 /* Agate tables */
-.tables { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 3fr) minmax(0, 3fr); padding: 12px 0 8px; }
-.tables > section { padding: 0 18px; border-left: 1px solid var(--rule); min-width: 0; }
-.tables > section:first-child { padding-left: 0; border-left: 0; }
-.tables > section:last-child { padding-right: 0; }
+.tables { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); padding: 12px 0 8px; }
+.tables > section { padding-right: 20px; min-width: 0; }
+.side { padding-left: 20px; border-left: 1px solid var(--rule); min-width: 0; display: grid; align-content: start; gap: 26px; }
 .coverage { outline: none; }
 .agate { width: 100%; border-collapse: collapse; font-size: 13.5px; font-stretch: 80%; margin-top: 2px; }
 .agate th, .agate td { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
@@ -179,9 +179,6 @@ ol { padding: 0; list-style: none; }
 @media (max-width: 1180px) {
   .q-cells { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .q-cells div:nth-child(n + 5) { border-top: 1px solid var(--rule); }
-  .tables { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .tables > section:first-child { grid-column: 1 / -1; padding: 0 0 14px; }
-  .tables > section:nth-child(2) { padding-left: 0; border-left: 0; }
 }
 /* Tablet and phone */
 @media (max-width: 820px) {
@@ -193,7 +190,8 @@ ol { padding: 0; list-style: none; }
   .plot { min-height: 230px; }
   .matters { padding-left: 0; border-top: 1px solid var(--rule-strong); }
   .tables { grid-template-columns: 1fr; }
-  .tables > section, .tables > section:nth-child(2) { padding: 14px 0; border-left: 0; grid-column: auto; }
+  .tables > section { padding: 0 0 14px; }
+  .side { padding: 14px 0 0; border-left: 0; border-top: 1px solid var(--rule-strong); }
   .h-note { display: block; margin: 3px 0 0; }
 }
 @media (max-width: 560px) {

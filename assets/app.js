@@ -100,7 +100,7 @@
         g.append(svg("rect", { class: up ? "c-up" : "c-down", x: x - bw / 2, y: top, width: bw, height: Math.max(1.5, Y(Math.min(b.open, b.close)) - top) }));
         if (hasVol && b.volume) {
           const vh = (b.volume / vmax) * vb; g.append(svg("rect", { class: "vol", x: x - bw / 2, y: h - pb - vh, width: bw, height: vh }));
-          if (b.volume === vmax) { const vt = svg("text", { x, y: h - pb - vh - 4, "text-anchor": "middle" }); vt.textContent = "Vol " + vol(b.volume); g.append(vt); }
+          if (b.volume === vmax) { const vt = svg("text", { class: "vol-label", x, y: h - pb - vh - 4, "text-anchor": "middle" }); vt.textContent = "Vol " + vol(b.volume); g.append(vt); }
         }
         s.append(g);
         if (bars.length <= 12 || i % Math.ceil(bars.length / 8) === 0 || i === bars.length - 1) {
