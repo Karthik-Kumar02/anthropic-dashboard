@@ -16,15 +16,24 @@ def parse_yahoo(obj: dict) -> list[dict]:
     if not res:
         return []
     r = res[0]
-    closes = r["indicators"]["quote"][0]["close"]
-    return [{"date": datetime.fromtimestamp(ts, NY).strftime("%Y-%m-%d"), "close": round(c, 3)}
-            for ts, c in zip(r.get("timestamp", []), closes) if c is not None]
+    q = r["indicators"]["quote"][0]
+    out = []
+    for i, ts in enumerate(r.get("timestamp", [])):
+        bar = {k: q.get(k, [None] * (i + 1))[i] for k in ("open", "high", "low", "close", "volume")}
+        if bar["close"] is None:
+            continue
+        out.append({"date": datetime.fromtimestamp(ts, NY).strftime("%Y-%m-%d"),
+                    **{k: round(bar[k], 3) for k in ("open", "high", "low", "close") if bar[k] is not None},
+                    **({"volume": int(bar["volume"])} if bar["volume"] is not None else {})})
+    return out
 
 
 def parse_nasdaq(obj: dict) -> list[dict]:
     rows = (((obj.get("data") or {}).get("tradesTable") or {}).get("rows")) or []
+    num = lambda s: float(s.replace("$", "").replace(",", ""))
     out = [{"date": datetime.strptime(r["date"], "%m/%d/%Y").strftime("%Y-%m-%d"),
-            "close": float(r["close"].replace("$", "").replace(",", ""))} for r in rows]
+            "open": num(r["open"]), "high": num(r["high"]), "low": num(r["low"]),
+            "close": num(r["close"]), "volume": int(num(r["volume"]))} for r in rows]
     return sorted(out, key=lambda c: c["date"])
 
 
@@ -64,4 +73,6 @@ def build_price_doc(closes: list[dict], source: str) -> dict:
         "closes": closes,
         "last_close": closes[-1] if closes else None,
         "prev_close": closes[-2] if len(closes) > 1 else None,
+        "since_ipo": {"high": max(c.get("high", c["close"]) for c in closes),
+                      "low": min(c.get("low", c["close"]) for c in closes)} if closes else None,
     }

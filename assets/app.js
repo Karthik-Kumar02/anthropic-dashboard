@@ -115,6 +115,12 @@
     if (meta.news === "failed") warn("News could not be fetched this morning.");
   }
 
+  // Gridline step from 1, 2, 2.5 or 5 x 10^n so every label is an exact value.
+  function niceStep(raw) {
+    const p = 10 ** Math.floor(Math.log10(raw)), f = raw / p;
+    return p * (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10);
+  }
+
   /* ---------- Engraved price chart ---------- */
   function renderChart(price) {
     const host = $("[data-chart]");
@@ -126,19 +132,20 @@
     const draw = () => {
       const w = host.clientWidth, h = host.clientHeight, padL = 8, padR = 52, padT = 14, padB = 26;
       const vals = closes.map((c) => c.close).concat(IPO);
-      let lo = Math.min(...vals), hi = Math.max(...vals);
-      const span = hi - lo || 1; lo -= span * 0.12; hi += span * 0.12;
+      const rawLo = Math.min(...vals), rawHi = Math.max(...vals);
+      const step = niceStep((rawHi - rawLo || 1) / 4);
+      const lo = Math.floor(rawLo / step) * step - (rawLo % step === 0 ? step : 0);
+      const hi = Math.ceil(rawHi / step) * step + (rawHi % step === 0 ? step : 0);
       const X = (i) => padL + (i / (closes.length - 1)) * (w - padL - padR);
       const Y = (v) => padT + (1 - (v - lo) / (hi - lo)) * (h - padT - padB);
       const svg = svgEl("svg", { viewBox: `0 0 ${w} ${h}`, role: "img", "aria-label": `Line chart of ${closes.length} daily closes from ${dayLabel(closes[0].date)} to ${dayLabel(closes.at(-1).date)}, with the $83 issue price marked.` });
       const defs = svgEl("defs"), pat = svgEl("pattern", { id: "hatch", width: 5, height: 5, patternUnits: "userSpaceOnUse", patternTransform: "rotate(-35)" });
       pat.append(svgEl("line", { x1: 0, y1: 0, x2: 0, y2: 5, stroke: "#12402f", "stroke-width": 0.7, "stroke-opacity": 0.32 }));
       defs.append(pat); svg.append(defs);
-      const step = (hi - lo) / 4;
-      for (let i = 0; i <= 4; i++) {
-        const v = lo + step * i, y = Y(v);
+      for (let v = lo; v <= hi + step / 2; v += step) {
+        const y = Y(v);
         svg.append(svgEl("line", { class: "grid", x1: padL, x2: w - padR, y1: y, y2: y }));
-        const t = svgEl("text", { x: w - padR + 8, y: y + 4 }); t.textContent = "$" + v.toFixed(0); svg.append(t);
+        const t = svgEl("text", { x: w - padR + 8, y: y + 4 }); t.textContent = "$" + (step < 1 ? v.toFixed(2) : v.toFixed(0)); svg.append(t);
       }
       const pts = closes.map((c, i) => `${X(i).toFixed(1)},${Y(c.close).toFixed(1)}`);
       svg.append(svgEl("path", { class: "area", d: `M${X(0)},${Y(lo)} L${pts.join(" L")} L${X(closes.length - 1)},${Y(lo)} Z` }));
@@ -209,6 +216,11 @@
     if (next) {
       const days = Math.round((dateOnly(next.date) - dateOnly(today)) / 864e5);
       nextEl.replaceChildren("Next: ", el("strong", null, next.title), `, ${dayLabel(next.date)}, ${days === 0 ? "today" : `in ${days} day${days === 1 ? "" : "s"}`}${next.estimated ? " (estimated)" : ""}.`);
+      const nc = $("[data-next-coupon]");
+      nc.hidden = false;
+      nc.replaceChildren(el("span", "nc-date", new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }).format(dateOnly(next.date))),
+        el("span", "nc-title", next.title + (next.estimated ? " (est.)" : "")),
+        el("span", "nc-when", days === 0 ? "Today" : `In ${days} day${days === 1 ? "" : "s"}`));
     } else nextEl.textContent = "No upcoming milestones recorded.";
 
     $("[data-coupons]").replaceChildren(...items.map((m) => {
@@ -256,7 +268,9 @@
       { id: "new", label: "New since last visit", test: isNew },
       { id: "unscreened", label: "Unscreened", test: (a) => !a.screened },
       ...tagsPresent.map((t) => ({ id: t, label: TAG_LABEL[t], test: (a) => (a.tags || []).includes(t) })),
-    ].map((f) => ({ ...f, n: articles.filter(f.test).length })).filter((f) => f.id === "all" || f.n);
+    ].map((f) => ({ ...f, n: articles.filter(f.test).length }))
+      .filter((f) => f.id === "all" || (f.n && f.n !== articles.length)); // a chip equal to All filters nothing
+    const anyScreened = articles.some((a) => a.screened);
 
     // Until the routine screens them, unscreened stories show only when the headline names Anthropic.
     let active = filters[0].id, shown = PAGE;
@@ -277,7 +291,7 @@
       const f = filters.find((x) => x.id === active);
       const list = sorted.filter(f.test), page = list.slice(0, shown);
       const host = $("[data-days]"); host.replaceChildren();
-      let day = null, group = null;
+      let day = null, group = null, prevTier = null;
       const counts = {};
       list.forEach((a) => { const k = dayKey(a); counts[k] = (counts[k] || 0) + 1; });
       for (const a of page) {
@@ -286,9 +300,13 @@
           day = k;
           const sec = el("section", "day");
           const h = el("h3", "day-head", dayLabel(k)); h.append(el("span", null, `${counts[k]} ${counts[k] === 1 ? "story" : "stories"}`));
-          group = el("ol"); sec.append(h, group); host.append(sec);
+          const cols = el("div", "cols"); cols.setAttribute("aria-hidden", "true");
+          cols.append(el("span", null, "Time IST"), el("span", null, "Outlet"), el("span", null, "Headline"));
+          group = el("ol"); sec.append(h, cols, group); host.append(sec); prevTier = null;
         }
-        const li = el("li", "row" + (isNew(a) ? " is-new" : ""));
+        const brk = prevTier === 1 && a.tier !== 1; // Bloomberg and WSJ lead each day; mark where they end
+        prevTier = a.tier;
+        const li = el("li", "row" + (isNew(a) ? " is-new" : "") + (brk ? " tier-break" : ""));
         li.append(el("span", "row-time", fmtTime.format(new Date(a.published))));
         li.append(el("span", "row-outlet" + (a.tier === 1 ? " t1" : ""), a.outlet));
         const t = el("p", "row-title"), link = el("a", null, a.title); link.href = a.link; link.target = "_blank"; link.rel = "noopener";
@@ -297,7 +315,7 @@
         const tags = el("div", "row-tags");
         if (isNew(a)) tags.append(el("span", "mark new", "New"));
         (a.tags || []).forEach((tag) => tags.append(el("span", "mark", TAG_LABEL[tag] || tag)));
-        if (!a.screened) tags.append(el("span", "mark", "Unscreened"));
+        if (!a.screened && anyScreened) tags.append(el("span", "mark", "Unscreened"));
         if (tags.childElementCount) li.append(tags);
         group.append(li);
       }

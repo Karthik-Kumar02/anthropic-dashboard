@@ -64,8 +64,9 @@ ol { padding: 0; list-style: none; }
   width: var(--wrap);
   margin: clamp(12px, 3vw, 32px) auto 0;
   background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12' viewBox='0 0 48 12'%3E%3Cpath d='M0 6 Q6 0 12 6 T24 6 T36 6 T48 6' fill='none' stroke='%23c3d5ca' stroke-width='.6'/%3E%3Cpath d='M0 6 Q6 12 12 6 T24 6 T36 6 T48 6' fill='none' stroke='%23c3d5ca' stroke-width='.4' opacity='.7'/%3E%3C/svg%3E") 0 0 / 48px 12px,
     radial-gradient(120% 90% at 30% 20%, #f4f7f4 0%, transparent 60%),
-    var(--paper);
+    #f1f5f1;
   border: 1px solid var(--rule);
   box-shadow: 0 1px 2px rgba(18, 64, 47, .06), 0 18px 40px -24px rgba(18, 64, 47, .28);
 }
@@ -138,8 +139,8 @@ ol { padding: 0; list-style: none; }
 .brief { border-top: 1px solid var(--ink); padding-top: 20px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0 clamp(24px, 4vw, 56px); }
 .brief h2 { font: italic 500 clamp(1.5rem, 2.4vw, 2rem)/1.1 var(--serif); }
 .brief-lines { counter-reset: brief; display: grid; gap: 10px; }
-.brief-lines li { counter-increment: brief; display: grid; grid-template-columns: 2.2em 1fr; font-size: 1.05rem; line-height: 1.45; max-width: 70ch; }
-.brief-lines li::before { content: counter(brief, decimal-leading-zero); color: var(--red); font-weight: 600; letter-spacing: .06em; }
+.brief-lines li { font-size: 1.05rem; line-height: 1.45; max-width: 70ch; padding-left: 14px; position: relative; }
+.brief-lines li::before { content: ""; position: absolute; left: 0; top: .62em; width: 5px; height: 5px; background: var(--red); }
 .brief-lines a { font-size: .8rem; vertical-align: super; color: var(--ink-2); margin-left: 2px; text-decoration: none; padding: 2px; }
 .brief-lines a:hover { color: var(--red); }
 .brief-empty { color: var(--ink-2); max-width: 60ch; }
@@ -164,11 +165,11 @@ ol { padding: 0; list-style: none; }
 .coupon-title a { text-decoration-color: var(--rule); }
 .coupon-marks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
 .mark { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); border: 1px solid var(--rule); padding: 1px 6px; }
-.coupon.is-past { background: var(--paper-deep); }
+.coupon.is-past { background: var(--paper-deep); clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%); }
 .coupon.is-past .coupon-date, .coupon.is-past .coupon-title { color: var(--ink-2); }
 .coupon .stamp {
   color: var(--red); border: 1.5px solid var(--red);
-  font: 700 .7rem/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; padding: 4px 6px; opacity: .85;
+  font: 700 .7rem/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; padding: 4px 6px;
 }
 .coupon.is-next { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .coupon.is-next .coupon-year, .coupon.is-next .mark { color: #c9dbd1; border-color: #4f7464; }
@@ -203,6 +204,14 @@ ol { padding: 0; list-style: none; }
 .row:hover { background: var(--paper-deep); }
 .row.is-new { background: var(--red-wash); }
 .row-time { color: var(--ink-2); font-size: .88rem; padding-top: 2px; }
+.row-outlet, .row-title, .row-why, .row-tags { border-left: 1px solid var(--rule); padding-left: 14px; }
+.row.tier-break { border-top: 1px solid var(--ink-2); margin-top: 10px; }
+.cols {
+  display: grid; grid-template-columns: 4.5rem 9.5rem minmax(0, 1fr); gap: 0 18px; padding: 8px 8px 6px;
+  border-bottom: 1px solid var(--rule); color: var(--ink-2); font: 600 .7rem/1 var(--sans); letter-spacing: .14em; text-transform: uppercase;
+}
+.cols span + span { border-left: 1px solid var(--rule); padding-left: 14px; }
+.next-coupon { display: none; }
 .row-outlet { font-size: .9rem; padding-top: 2px; color: var(--ink-2); }
 .row-outlet.t1 { color: var(--ink); font-weight: 650; }
 .row-title { font-size: 1.02rem; line-height: 1.4; font-weight: 500; text-wrap: pretty; }
@@ -240,6 +249,8 @@ ol { padding: 0; list-style: none; }
   .denomination { min-height: 0; padding-block: 8px; }
   .chart, .chart-plot { min-height: 240px; }
   .row { grid-template-columns: 4.2rem minmax(0, 1fr); }
+  .cols { display: none; }
+  .row-outlet, .row-title, .row-why, .row-tags { border-left: 0; padding-left: 0; }
   .row-outlet { grid-column: 2; grid-row: 1; padding-top: 0; }
   .row-time { grid-row: 1; }
   .row-title, .row-why, .row-tags { grid-column: 1 / -1; }
@@ -256,4 +267,21 @@ ol { padding: 0; list-style: none; }
   .coupon.is-next { order: -1; padding: 24px 20px; margin-bottom: 12px; border: 0; }
   .coupon.is-next .coupon-date { font-size: 2.6rem; }
   .moves div { flex-direction: column; gap: 2px; }
+  .cert-inner { padding: 30px 30px 22px; }
+  .face { padding-block: 16px 18px; gap: 16px; }
+  .chart, .chart-plot { min-height: 190px; }
+  .close { margin-block: 2px 12px; }
+  .next-coupon:not([hidden]) {
+    display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; align-items: baseline;
+    background: var(--ink); color: var(--paper); padding: 14px 16px; margin-bottom: 18px;
+  }
+  .nc-date { grid-row: span 2; font: 600 1.9rem/1 var(--serif); }
+  .nc-title { font-size: .95rem; line-height: 1.3; }
+  .nc-when { font: italic 500 .95rem var(--serif); color: #f1c9bd; }
+  .milestones .coupon.is-next { display: none; }
+  .coupon.is-past { clip-path: none; grid-template-columns: 4.6rem 1fr auto; align-items: baseline; padding: 10px 14px; }
+  .coupon.is-past .coupon-date { grid-row: auto; font-size: 1.05rem; }
+  .coupon.is-past .coupon-year { display: none; }
+  .coupon.is-past .coupon-marks { grid-column: 3; padding-top: 0; margin-top: 0; }
+  .coupon.is-past .coupon-title { font-size: .88rem; }
 }

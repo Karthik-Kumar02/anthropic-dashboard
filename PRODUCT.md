@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-> Interview substituted: Karthik asked Claude to proceed on the front end without design questions (29 Nov 2026). Facts below come from the approved design doc `docs/superpowers/specs/2026-11-29-anthropic-dashboard-design.md`. Lines marked (inferred) are Claude's assumptions.
+> Sources: the approved design doc `docs/superpowers/specs/2026-11-29-anthropic-dashboard-design.md` and Karthik's answers on 29 Nov 2026. Lines marked (inferred) are Claude's assumptions.
 
 ## Platform
 
@@ -18,7 +18,7 @@ One reader: Karthik, who studies Anthropic's valuation (he keeps the S-1, Damoda
 
 ## Product Purpose
 
-A morning read on Anthropic after its IPO: the share price against the $83 IPO price, a short brief, the day's finance news from reputable outlets with Bloomberg and WSJ first, and a timeline of milestones such as index inclusion and lock-up expiries. Success is that a 2 to 3 minute morning glance tells him what moved and why, with a link to every source.
+A morning read on Anthropic after its IPO: the share price against the $83 IPO price, a short brief, the day's finance news from reputable outlets with Bloomberg and WSJ first, and a timeline of milestones such as index inclusion and lock-up expiries. Success is a 60-second glance (confirmed): the price move and the three to five stories that matter, then he closes it. Every claim links to its source.
 
 ## Positioning
 
@@ -40,7 +40,9 @@ Personal, sourced and narrow: one company, reputable finance outlets only, every
 
 ## Brand Commitments
 
-None beyond copy rules: UK English, no em dashes or en dashes.
+- Copy: UK English, no em dashes or en dashes.
+- Sits comfortably next to what Karthik already reads (confirmed): Bloomberg Terminal, the FT and WSJ apps, TradingView and Koyfin.
+- Rejected on 29 Nov 2026 (confirmed): a themed costume look (the engraved share-certificate build with serif display type and guilloché frames), airy layouts with low information per screen, the template "big number, chart, list" dashboard, and thin data (no volume or daily range, unfiltered headlines).
 
 ## Evidence on Hand
 
@@ -52,7 +54,8 @@ Real data only: live closes from Yahoo Finance, headlines from Google News RSS, 
 2. Every claim links to its source.
 3. Say what is stale or missing instead of hiding it.
 4. Fast to scan on a phone at 7 am.
+5. Dense and data-first: more information per screen, no decoration that carries no data.
 
 ## Accessibility & Inclusion
 
-WCAG 2.2 AA as a baseline (inferred). Respect reduced motion.
+WCAG 2.2 AA as a baseline (inferred). Follows the reader's system light or dark setting (confirmed requirement). Respect reduced motion. Up and down never rely on colour alone.
