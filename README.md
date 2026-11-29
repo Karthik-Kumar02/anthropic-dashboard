@@ -38,3 +38,5 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
 ```
 
 Headlines link to the publishers, where paywalls apply. Not investment advice.
+
+When you change `assets/app.js` or `assets/style.css`, raise the `?v=` number on both in `index.html` so browsers fetch the new files at once. GitHub Pages lets browsers cache files for 10 minutes.
