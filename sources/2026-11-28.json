@@ -8,9 +8,11 @@
     "tier": 1,
     "published": "2026-11-28T13:00:01Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "competition"
+    ],
+    "why": "Nvidia's Huang puts Amodei in a tough spot, a competitive dynamic for ANT.",
+    "screened": true
   },
   {
     "id": "73c69621018b",
@@ -359,9 +361,11 @@
     "tier": 2,
     "published": "2026-11-28T15:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "leadership"
+    ],
+    "why": "Culture clash inside Anthropic, relevant to management and retention.",
+    "screened": true
   },
   {
     "id": "83173c230efd",
@@ -437,9 +441,11 @@
     "tier": 2,
     "published": "2026-11-28T19:21:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Scramble to manage employees' lotto-ticket fortunes, relevant to insider selling.",
+    "screened": true
   },
   {
     "id": "f59e453479f3",

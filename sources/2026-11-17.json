@@ -8,8 +8,10 @@
     "tier": 2,
     "published": "2026-11-17T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Early venture backers stand to gain about $100bn, a possible source of future selling pressure on ANT.",
+    "screened": true
   }
 ]

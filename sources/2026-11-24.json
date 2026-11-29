@@ -8,9 +8,11 @@
     "tier": 1,
     "published": "2026-11-24T21:10:02Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT plunges below its IPO price on the fourth trading day.",
+    "screened": true
   },
   {
     "id": "0d6fc8e54b9f",
@@ -21,9 +23,11 @@
     "tier": 1,
     "published": "2026-11-24T13:15:09Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Nvidia's U-turn is bad news for Anthropic, a sector read on ANT.",
+    "screened": true
   },
   {
     "id": "976faeb70a19",
@@ -34,9 +38,11 @@
     "tier": 1,
     "published": "2026-11-24T19:17:25Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT drops in a single-line headline.",
+    "screened": true
   },
   {
     "id": "ac3b62716e5d",
@@ -125,9 +131,11 @@
     "tier": 1,
     "published": "2026-11-24T22:07:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "The trade in ANT is already unravelling after the biggest IPO ever.",
+    "screened": true
   },
   {
     "id": "cf9257979c50",
@@ -151,9 +159,11 @@
     "tier": 1,
     "published": "2026-11-24T10:30:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "New millionaires from the IPO are lifting San Francisco housing.",
+    "screened": true
   },
   {
     "id": "1b726f739731",
@@ -163,19 +173,6 @@
     "domain": "wsj.com",
     "tier": 1,
     "published": "2026-11-24T17:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "e1dc180d94c9",
-    "title": "Nasdaq Resumes Selloff as Nvidia, Anthropic Shares Slump",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEpzR3NLc2czaVQ0bUV4SzB6NTk3MjJtbWFoWXJVcjZxcDFNS1NYc1VSYkhDMTRXTUpHVktRQUQxb0c1VkVuTlBQOWF6TzA4N2pxZzdlSy1BczA3azhsX0N1dk9Td0R0d210ZVBfOGh3cXB1SkE1Yi1ZTnpKM0pFcnduQzlaV18wMGhlMUNfVW5OaVdPWGp6dDRLa2JMQQ?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-11-24T19:32:00Z",
     "snippet": "",
     "tags": [],
     "why": "",
@@ -359,9 +356,11 @@
     "tier": 2,
     "published": "2026-11-24T20:47:56Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT falls below $83, on track to lose nearly $200bn in value.",
+    "screened": true
   },
   {
     "id": "0cebbb20e15c",
@@ -736,9 +735,11 @@
     "tier": 2,
     "published": "2026-11-24T21:11:37Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT closes below its IPO price as the tech rally fades.",
+    "screened": true
   },
   {
     "id": "7243b3c4d4fe",
@@ -879,9 +880,11 @@
     "tier": 2,
     "published": "2026-11-24T18:16:30Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT falls below its IPO price, with more pain expected.",
+    "screened": true
   },
   {
     "id": "ab2a7a8b9cf8",
@@ -892,9 +895,11 @@
     "tier": 2,
     "published": "2026-11-24T14:33:22Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "ANT closes below its IPO price, but analysts stay largely positive.",
+    "screened": true
   },
   {
     "id": "e9fb1e8a5481",
@@ -931,9 +936,11 @@
     "tier": 2,
     "published": "2026-11-24T12:50:31Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Wedbush says Anthropic has room to run despite a volatile start.",
+    "screened": true
   },
   {
     "id": "e80741504606",
@@ -1087,22 +1094,11 @@
     "tier": 2,
     "published": "2026-11-24T18:06:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "f0e82f85a261",
-    "title": "Nvidia, Anthropic, Micron, HPE, Analog Devices, Insmed, Dollar Tree, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZRTRaZW5hTGIxY0lPci1LcHZIa09rUW9WZDktay0yVG4zMlBVSVdLZy1TN3RjNFdtci1nVk5rb2tuTkVCbS1SQldkNm9EMS1BZ3daRUVDY2c1Zk5XVzR2dWxQR0w?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-24T21:33:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Trade tracker shows Josh Brown and Joe Terranova buying ANT.",
+    "screened": true
   },
   {
     "id": "8b45f31eae30",
@@ -1113,9 +1109,11 @@
     "tier": 2,
     "published": "2026-11-24T19:17:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT sinks below its IPO price, with history as a guide.",
+    "screened": true
   },
   {
     "id": "34a1dbe9d7ae",
@@ -1243,9 +1241,11 @@
     "tier": 2,
     "published": "2026-11-24T21:46:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT breaks below its IPO price for the first time.",
+    "screened": true
   },
   {
     "id": "03c1ce180165",
@@ -1906,9 +1906,11 @@
     "tier": 2,
     "published": "2026-11-24T12:29:52Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Digest item noting investors are souring on Anthropic.",
+    "screened": true
   },
   {
     "id": "f36a82697e7e",
@@ -1932,9 +1934,11 @@
     "tier": 2,
     "published": "2026-11-24T15:25:09Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Digest item noting investors are souring on Anthropic.",
+    "screened": true
   },
   {
     "id": "fb773413f563",
@@ -1945,9 +1949,11 @@
     "tier": 2,
     "published": "2026-11-24T15:35:28Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Digest item noting investors are souring on Anthropic.",
+    "screened": true
   },
   {
     "id": "a3e550c7c9c4",
@@ -1958,9 +1964,11 @@
     "tier": 2,
     "published": "2026-11-24T10:49:26Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "Staff fears that unreleased models are too unsafe could bring regulatory risk for ANT.",
+    "screened": true
   },
   {
     "id": "b78d73a97dac",
@@ -1971,9 +1979,11 @@
     "tier": 2,
     "published": "2026-11-24T22:34:44Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Axios view that ANT's slide is a shame.",
+    "screened": true
   },
   {
     "id": "8b632153b912",
@@ -1997,9 +2007,11 @@
     "tier": 2,
     "published": "2026-11-24T15:30:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT falls below its IPO price amid a tech slump.",
+    "screened": true
   },
   {
     "id": "5f7d156bfbc5",

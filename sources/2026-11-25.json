@@ -1,18 +1,5 @@
 [
   {
-    "id": "bb9c35fd1ebb",
-    "title": "Anthropic-Backed Startup Led by Ex-Hg Execs Seeks Europe AI Edge",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFNVR2RDLUo4QjN1elB1Y2RfSzVkTk51VkdiX2tKdHhXbWVZWG4xSjZQbF9UeWI4cHhjbEpFNklrdXFHT2RpekdZRnM1U3dlT2JnX2FvVGJMOWdIU01mNlhKTE9FbEdweHBCVDNLLWU5TEVpaWJCVEFDbnJnTnZsbTdqeWhxNGwxcURkclEtcWhkRzNMTnNaZkJMQU9ORVNCVURJMFJjQ2ZwQzlYeE9vNTR5dUEzRTQ2N0pOck9JVzhIdFpKc3hJUEdR?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-11-25T07:46:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
     "id": "9b9d033ac24a",
     "title": "Anthropic’s Stock Sparks Rare Divide Inside One Wall Street Firm",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNlM1cEVZV2FiQzNweFlINDdoTDVGaDFnOS02eWpIV3BDUks0Q2FNc2dUWUkxOHl4LThWVXJCeXFRMHFETVpORjR2Y0lKSkh5YVN0Y2dUR0pTb1dmWUJoQmtCWTdETmpwYWtDZ1otOTlHb2lpdWNpSG5Kc3Z2QW94VjlWX1doeEJOLW01NU04aDBBYmxFY3RnLU1Vek9jdmEtVE9TTmFJZ1pWd0xLUXpnUnZjOEx3UQ?oc=5",
@@ -21,9 +8,11 @@
     "tier": 1,
     "published": "2026-11-25T21:35:47Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "A Wall Street firm divided over ANT, a broker view.",
+    "screened": true
   },
   {
     "id": "3f75884b1470",
@@ -34,9 +23,11 @@
     "tier": 1,
     "published": "2026-11-25T12:25:44Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product"
+    ],
+    "why": "Expansion in Zurich taps local AI talent, a dated company move.",
+    "screened": true
   },
   {
     "id": "5b5e9d86cc95",
@@ -151,22 +142,11 @@
     "tier": 1,
     "published": "2026-11-25T14:26:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "dc07ccb3968d",
-    "title": "Stocks Pare Losses as Anthropic Shares Swing Higher",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVZEZVVpM2pKb2t2dDktNWRNZ2xTXzc5aUN3SjNzM1dRbGRHUkZoYjFJY2hRaGZCd1dsNGNXckIxOWg1el9oZnhVVjRNSlpwcjJFLTQxSzZqSFZ1bVZGczJWR2RTT1BUU3BLenB0amhsQWFqRlJWNlNTdkR0dGRlcmNzWDg0R19lMDVwQ2lUdVF5YTQ0SnZKWElqbGwwa3VIemV3WDhVWEpiQQ?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-11-25T19:30:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product"
+    ],
+    "why": "Claude output can be installed as software, a product development for ANT.",
+    "screened": true
   },
   {
     "id": "d9d89988db9a",
@@ -333,9 +313,11 @@
     "tier": 2,
     "published": "2026-11-25T16:06:10Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product"
+    ],
+    "why": "Claude could meet its match in medicine, a product-market point.",
+    "screened": true
   },
   {
     "id": "d82af08768c4",
@@ -346,9 +328,11 @@
     "tier": 2,
     "published": "2026-11-25T18:35:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT's slide tests Wall Street's bets on AI profits.",
+    "screened": true
   },
   {
     "id": "0b5530d98e20",
@@ -762,9 +746,11 @@
     "tier": 2,
     "published": "2026-11-25T16:32:55Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "5,100 new millionaires from the IPO, relevant to insider selling.",
+    "screened": true
   },
   {
     "id": "030d3962da9a",
@@ -775,9 +761,11 @@
     "tier": 2,
     "published": "2026-11-25T17:10:17Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT struggles to rebound above its IPO price.",
+    "screened": true
   },
   {
     "id": "0b067fd063f5",
@@ -788,9 +776,11 @@
     "tier": 2,
     "published": "2026-11-25T18:04:58Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Analyst advice on buying ANT at a discount.",
+    "screened": true
   },
   {
     "id": "8694bdd8ba05",
@@ -801,9 +791,11 @@
     "tier": 2,
     "published": "2026-11-25T17:44:42Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT teeters at a $1 trillion market cap.",
+    "screened": true
   },
   {
     "id": "ad1ee7448dac",
@@ -814,22 +806,11 @@
     "tier": 2,
     "published": "2026-11-25T16:05:25Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "3d832eebedc5",
-    "title": "Final Trades: Robinhood, Leidos, Disney and Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNzl1dTBwX0E1U2d2djVQYmVhdlBDc2VUTDNSTkxBMEF4Y0JZcjRtUFc1cDE0a2NPN19rQks3d04zeG9oMEsxbk9fbHJCbV9hMEtLUklQSmtabHZXbXljN2hsVnpKT2syR3M2RHZValZha0ZkUmpKTDE2TVRLM0RKcnY3Vm5FYnlfeWw3RGlqeWgyT3RiS3k5NQ?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-11-25T18:02:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT has been a clunker post-IPO, which matters for the AI trade.",
+    "screened": true
   },
   {
     "id": "3c085ddf2321",
@@ -970,9 +951,11 @@
     "tier": 2,
     "published": "2026-11-25T18:04:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Options strategy for a volatile ANT, a trader view.",
+    "screened": true
   },
   {
     "id": "942b6730a562",
@@ -983,48 +966,11 @@
     "tier": 2,
     "published": "2026-11-25T12:36:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "5a7d09a43d9f",
-    "title": "Nasdaq Futures Fall, Watch Anthropic Market Value Barron's Daily 25 November",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNnhfb0Nlb0E4X0Vtc1NoSl8taW1KdjJ3dVhyQ1gySmlmX1JJLTg3Ukl6RTZ5REpTY0VxX3h5MmFlU240QllZWG5YVENxMUstajA0bGhfNi1oWnBYZVJZczBZdWdzMlBINjVxUnczNVA4WjNVb0sxSVBzUEl0dlZObQ?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-25T15:33:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "843c4ab3904a",
-    "title": "Anthropic, Nvidia, Micron, HP Inc., Dell, Deere, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iQlFOSngtQlZtTnpMQ0J4MmJsNGRhN3JoX2dqeWQyV2FPMkp4a1Mzd2JZZFc2bFNyZjVmX2FMUTVBQnFQam9VRS15NllJU2hTV2RlLUlFN1l4cEhVVzR0a0YtSEs?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-25T21:41:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "6f4c4de10da3",
-    "title": "Nvidia Threw an AI Party. Anthropic Wasn’t Invited.",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjNza3gwcTMwRGZuWkhzak8wdW42SlpaM2VjRmZ5aFhtTEc3RWM5QlItaHRqMkYwMy1QdDQ4ZmIzc243RkM2RTVqbEs2bXNtend6dHhubkJrbjRwTkd2UmtmbFc3S0NuWGRiVU1zaHBQdDNHbm5GQnRIUl8tZm15YnFXSmhNYWhOV2VOdE1wU2c4eXJw?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-25T10:30:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Citizens keeps its $125 price target for ANT.",
+    "screened": true
   },
   {
     "id": "a7659fcae763",
@@ -1035,9 +981,11 @@
     "tier": 2,
     "published": "2026-11-25T17:06:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT falls and chip stocks follow.",
+    "screened": true
   },
   {
     "id": "b786175665fb",
@@ -1048,9 +996,11 @@
     "tier": 2,
     "published": "2026-11-25T16:41:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "competition"
+    ],
+    "why": "SpaceX's stock has an Anthropic problem, a read on relative competitive value.",
+    "screened": true
   },
   {
     "id": "77f00f9b6215",
@@ -1295,9 +1245,11 @@
     "tier": 2,
     "published": "2026-11-25T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Wall Street calls ANT a steal and a generational opportunity.",
+    "screened": true
   },
   {
     "id": "9d324dfa3770",
@@ -1399,9 +1351,11 @@
     "tier": 2,
     "published": "2026-11-25T10:10:10Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Digest item noting ANT slipping below its IPO price.",
+    "screened": true
   },
   {
     "id": "9a12ae1a5907",
@@ -1464,9 +1418,11 @@
     "tier": 2,
     "published": "2026-11-25T10:05:38Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "leadership"
+    ],
+    "why": "Rival AI leaders push back on Anthropic's vision, a leadership and reputational point.",
+    "screened": true
   },
   {
     "id": "c42c0eb315bb",
@@ -1477,9 +1433,11 @@
     "tier": 2,
     "published": "2026-11-25T21:05:47Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "leadership"
+    ],
+    "why": "CEO pushes back on reporting about AI and free will, a leadership point.",
+    "screened": true
   },
   {
     "id": "131eab7f39f9",
@@ -1516,9 +1474,11 @@
     "tier": 2,
     "published": "2026-11-25T15:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "AI safety advocates' criticism of Anthropic could bring regulatory and reputational risk.",
+    "screened": true
   },
   {
     "id": "b4f58240b12d",
@@ -1620,9 +1580,11 @@
     "tier": 2,
     "published": "2026-11-25T15:43:56Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT's stock debut could hurt tech start-ups, a sector effect.",
+    "screened": true
   },
   {
     "id": "22ca932b4678",

@@ -8,9 +8,11 @@
     "tier": 1,
     "published": "2026-11-23T11:45:35Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Investors Amodei once shunned are now richer from the IPO.",
+    "screened": true
   },
   {
     "id": "2752419278b9",
@@ -21,9 +23,11 @@
     "tier": 1,
     "published": "2026-11-23T21:12:21Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT shares sink while the AI trade rallies.",
+    "screened": true
   },
   {
     "id": "74507a8f61aa",
@@ -47,9 +51,11 @@
     "tier": 1,
     "published": "2026-11-23T05:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Seven billionaire founders create a new kind of risk, relevant to insider selling.",
+    "screened": true
   },
   {
     "id": "6c6de14679f3",
@@ -60,9 +66,11 @@
     "tier": 1,
     "published": "2026-11-23T07:05:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "competition"
+    ],
+    "why": "China's AI deals are clouded by the ANT selloff, a read on competitors' opportunities.",
+    "screened": true
   },
   {
     "id": "fe4941b59ddd",
@@ -112,9 +120,11 @@
     "tier": 1,
     "published": "2026-11-23T14:20:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "guidance"
+    ],
+    "why": "$900bn of commitments may leave Anthropic's debt rated junk, a financial risk for ANT.",
+    "screened": true
   },
   {
     "id": "8d6db64ed006",
@@ -125,9 +135,11 @@
     "tier": 1,
     "published": "2026-11-23T11:28:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Argues that buying ANT will not make you rich, a view on valuation.",
+    "screened": true
   },
   {
     "id": "32bfedeee383",
@@ -138,9 +150,11 @@
     "tier": 1,
     "published": "2026-11-23T17:31:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Government tax windfall from employee and investor gains, a sign of insider wealth.",
+    "screened": true
   },
   {
     "id": "6b70b059fd87",
@@ -333,9 +347,11 @@
     "tier": 2,
     "published": "2026-11-23T20:05:43Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product"
+    ],
+    "why": "Claude Ship launch helps developers ship code faster, a product catalyst for ANT.",
+    "screened": true
   },
   {
     "id": "5c85f7aa9970",
@@ -346,9 +362,11 @@
     "tier": 2,
     "published": "2026-11-23T16:24:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT options debut trails SpaceX's record.",
+    "screened": true
   },
   {
     "id": "735d78821b50",
@@ -645,9 +663,11 @@
     "tier": 2,
     "published": "2026-11-23T13:19:32Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Monday's analyst calls include Anthropic.",
+    "screened": true
   },
   {
     "id": "9a6882f443f1",
@@ -728,19 +748,6 @@
     "screened": false
   },
   {
-    "id": "bc68382762d6",
-    "title": "Forget Anthropic: In Europe, the IPO hype is about a blue lagoon",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lbzAxN3Zrd0FxN0R5N0ZrQ29JQXF4cHFoMzNVX1pwUVRTZGtxVlY1T2VxUDZKZVN5b3R6ekYwZDg0aDFZUWp2S3F0dzBUWW9NbjBQazlvWEFHUnU5WGhjd1NlbEs1d0dBMmdUeTN2UVVmMGpIa1lGLU9B0gF_QVVfeXFMTXhCdFBaVUNmZDVsR09zZ2tmZzQ2cmR5TnJPbDFudHV5VXBJU01sSjBIVU9GczJmUnloeVR5TjdhbmhhN09saXc1MC1nYWY4c2I1cHdnUjNGbEc3R2oyekM5RmdRTXluVzFuR1RwNngtcW9TOGRuNVFWcnVzWkVaSQ?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-11-23T08:48:36Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
     "id": "14d9964a821b",
     "title": "Rene Haas to remain CEO of chipmaker Arm through 2033 amid Nvidia top job chatter",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmMza241dkVmQ1dzbDZCendPZ01FRmQ3VTJQTUt3XzRKVUhjWk96TVgyS2lrbmFiMnRtVG5KdmxIajI4a2t6MExRajV3UjQ0MjE1dFROTzBWWmkzdzNKdWIxRHBEQzRPRU1VTklEOUFtZDFJMHhfVU1VcVcyUWFIQS1lWHhHeDBwNkwxLWp5RWJCUDdHbXRhS016VHN1UV9pcm5rVlJxY0xjdV9XQ2tzTUgxWE1PXzhLUzVPNlJlWdIBxAFBVV95cUxQTUFMZTc3b09WYXZCZTFWVmNUX2pDZW1oNTJ6eXA3TFRMLVJHbENwWkRyajZneTNhOS1PZ2VOR2JkZW8yMWtYdU1mQklYMGxJZDlEN1FMTE54OW54OXZaRnYwNEI5UjhkcEdUcmNQVXBKV0tOWW5vcXVlQUhnWDdDbC1LYmxSUjQ0N0kycUI4QU1ZclptWXFqZjRYbW9FUGsxcEtsQ2NpOTZlZE5WakxsR2tyRUhXMlE3WkJnQmpGenRQZzY4?oc=5",
@@ -801,9 +808,11 @@
     "tier": 2,
     "published": "2026-11-23T10:25:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Computing power is a key question for ANT's growth.",
+    "screened": true
   },
   {
     "id": "8fbd1b6ae513",
@@ -814,22 +823,11 @@
     "tier": 2,
     "published": "2026-11-23T19:58:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "542b014dcc12",
-    "title": "Nvidia, Dell, Micron, Anthropic, CrowdStrike, UnitedHealth, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Gb1NJc213U3JRbHpTNS1TT2lENXJ5RFY4aGQ3TWl0ZWZGajJMNUNpRDcwSWFtTm81ZzZackhuQ3g4cG5qbi1sckItb08tSnFld0hHTW5NVXVGYzZzRXdxanhIUVg?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-23T21:27:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT is sitting out Nvidia's rally, a read on relative performance.",
+    "screened": true
   },
   {
     "id": "e5d4503e64eb",
@@ -1204,9 +1202,11 @@
     "tier": 2,
     "published": "2026-11-23T17:20:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Centimillionaires created by the IPO, relevant to insider selling.",
+    "screened": true
   },
   {
     "id": "9c6a066e9982",
@@ -1217,9 +1217,11 @@
     "tier": 2,
     "published": "2026-11-23T21:49:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Founders' $112bn giving pledge is voluntary and revocable, relevant to founder holdings.",
+    "screened": true
   },
   {
     "id": "30ff934ba46d",
@@ -1230,9 +1232,11 @@
     "tier": 2,
     "published": "2026-11-23T12:25:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Recap of the IPO and tech rout, with Anthropic first.",
+    "screened": true
   },
   {
     "id": "35417628bf57",
@@ -1476,19 +1480,6 @@
     "domain": "axios.com",
     "tier": 2,
     "published": "2026-11-23T20:45:51Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "087475a40b40",
-    "title": "Why Anthropic’s Math Breakthrough Matters; Why Palo Alto Networks Bought Applied Compute",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT3dRa2NpUWctNlJXb1hncDlPMGV1M29oVEp5NWQ2T3IxTi0tMGZhMHFyb3pIc00tT3c1YTFfQXg5UmR5MW5iYUhLYUNUSUpiYTUwSGVGSjVGYVpTREN6ckxrZkhCQjJ6UEhfeUFGOHhqZUpzQ0F2ZVVhNENBRVRpUkY5ek9UNTd6TmNTNUdPV1JtaFlWeHRQOUdjRHRqWHg4RHNCNjBKeUM5cWo0d055b2QxNkFDMHd2TlZFNE9zdlNvbUZQUG5oQmxscw?oc=5",
-    "outlet": "The Information",
-    "domain": "theinformation.com",
-    "tier": 2,
-    "published": "2026-11-23T15:01:00Z",
     "snippet": "",
     "tags": [],
     "why": "",

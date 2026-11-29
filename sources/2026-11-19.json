@@ -8,9 +8,11 @@
     "tier": 1,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "WSJ coverage of the new millionaires created by the IPO.",
+    "screened": true
   },
   {
     "id": "6c0b9572a21e",
@@ -21,9 +23,11 @@
     "tier": 1,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "competition"
+    ],
+    "why": "Compares financial metrics with OpenAI, a direct read on ANT's competitive position.",
+    "screened": true
   },
   {
     "id": "4099b487c702",
@@ -47,9 +51,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "The IPO creates many new millionaires, which may mean insider selling later.",
+    "screened": true
   },
   {
     "id": "5fecf130f8f2",
@@ -73,9 +79,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Says the Wall Street stimulus is fading, a risk for ANT's support.",
+    "screened": true
   },
   {
     "id": "a6243ebb5b08",
@@ -86,9 +94,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "FT transcript of the IPO coverage for ANT.",
+    "screened": true
   },
   {
     "id": "a718515736ef",
@@ -99,9 +109,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "FT coverage of ANT's public market debut.",
+    "screened": true
   },
   {
     "id": "817cd887a7a1",
@@ -112,9 +124,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "FT's first look at ANT as a public company.",
+    "screened": true
   },
   {
     "id": "42d12f3753a9",
@@ -125,9 +139,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "FT coverage of ANT's rapid market debut.",
+    "screened": true
   },
   {
     "id": "5225b2749761",
@@ -138,9 +154,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "FT analysis of what drives ANT's value.",
+    "screened": true
   },
   {
     "id": "955b96a48e53",
@@ -151,9 +169,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "FT says ANT is a must-own, an analyst-style view on the stock.",
+    "screened": true
   },
   {
     "id": "13968ddc3d9a",
@@ -164,9 +184,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Wealth from the IPO is reshaping family offices, a sign of insider holdings.",
+    "screened": true
   },
   {
     "id": "a92548e1b53d",
@@ -177,9 +199,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Thousands of employees becoming millionaires, relevant to insider selling.",
+    "screened": true
   },
   {
     "id": "88b9456bbc4b",
@@ -229,9 +253,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Broker penalties for flipping the stock affect short-term trading of ANT.",
+    "screened": true
   },
   {
     "id": "e960d6e27013",
@@ -242,9 +268,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Anthropic lifts futures and tech stocks ahead of its IPO.",
+    "screened": true
   },
   {
     "id": "52d35177d078",
@@ -255,9 +283,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "An analyst's sell decision on IPO day, a signal from market professionals.",
+    "screened": true
   },
   {
     "id": "971c75e0f7c5",
@@ -268,9 +298,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Analysts warn of volatility after an IPO they call exactly what markets need.",
+    "screened": true
   },
   {
     "id": "7775578ec8f9",
@@ -281,9 +313,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Explains why Anthropic failed to lift the AI trade after the IPO.",
+    "screened": true
   },
   {
     "id": "f63ba897f3ad",
@@ -294,9 +328,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Advice to wait for a discount, an analyst-style view of valuation.",
+    "screened": true
   },
   {
     "id": "3a3e47f06460",
@@ -307,22 +343,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "dd64294f7331",
-    "title": "How Anthropic Investments Warp Big Tech Bottom Lines",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOHhxYjdBbEtmQmpqOEdnUjliZTBVVXBQM01wd2N1TXRyeDByM3YzR2lBSlFicEtZcDJkcVJwbXY5Tmk5R2dYWVFNQ3NrUWVHeEFiV2g4M0dFM24wamE5S2J6N2xDaUZXbFlEazJ2YVhBa1BmN01ONllQTFJUVVg0cWU2NU5BVGs?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-19T08:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "leadership"
+    ],
+    "why": "CEO comments on $900bn of commitments, a key risk for shareholders.",
+    "screened": true
   },
   {
     "id": "373af09cda6d",
@@ -333,22 +358,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "3e2ef71b946c",
-    "title": "Anthropic’s IPO Showed AI’s Upside. Bridgewater Is Preparing for a Cyber Shock.",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkVIR1Vndy04MG8weHlkUS1BNjJZVTNqUmVYdnF2UjJINXBTaGFGb1E3STViakEtWDZ1Qk44YVRmWFk0bk9WQjhydXFVWVdCVVVzQ19GZFNJY3NDaWVHd1QzaHlKRV9idHExNVNyWWdxMl8xcjFJaGU2N01oaUpUeDFsU25nVUMtX1RSQkN3?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-19T08:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Underwriter fees of $550m show the IPO's cost, a factual detail of the offering.",
+    "screened": true
   },
   {
     "id": "e960085a8fcc",
@@ -359,53 +373,16 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "0878952bbefa",
-    "title": "Nvidia Stock Can’t Shake Post-Huang Hangover. Anthropic Debut Also Not Providing a Boost.",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM0V3d1ZlZG04SEFmUFJDc1lRZDRWMkZMMkVULVc2SlZqMmI2VUlfUW9sWS1UOFAydWxxdDBVZDZVU2FRODNxMUtTdGdKSnh1Z0tnOF90VDNzMThFUkk2dFE0Y0ZwenFLSWl5TFNKUDhod1pOU0VHT2lEbE0tUUtKN3hQNjk?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-19T08:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Advice on not chasing the stock after a successful IPO.",
+    "screened": true
   },
   {
     "id": "9d3a216edad4",
     "title": "The AI Bubble Is ‘About to Burst.’ Sell the S&P 500 and Buy This Instead, Analyst Says.",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1adzZRaUVhV2Fvd0lYWFBfUTJxYXVCNm8xLUJWUFUxX0U1MG9GZFlqOVhtY0RPOFpqc3dhNURDZGYxMHE5bXM4eFJqTmRBNDNvM3F6cUtQSWpGQ1V0UW1OYlptaEIzMkFEOXFFaV9oTTdhaG54aWZIMlFnQVE2UQ?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-19T08:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "2336232b0835",
-    "title": "Anthropic, AMD, Alphabet, Palo Alto, Take-Two, Walmart, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JVzJDLTFPc2lrY2ZPcXR4NElkVklfRGRyUGpQaTM3ZVZMcDY1UExMSjJ6QW5SQmstMFhES0gzMUQwQTZvY0ZJYUR1X2hLMllkSHVjajk0MmtnSko1LVAtcERldVA?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-19T21:47:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "414d54864d5b",
-    "title": "'Insane' To See AI In Hands Of Private Giants: Ex-Anthropic Researcher To AFP",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWXpsUFpjVUxRTVdnLXByX2k0ZkF4UnlwU2tfRlZ5S1oza0FlMlpIT2kxRmRUclhkeXdEUm1yT1NSdy1vU3NMYW5FTHdTNWNWdjFHYlJZX3AtNVh5MXFDN0VhWl9MLTJZTHVNUk9zTlpFU0FHUjVFeUtJbFVTdHo2SGFXTzR5MjJYRHNQNXhlTGdZMW5YdmxDMnQ2M2NmSmJKYWNWSi1xVURUcmF0VnluNmp3?oc=5",
     "outlet": "Barron's",
     "domain": "barrons.com",
     "tier": 2,
@@ -424,9 +401,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Argues the IPO changes the AI trade, a sector-wide effect on ANT.",
+    "screened": true
   },
   {
     "id": "1ca2f166177a",
@@ -437,9 +416,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "WSJ coverage of the record IPO as the first public AI lab.",
+    "screened": true
   },
   {
     "id": "a1402cde0181",
@@ -450,9 +431,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "WSJ explains the $1.8 trillion valuation and how the IPO happened so fast.",
+    "screened": true
   },
   {
     "id": "e1c5cc1e8b62",
@@ -463,9 +446,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "leadership"
+    ],
+    "why": "Anthropic executives ringing the Nasdaq opening bell is a leadership moment for ANT.",
+    "screened": true
   },
   {
     "id": "479cab559d7a",
@@ -476,9 +461,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Outlines what comes next for ANT after a mixed debut.",
+    "screened": true
   },
   {
     "id": "390374361641",
@@ -489,9 +476,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Argues the IPO adds risk to a shaky market, which directly affects ANT's trading.",
+    "screened": true
   },
   {
     "id": "111def9d01c3",
@@ -502,9 +491,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT reaching 401(k) plans widens retail ownership, which affects future demand.",
+    "screened": true
   },
   {
     "id": "7a1bdcc23b28",
@@ -515,22 +506,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7a7a640bcfbd",
-    "title": "U.S. Stocks Slide as AI Bust Continues Despite Anthropic IPO",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlU1NnJSSURGd0w2b3R5Vzh6ekJwT3JkSmN1c3RoWUFUbUVKOEVMVm9vMXMwYjZyQzF3WUIxUXBfMkVVVVM0al84blN5ZE9YZ095TjFjcV9VX28wOHM0VmJpWUdrRzllMTVPMUFJbW52SFlpbzBLbzJWbHMwT201aW83ZUNKa2RoSTN0N2tQYUlOOFBfWGs4T3lIYmVBYlNadlJNSkpoandZTElaRGpmOVlVd0twaWs?oc=5",
-    "outlet": "MarketWatch",
-    "domain": "marketwatch.com",
-    "tier": 2,
-    "published": "2026-11-19T21:15:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Asks whether the IPO can lift the wider market, a read on ANT's market role.",
+    "screened": true
   },
   {
     "id": "6e18d6695d9e",
@@ -541,9 +521,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Employee equity worth $40m on average points to large insider holdings.",
+    "screened": true
   },
   {
     "id": "b6f4a26b8e46",
@@ -554,9 +536,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Amazon and Google will hold nearly 30%, a concentrated holding that matters for ANT's float.",
+    "screened": true
   },
   {
     "id": "8070327e6949",
@@ -567,9 +551,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Underwriter fees show the IPO's cost to the company and banks.",
+    "screened": true
   },
   {
     "id": "bb7165619902",
@@ -593,9 +579,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Confirms the IPO pop to a $2 trillion market value for ANT.",
+    "screened": true
   },
   {
     "id": "8b34479a1e1c",
@@ -619,9 +607,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "An early backer's stake is now worth $7bn, a sign of insider wealth.",
+    "screened": true
   },
   {
     "id": "21da09b3050e",
@@ -645,9 +635,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Tokenised shares for the IPO fell short, a sign of weak retail demand.",
+    "screened": true
   },
   {
     "id": "147627be42c6",
@@ -658,9 +650,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "competition"
+    ],
+    "why": "The IPO raises the stakes for Anthropic's enterprise AI business, which drives ANT's revenue.",
+    "screened": true
   },
   {
     "id": "5d0ca140b606",
@@ -684,9 +678,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Says the shares could return for more capital, a dilution risk for ANT.",
+    "screened": true
   },
   {
     "id": "f958fc85c32c",
@@ -710,9 +706,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Economist overview of Anthropic's move to public markets.",
+    "screened": true
   },
   {
     "id": "e3cabf08f373",
@@ -723,9 +721,11 @@
     "tier": 2,
     "published": "2026-11-19T10:54:24Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Economist overview of the big IPO for ANT.",
+    "screened": true
   },
   {
     "id": "1ec1a5199eed",
@@ -736,9 +736,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Digest item leading with Anthropic's shares soaring after the IPO.",
+    "screened": true
   },
   {
     "id": "ff33397b40e6",
@@ -749,9 +751,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Digest item that includes Anthropic's huge IPO.",
+    "screened": true
   },
   {
     "id": "5c0bfeedee0a",
@@ -762,9 +766,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Digest item leading with Anthropic's IPO price.",
+    "screened": true
   },
   {
     "id": "249c76ff79cd",
@@ -775,9 +781,11 @@
     "tier": 2,
     "published": "2026-11-19T11:09:10Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Anthropic's IPO tests the tech market, a read on sentiment for ANT.",
+    "screened": true
   },
   {
     "id": "c4ac23577c5b",
@@ -853,9 +861,11 @@
     "tier": 2,
     "published": "2026-11-19T21:58:57Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "VCs broke their own rules, which may bear on how insiders sell.",
+    "screened": true
   },
   {
     "id": "a6caa63ab9c3",
@@ -879,9 +889,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "A state pension fund could gain $700m, showing institutional holdings in ANT.",
+    "screened": true
   },
   {
     "id": "15f86346a5d0",
@@ -892,9 +904,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Analysis of how IPO money funds Anthropic's power ambitions, relevant to ANT's capital needs.",
+    "screened": true
   },
   {
     "id": "45294df787a0",
@@ -905,9 +919,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Claude's performance on Wall Street after the IPO.",
+    "screened": true
   },
   {
     "id": "bcc14a0b33fa",
@@ -918,9 +934,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Analysis of what the IPO means for the tech sector and ANT's place in it.",
+    "screened": true
   },
   {
     "id": "86aed2340a70",
@@ -970,9 +988,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "VC investors holding on to stakes bears on possible future selling.",
+    "screened": true
   },
   {
     "id": "2868b91b7dce",
@@ -983,9 +1003,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product"
+    ],
+    "why": "New products and discounts are how Anthropic is justifying its valuation, a direct driver for ANT.",
+    "screened": true
   },
   {
     "id": "797f722050ce",
@@ -996,9 +1018,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Confirms the first-day close at $97, 17% above the IPO price.",
+    "screened": true
   },
   {
     "id": "810a33f4f7db",
@@ -1009,9 +1033,11 @@
     "tier": 2,
     "published": "2026-11-19T15:01:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "leadership"
+    ],
+    "why": "Possible employee exodus after the IPO, a retention risk for ANT.",
+    "screened": true
   },
   {
     "id": "923508b82062",
@@ -1035,9 +1061,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Live IPO coverage that tracks the debut for ANT.",
+    "screened": true
   },
   {
     "id": "a12634d34d87",
@@ -1048,9 +1076,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Confirms the open at $111.50 and a market value above $2 trillion.",
+    "screened": true
   },
   {
     "id": "d3da34e1c90f",
@@ -1061,9 +1091,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Video coverage of the $1.5 trillion IPO.",
+    "screened": true
   },
   {
     "id": "0bfb55798f26",
@@ -1074,9 +1106,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Coverage of the IPO's success and early trading for ANT.",
+    "screened": true
   },
   {
     "id": "b26025f2266f",
@@ -1139,9 +1173,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Founder wealth after the IPO, relevant to possible insider selling.",
+    "screened": true
   },
   {
     "id": "6432653da357",
@@ -1152,9 +1188,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Frames the debut as a turning point in AI risks and rewards.",
+    "screened": true
   },
   {
     "id": "abd31bbe561c",
@@ -1165,9 +1203,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Shows how much stock employees will own, relevant to future selling pressure.",
+    "screened": true
   },
   {
     "id": "683cd9f3d884",
@@ -1178,9 +1218,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Video coverage of the Nasdaq debut for ANT.",
+    "screened": true
   },
   {
     "id": "5a680b794bb8",
@@ -1191,9 +1233,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Compares ANT's valuation with the largest tech debuts.",
+    "screened": true
   },
   {
     "id": "90e4ee3f2d14",
@@ -1204,9 +1248,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Confirms the surge in value on debut for ANT.",
+    "screened": true
   },
   {
     "id": "cb52caa35844",
@@ -1217,9 +1263,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Researchers becoming millionaires, relevant to possible insider selling.",
+    "screened": true
   },
   {
     "id": "50ece07fcd79",
@@ -1230,9 +1278,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Practical considerations for investors as ANT slides.",
+    "screened": true
   },
   {
     "id": "a71bf5c1d316",
@@ -1243,9 +1293,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Employees' views of the IPO, relevant to retention and possible selling.",
+    "screened": true
   },
   {
     "id": "8753aced8361",
@@ -1256,9 +1308,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Employee wealth from the IPO, relevant to possible insider selling.",
+    "screened": true
   },
   {
     "id": "d935a78f4ff3",
@@ -1269,9 +1323,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Confirms ANT opened as a $2 trillion company.",
+    "screened": true
   },
   {
     "id": "9302b209f8fd",
@@ -1282,9 +1338,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Video opinion on what the public listing means for ANT.",
+    "screened": true
   },
   {
     "id": "f08e4b58c540",
@@ -1308,9 +1366,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Early winner uneasy about the IPO, relevant to insider selling.",
+    "screened": true
   },
   {
     "id": "4e2bd76e94c3",
@@ -1321,9 +1381,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Employees' feelings after the IPO, relevant to retention and possible selling.",
+    "screened": true
   },
   {
     "id": "4f1c73536b53",
@@ -1334,9 +1396,11 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Video explainer on what the public debut means for ANT.",
+    "screened": true
   },
   {
     "id": "c412b3b0947b",
@@ -1347,8 +1411,10 @@
     "tier": 2,
     "published": "2026-11-19T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Explains the market's fall after ANT's IPO.",
+    "screened": true
   }
 ]

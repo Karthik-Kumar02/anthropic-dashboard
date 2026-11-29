@@ -8,9 +8,11 @@
     "tier": 1,
     "published": "2026-11-26T05:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "Morgan Stanley's edge with new Anthropic millionaires, relevant to insider selling.",
+    "screened": true
   },
   {
     "id": "d5b4a4c4e108",
@@ -541,9 +543,11 @@
     "tier": 2,
     "published": "2026-11-26T22:13:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "JERA enters talks with Anthropic and Meta on data centres.",
+    "screened": true
   },
   {
     "id": "f3024d4bc1aa",
@@ -1035,9 +1039,11 @@
     "tier": 2,
     "published": "2026-11-26T15:56:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT snaps its losing streak, with a case to buy.",
+    "screened": true
   },
   {
     "id": "fb0920c49778",
@@ -1243,9 +1249,11 @@
     "tier": 2,
     "published": "2026-11-26T13:45:02Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "lockup-insider"
+    ],
+    "why": "How cash-rich employees will spend their riches, relevant to insider selling.",
+    "screened": true
   },
   {
     "id": "3ed1fac90305",
@@ -1256,9 +1264,11 @@
     "tier": 2,
     "published": "2026-11-26T09:49:07Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "History's lesson for Anthropic's stock.",
+    "screened": true
   },
   {
     "id": "ec746a3aabb3",
@@ -1489,19 +1499,6 @@
     "domain": "nytimes.com",
     "tier": 2,
     "published": "2026-11-26T00:50:27Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "9f153da94d4e",
-    "title": "Situational Awareness Lost 65% in Wild Third Quarter, Report Says",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckRHTi1wMmllNnlsMTV5dzFLQjhDVVVRbkdfemVVSTJEVGdGV2FzLXN6QzJGeUxZTjJ1OE56ZkJ1X09zNXdfSGUxRlFBZGdGQ05ic0Z2UG9rVi1YZ3BDcXd5NmNfZGs2MEJXMkc5Sjd3MXRSTnBKaEx0SGZzVzZJay1fUWVickQxVk5LOGZZWHFLaG4wZTBSOThQSUc1cHNzc1JqQnNaVjZyVlZIVFJLMUt3?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-11-26T01:11:00Z",
     "snippet": "",
     "tags": [],
     "why": "",

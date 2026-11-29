@@ -8,9 +8,11 @@
     "tier": 1,
     "published": "2026-11-27T18:28:35Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT shares jump after a volatile first week since the IPO.",
+    "screened": true
   },
   {
     "id": "0762c68b93f4",
@@ -905,9 +907,11 @@
     "tier": 2,
     "published": "2026-11-27T15:32:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "ANT's jump shows its place in the AI trade.",
+    "screened": true
   },
   {
     "id": "ac145f7a5cae",
@@ -918,9 +922,11 @@
     "tier": 2,
     "published": "2026-11-27T11:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "competition"
+    ],
+    "why": "Anthropic and OpenAI race to embed engineers, a competitive move.",
+    "screened": true
   },
   {
     "id": "0f9d37934e10",

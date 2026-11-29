@@ -8,8 +8,10 @@
     "tier": 2,
     "published": "2026-11-15T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "competition"
+    ],
+    "why": "Anthropic's IPO scale raises the pressure on rival OpenAI, which bears on ANT's competitive position.",
+    "screened": true
   }
 ]

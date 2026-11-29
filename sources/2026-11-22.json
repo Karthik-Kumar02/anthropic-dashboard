@@ -21,9 +21,11 @@
     "tier": 1,
     "published": "2026-11-22T15:55:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "WSJ on what comes next after ANT's IPO.",
+    "screened": true
   },
   {
     "id": "a38cde9e5fd2",
@@ -60,9 +62,11 @@
     "tier": 2,
     "published": "2026-11-22T11:03:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Unusual IPO process chafed some bankers, relevant to how ANT was priced.",
+    "screened": true
   },
   {
     "id": "2500d9312bf0",
@@ -73,9 +77,11 @@
     "tier": 2,
     "published": "2026-11-22T10:22:43Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Reuters says the post-debut stumble is a reality check for ANT.",
+    "screened": true
   },
   {
     "id": "b17fb62b1b24",
@@ -86,9 +92,11 @@
     "tier": 2,
     "published": "2026-11-22T11:00:05Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Asks whether ANT and its bankers got a key call wrong.",
+    "screened": true
   },
   {
     "id": "e8694c159656",
@@ -99,9 +107,11 @@
     "tier": 2,
     "published": "2026-11-22T12:00:06Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Asks whether ANT can buck the tech sell-off.",
+    "screened": true
   },
   {
     "id": "91a87c0ec90b",
@@ -203,9 +213,11 @@
     "tier": 2,
     "published": "2026-11-22T10:58:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "WSJ coverage of Anthropic's record-breaking IPO.",
+    "screened": true
   },
   {
     "id": "652eadbd4717",
@@ -450,8 +462,10 @@
     "tier": 2,
     "published": "2026-11-22T08:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Confirms ANT's value surge after the IPO.",
+    "screened": true
   }
 ]

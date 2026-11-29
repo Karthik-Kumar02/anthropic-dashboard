@@ -4,5 +4,7 @@
   "new_articles": 0,
   "price": "ok",
   "price_source": "yahoo",
-  "screen": "pending"
+  "screen": "ok",
+  "screened_at": "2026-11-29",
+  "screened_articles": 228
 }
