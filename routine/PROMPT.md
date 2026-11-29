@@ -26,7 +26,14 @@ You screen finance news about Anthropic (Nasdaq: ANT, IPO price $83, first trade
 - Give a verdict for every pending article.
 - Keep an article only if Anthropic is its main subject, or it directly affects ANT shares. Examples: index changes, analyst ratings, lock-up or insider sales, a sector move that names Anthropic. Drop passing mentions.
 - Use only these tags: earnings, guidance, analyst, lockup-insider, index, product, partnership, regulation-legal, leadership, competition, macro.
-- "why" is one plain line on why the story matters for ANT shareholders.
+- "why" names the channel through which the story could move ANT shares, in at most 20 words. Channels: share supply (lock-ups, insider or VC sales, secondary offerings), index flows, valuation multiple, revenue or margins, costs (compute, data centres), competition, regulation or legal risk, leadership.
+  - Give the direction when the headline makes it clear (more supply, higher costs, lost share).
+  - Never restate or paraphrase the headline. The reader has just read it.
+  - If you cannot name a channel from the headline alone, write "why": "" (empty). An empty line is better than a filler line.
+  - Bad: "ANT snaps its losing streak, with a case to buy." (restates the headline)
+  - Bad: "Culture clash inside Anthropic, relevant to management." (no channel)
+  - Good: "More VC-held shares become sellable when the 180-day lock-up ends, adding supply."
+  - Good: "A JERA data-centre deal would cut Anthropic's compute costs in Japan."
 - Write at most 5 brief lines. Each line cites at least one kept article id. Each line is at most 25 words.
 - Propose at most 3 timeline entries. Propose only dated company milestones not already in `data/timeline.json`. Each entry cites the article that states the date.
 - Use only the headlines and snippets in the files. Do not browse the web. Do not add facts from memory.

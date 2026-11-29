@@ -20,6 +20,17 @@ def test_validate_drops_unknown_ids_bad_tags_and_malformed_items():
     assert out["timeline"] == []
 
 
+def test_validate_blanks_why_that_restates_the_headline():
+    arts = [{"id": "a1", "title": "Anthropic Stock Snapped Its Losing Streak. The Case to Buy."},
+            {"id": "a2", "title": "Low-profile VCs set for $100bn windfall from Anthropic IPO"}]
+    res = {"articles": [
+        {"id": "a1", "keep": True, "tags": ["analyst"], "why": "ANT snapped its losing streak, the case to buy."},
+        {"id": "a2", "keep": True, "tags": ["lockup-insider"], "why": "VC stakes become sellable at lock-up expiry, adding share supply."}]}
+    out = {a["id"]: a["why"] for a in validate(res, arts)["articles"]}
+    assert out["a1"] == ""
+    assert out["a2"].startswith("VC stakes")
+
+
 def test_validate_survives_non_dict():
     assert validate(["nope"], [{"id": "a1"}]) == {"articles": [], "brief": [], "timeline": []}
 
