@@ -4,87 +4,82 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ANT morning sheet</title>
-  <meta name="description" content="A morning read on Anthropic (Nasdaq: ANT) after its IPO: last close against the $83 issue price, a sourced brief, finance news and milestones.">
-  <meta name="theme-color" content="#eef2ee">
+  <meta name="description" content="A morning market-data sheet for Anthropic (Nasdaq: ANT): last close, daily range and volume against the $83 IPO price, the stories that matter, coverage, milestones and daily prices.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f3f4f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e100f" media="(prefers-color-scheme: dark)">
   <meta name="robots" content="noindex">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2312402f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='19' text-anchor='middle' fill='%23eef2ee'%3EA%3C/text%3E%3C/svg%3E">
-  <link rel="preload" href="assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111311'/%3E%3Cpath d='M9 24 16 8l7 16M11.6 18h8.8' stroke='%23f3f4f1' stroke-width='2.6' fill='none'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/app.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#news">Skip to news</a>
+  <a class="skip" href="#coverage">Skip to coverage</a>
+  <div class="sheet">
+    <header class="mast">
+      <h1><span class="tick">ANT</span> Anthropic, PBC <span class="ex">Nasdaq GS</span></h1>
+      <p class="edition"><span data-edition>Morning sheet</span><span class="status" data-status></span></p>
+    </header>
 
-  <main>
-    <section class="cert" aria-labelledby="cert-title">
-      <svg class="guilloche-frame" aria-hidden="true" focusable="false"></svg>
-      <div class="cert-inner">
-        <header class="cert-head">
-          <h1 id="cert-title">Anthropic, PBC</h1>
-          <p class="cert-class">Class A common stock <span class="sep">·</span> Nasdaq: ANT</p>
-          <p class="serial" aria-label="Sheet number"><span data-serial>No. ANT</span></p>
-        </header>
-
-        <div class="face">
-          <div class="denomination">
-            <svg class="rosette" aria-hidden="true" focusable="false"></svg>
-            <p class="close-label" data-close-label>Last close</p>
-            <p class="close" data-close>$&thinsp;--</p>
-            <dl class="moves">
-              <div><dt>On the previous close</dt><dd data-move-prev>--</dd></div>
-              <div><dt>On the $83 issue price</dt><dd data-move-ipo>--</dd></div>
-            </dl>
-          </div>
-
-          <figure class="chart" aria-labelledby="chart-title">
-            <h2 id="chart-title" class="visually-hidden">Daily closes since the IPO</h2>
-            <div class="chart-plot" data-chart></div>
-            <table class="visually-hidden" data-chart-table>
-              <caption>ANT daily closes</caption>
-              <thead><tr><th scope="col">Date</th><th scope="col">Close</th></tr></thead>
-              <tbody></tbody>
-            </table>
-          </figure>
+    <main>
+      <section class="quote" aria-label="Last close">
+        <div class="q-last">
+          <p class="k" data-close-label>Last close</p>
+          <p class="last" data-close>--</p>
         </div>
+        <dl class="q-cells" data-cells></dl>
+      </section>
 
-        <p class="next-coupon" data-next-coupon hidden></p>
+      <div class="main">
+        <figure class="chart" aria-labelledby="chart-title">
+          <figcaption id="chart-title" class="h">Daily candles since listing <span class="h-note">Hollow: closed up. Solid: closed down. Dashed: $83 IPO price.</span></figcaption>
+          <div class="plot" data-chart></div>
+        </figure>
 
-        <section class="brief" aria-labelledby="brief-title">
-          <h2 id="brief-title">This morning</h2>
-          <ol class="brief-lines" data-brief></ol>
-          <p class="brief-empty" data-brief-empty hidden></p>
+        <section class="matters" aria-labelledby="matters-title">
+          <h2 id="matters-title" class="h" data-matters-title>What matters this morning</h2>
+          <ol class="ranked" data-matters></ol>
+          <p class="note" data-matters-note hidden></p>
+        </section>
+      </div>
+
+      <div class="tables">
+        <section class="coverage" id="coverage" aria-labelledby="cov-title" tabindex="-1">
+          <div class="h-row">
+            <h2 id="cov-title" class="h">Coverage</h2>
+            <p class="count" data-count></p>
+          </div>
+          <div class="chips" role="group" aria-label="Filter coverage" data-filters></div>
+          <table class="agate cov">
+            <thead><tr><th scope="col">Time IST</th><th scope="col">Outlet</th><th scope="col">Headline</th></tr></thead>
+            <tbody data-coverage></tbody>
+          </table>
+          <p class="note" data-cov-empty hidden>No stories match this filter.</p>
+          <button class="more" type="button" data-more hidden>Show more</button>
         </section>
 
-        <p class="status" data-status role="status"></p>
-      </div>
-    </section>
+        <section class="milestones" aria-labelledby="ms-title">
+          <h2 id="ms-title" class="h">Milestones</h2>
+          <table class="agate">
+            <thead><tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col" class="r">In</th></tr></thead>
+            <tbody data-milestones></tbody>
+          </table>
+        </section>
 
-    <section class="milestones" aria-labelledby="ms-title">
-      <div class="wrap">
-        <h2 id="ms-title">Milestones</h2>
-        <p class="next" data-next></p>
-        <ol class="coupons" data-coupons></ol>
+        <section class="prices" aria-labelledby="px-title">
+          <h2 id="px-title" class="h">Daily prices</h2>
+          <table class="agate">
+            <thead><tr><th scope="col">Date</th><th scope="col" class="r">Close</th><th scope="col" class="r">Chg</th><th scope="col" class="r">%</th><th scope="col" class="r">Vol</th></tr></thead>
+            <tbody data-prices></tbody>
+          </table>
+        </section>
       </div>
-    </section>
+    </main>
 
-    <section class="ledger" id="news" aria-labelledby="news-title" tabindex="-1">
-      <div class="wrap">
-        <div class="ledger-head">
-          <h2 id="news-title">News</h2>
-          <p class="ledger-count" data-count></p>
-        </div>
-        <div class="filters" role="group" aria-label="Filter news" data-filters></div>
-        <div class="days" data-days aria-live="polite"></div>
-        <button class="more" type="button" data-more hidden>Show 50 more stories</button>
-        <p class="ledger-empty" data-ledger-empty hidden>No stories match this filter.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="foot">
-    <div class="wrap">
-      <p>Headlines from Google News, limited to Bloomberg, WSJ, Reuters, FT, CNBC, Barron's, MarketWatch, Fortune, The Economist, Axios, The Information and The New York Times. Links open on the publisher's site, where paywalls apply. Prices from Yahoo Finance. Milestone dates marked "est." are estimates from the S-1/A lock-up terms. Not investment advice.</p>
-    </div>
-  </footer>
+    <footer class="foot">
+      <p>Headlines from Google News, limited to Bloomberg, WSJ, Reuters, FT, CNBC, Barron's, MarketWatch, Fortune, The Economist, Axios, The Information and The New York Times; links open on the publisher's site, where paywalls apply. Prices from Yahoo Finance, Nasdaq as backup, as of the last US close. Lock-up dates marked "est." are estimates from the S-1/A terms. Not investment advice.</p>
+    </footer>
+  </div>
 </body>
 </html>
