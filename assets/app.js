@@ -2,7 +2,7 @@
 (() => {
   const TZ = "Asia/Kolkata";
   const IPO = 83;
-  const PAGE = 25;
+  const PAGE = matchMedia("(max-width: 820px)").matches ? 8 : 12;
   const DAYS_BACK = 15;
   const NAMES = /anthropic|claude|amodei|\bANT\b/i;
   const TAG_LABEL = {
@@ -98,7 +98,10 @@
         g.append(svg("line", { class: up ? "c-up" : "c-down", x1: x, x2: x, y1: Y(b.high), y2: Y(b.low) }));
         const top = Y(Math.max(b.open, b.close));
         g.append(svg("rect", { class: up ? "c-up" : "c-down", x: x - bw / 2, y: top, width: bw, height: Math.max(1.5, Y(Math.min(b.open, b.close)) - top) }));
-        if (hasVol && b.volume) { const vh = (b.volume / vmax) * vb; g.append(svg("rect", { class: "vol", x: x - bw / 2, y: h - pb - vh, width: bw, height: vh })); }
+        if (hasVol && b.volume) {
+          const vh = (b.volume / vmax) * vb; g.append(svg("rect", { class: "vol", x: x - bw / 2, y: h - pb - vh, width: bw, height: vh }));
+          if (b.volume === vmax) { const vt = svg("text", { x, y: h - pb - vh - 4, "text-anchor": "middle" }); vt.textContent = "Vol " + vol(b.volume); g.append(vt); }
+        }
         s.append(g);
         if (bars.length <= 12 || i % Math.ceil(bars.length / 8) === 0 || i === bars.length - 1) {
           const t = svg("text", { x, y: h - 5, "text-anchor": "middle" }); t.textContent = calFmt(b.date, { day: "numeric", month: "short" }); s.append(t);
@@ -164,7 +167,7 @@
       $("[data-matters-title]").textContent = "What matters this morning";
       list.replaceChildren(...lines.slice(0, 5).map((l) => {
         const li = el("li"), t = el("p", "t", l.text + " ");
-        (l.links || []).forEach((href, i) => t.append(link(href, `[${i + 1}]`)));
+        (l.links || []).forEach((href, i) => t.append(link(href, `[${i + 1}]`, "src")));
         li.append(t); return li;
       }));
       if (brief.date) { note.hidden = false; note.textContent = `Ranked by this morning's screening, ${calFmt(brief.date, { day: "numeric", month: "short" })}. Every line links to its source.`; }
@@ -192,11 +195,11 @@
     const about = (a) => a.screened || NAMES.test(a.title + " " + (a.snippet || ""));
     const tags = Object.keys(TAG_LABEL).filter((t) => articles.some((a) => (a.tags || []).includes(t)));
     const filters = [
-      { id: "about", label: "About Anthropic", test: about },
-      { id: "t1", label: "Bloomberg and WSJ", test: (a) => a.tier === 1 && about(a) },
+      { id: "about", label: "Anthropic", test: about },
+      { id: "t1", label: "Bloomberg, WSJ", test: (a) => a.tier === 1 && about(a) },
       { id: "new", label: "New", test: isNew },
       ...tags.map((t) => ({ id: t, label: TAG_LABEL[t], test: (a) => (a.tags || []).includes(t) })),
-      { id: "all", label: "Everything", test: () => true },
+      { id: "all", label: "All", test: () => true },
     ].map((f) => ({ ...f, n: articles.filter(f.test).length }))
       .filter((f) => f.id === "all" || (f.n && f.n !== articles.length));
     const anyScreened = articles.some((a) => a.screened);
