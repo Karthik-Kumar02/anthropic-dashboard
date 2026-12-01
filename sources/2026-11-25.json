@@ -1652,32 +1652,6 @@
     "screened": false
   },
   {
-    "id": "bb9c35fd1ebb",
-    "title": "Anthropic-Backed Startup Led by Ex-Hg Execs Seeks Europe AI Edge",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFNVR2RDLUo4QjN1elB1Y2RfSzVkTk51VkdiX2tKdHhXbWVZWG4xSjZQbF9UeWI4cHhjbEpFNklrdXFHT2RpekdZRnM1U3dlT2JnX2FvVGJMOWdIU01mNlhKTE9FbEdweHBCVDNLLWU5TEVpaWJCVEFDbnJnTnZsbTdqeWhxNGwxcURkclEtcWhkRzNMTnNaZkJMQU9ORVNCVURJMFJjQ2ZwQzlYeE9vNTR5dUEzRTQ2N0pOck9JVzhIdFpKc3hJUEdR?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-11-25T07:46:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "843c4ab3904a",
-    "title": "Anthropic, Nvidia, Micron, HP Inc., Dell, Deere, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iQlFOSngtQlZtTnpMQ0J4MmJsNGRhN3JoX2dqeWQyV2FPMkp4a1Mzd2JZZFc2bFNyZjVmX2FMUTVBQnFQam9VRS15NllJU2hTV2RlLUlFN1l4cEhVVzR0a0YtSEs?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-25T21:41:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
     "id": "6f4c4de10da3",
     "title": "Nvidia Threw an AI Party. Anthropic Wasn’t Invited.",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjNza3gwcTMwRGZuWkhzak8wdW42SlpaM2VjRmZ5aFhtTEc3RWM5QlItaHRqMkYwMy1QdDQ4ZmIzc243RkM2RTVqbEs2bXNtend6dHhubkJrbjRwTkd2UmtmbFc3S0NuWGRiVU1zaHBQdDNHbm5GQnRIUl8tZm15YnFXSmhNYWhOV2VOdE1wU2c4eXJw?oc=5",
@@ -1686,9 +1660,12 @@
     "tier": 2,
     "published": "2026-11-25T10:30:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership",
+      "competition"
+    ],
+    "why": "Exclusion from Nvidia's ecosystem could weaken chip-partner ties, a competitive risk for ANT.",
+    "screened": true
   },
   {
     "id": "5a7d09a43d9f",
@@ -1699,9 +1676,11 @@
     "tier": 2,
     "published": "2026-11-25T15:33:00Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "macro"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "3d832eebedc5",
@@ -1712,8 +1691,10 @@
     "tier": 2,
     "published": "2026-11-25T18:02:00Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "analyst"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   }
 ]
