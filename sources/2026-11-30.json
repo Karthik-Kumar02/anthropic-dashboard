@@ -8,9 +8,11 @@
     "tier": 2,
     "published": "2026-11-30T15:01:00Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "product"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "ebd081e09e04",
@@ -21,9 +23,11 @@
     "tier": 2,
     "published": "2026-11-30T17:25:04Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "Curbs on self-improving AI add regulatory risk to the growth case.",
+    "screened": true
   },
   {
     "id": "ab06486f8bd0",
@@ -34,9 +38,11 @@
     "tier": 2,
     "published": "2026-11-30T15:32:21Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "Calls for AI curbs add regulatory risk, which may cap the valuation multiple.",
+    "screened": true
   },
   {
     "id": "d27f0168397b",
@@ -47,9 +53,11 @@
     "tier": 2,
     "published": "2026-11-30T08:16:10Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "Delayed data-centre build slows compute expansion, constraining revenue growth.",
+    "screened": true
   },
   {
     "id": "3ca97fa0b59c",
@@ -60,22 +68,11 @@
     "tier": 2,
     "published": "2026-11-30T14:09:41Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "882f61d17bc8",
-    "title": "Why HR may be the bottleneck and the fix to true AI ROI",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGJGMEloRDJzdHdjSkduV0FDenF0Z0dfY2ZrQzNxY0ctNjJvcThwNEZHcHgzR1dzcWtETm9KY3VtVUZpM0poTl9JbUpQbUo0a1p3VnVLb25GYUZQY01pNjVrZlhPdlhLb0ZqcDBEaGFmeTVoR0h6c1YzLWNjUi1TSjJ2TTRxU2gxRGpHWWs4SndsTlkzNEhiZzlSZFlCd29nUG4zSmtoZw?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-11-30T14:05:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product"
+    ],
+    "why": "Delayed model launch pushes back revenue from the next generation.",
+    "screened": true
   },
   {
     "id": "4730184b5f2c",
@@ -86,9 +83,11 @@
     "tier": 2,
     "published": "2026-11-30T15:33:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product"
+    ],
+    "why": "Pausing the next model delays new revenue, though investors appear to weigh lower regulatory risk more.",
+    "screened": true
   },
   {
     "id": "350fc9a0867a",
@@ -99,35 +98,11 @@
     "tier": 1,
     "published": "2026-11-30T22:02:28Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8962ecc1a5f5",
-    "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FSjlTZzJZVXFWdmwwM3k0aWJkb2ZTVU8zSUhIWDRwLXFSOFhjejhOblVuQ3h3OEdfYnBMbVBwckFNUm1WUGw1OXp5MDhkZXpoZ2txVk1vUzRiaVdmMEYxeFZjVGo?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-30T21:53:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c7803cd7665f",
-    "title": "AI encryption scare ebbs, but new security fears emerge",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTUteFVvUWpubHpkU0ZSNm9kWnY1ellHWkVmOWpHQk9rcVJUNnBiZ0ZsV2dRbFczTWdGWlpybEhYcFhDYl90c2VDN3ZnbmZIVC0yc043LTJBUkhGWDYxMHFSRERzZE5icjRIRGFuXzhmVVBOa25ueS1TcGk4dXNWVjRqOXpzVXhvUmFvYU1JWXRfQ3pDUm1McjR1TXY3LVprMi0yUUxR?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-11-30T22:34:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "Calls for slower AI development add regulatory risk to growth plans.",
+    "screened": true
   },
   {
     "id": "61ecb2d779a1",
@@ -138,35 +113,11 @@
     "tier": 1,
     "published": "2026-11-30T22:57:00Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "product"
+    ],
     "why": "",
-    "screened": false
-  },
-  {
-    "id": "cf9c0f72e58f",
-    "title": "Singapore Courts AI Firms in Edge Over Rival Hong Kong",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnJVdU9kNk9xZWlVdFBuWlVxRXllTEJDOVVsdE01cHg1LUFGZ1RWb3d2SGY4VHJnOU5UdGljcVVJZGFVZkhLdnZEWnNrMWFEWVZub2dKbnlEc05CSHFkZEFZUVlBNlVaT2dzOUFjczBPTGlla2Q3bUN1Rm52S1RoYVZBNGRrREppbjg4MzRBcm5NZUp3SE1BX3ZNNTZ4RGJ3bjVFSw?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-11-30T23:00:06Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "f41c7fe6a183",
-    "title": "Giant AI stock listings undercut key source of support for US stocks",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWJFYnV3dDJQSUd2X0RwWnlSUnBhN21KWlZLWlMzbDNxQTlEN01YOWgtOUdnSUJYTE9Xc1pFX2dvUEVBS01PeW5sb2VPQjBFRzhubS1ZMXhfQjRmbmFmNGZjNFlqczItbFpObjRvaDJqSjJLdlpwNDlIX2pub2dUQkQ0dk5NZXljV0U3c0xSNGNEc1lmZTNoaXVsS3ZCaXpmZmJSYkJKNHcydHZVZ2VJc3RfZ3FvcTFE?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-11-30T06:02:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "5bfa6c2d9b06",
@@ -179,305 +130,6 @@
     "snippet": "",
     "tags": [],
     "why": "",
-    "screened": false
-  },
-  {
-    "id": "0cd05f404980",
-    "title": "DeepSeek Signals Expansion of AI Agent Development With New Jobs",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWhFai1ZeDlDZE5RSDRuV1kzNlJCV3UxbVh1VGowS0laMklLNG5qRTZXM0taN3pGdmU2ck1JeEdacGNqdUE2Vi1SLUV0UlZ4OE1ObzdLOE1vbVMwaTduWnB2cTVwRlY3T09xcjU2SThTNkM4dG9fVko5NElWc0tiNzZEenRha3A2RjJvS1h1Q1R0dWhhMWYtRWVubUo0RFRZdkc1SkstM2o3Y1RfZV9OeWJ6SFgxUQ?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-11-30T10:57:46Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "9fcadf4b1d11",
-    "title": "US tech stocks rise at end of bruising month",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONVRUS0MwcmJKd0xZazRESzBDNW8xX1dtX1FoRjdjQXE3VVlTbll5MUhTZkd2XzAtVnpnb01sV1lKN3MzOUhiMzh5OGhzMUFLUTBYT2hTdUJBYVVCR0dmV1dxQkpYOExrYlo3V0RBN3czamFRd1dRNDhUWlUxVHdYWlh4OXk?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-11-30T01:16:29Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "938868938004",
-    "title": "AI Stocks Celebrate as ChatGPT Turns 4. The Party Could Get Messy.",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMF94MzFuRFB1S2FnZWdWUHBpaFJrMGRDTG5Ub00yWUV3WHgtOFBtb1NJZHJheTZlMWtHNkp1eEhFUTc4WF9RYzhPZ3ZHVU93bVI5TENhN29oR215aVdYTnpIRjMxa3Y5YXlqeG1BNTVlWFZhYm5oQjhDVXNXNm1XUw?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-30T15:45:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "3b9966e2cd02",
-    "title": "Burnham Seeks Urgent Global Guardrails on AI After Cyber-Attack",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29TNzNGMEp3WEJoQ2FfQW5XcGVnTnl0eGVjX3JwaWJTTXJRTmNDc0R0dm5NdDJnay11WGhnMmFVb0RVZ3A0UENrYTNGMWZyNFBRcUtnUnVtdFpaWG81eC15aEViZmpWRW9Vdnd3bW5leGdwMnQwTWI4ZHl6WXdOVGVQRmFWX0VnUHk0b0pkWFI5dTdERTQtN3Y3NlRXYnBHZnBzZEY2b3RCUGlocnpCa2xrdmE?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-11-30T17:25:03Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c5770c8f5a90",
-    "title": "China’s AI entrepreneurs are trying to leave the country",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNHBta0ZXaFpMdW85NUUxLURCRVlxVlh5OE5QMUlLYmtGU2ZYb1BEQU5kNk5JZ1RadUNJVHM0dzNjSmtRd1B2cUhhdTQyeThxS3lVN2FsRU5lYXU1cUpyQjlSSlhWaWxsUHp5N0laZmN3R3J2bEtVdlpaZGtBQUh2dklwRW51S1FjNk41QkdiREdRMW80X3ZCVXM3OExxS0U?oc=5",
-    "outlet": "The Economist",
-    "domain": "economist.com",
-    "tier": 2,
-    "published": "2026-11-30T21:33:04Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "796d69b0ab75",
-    "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR2Z1bjBqUTR6N1oyczJWQmJTOUl4eDlCN0I1Z2RoZF8wanJ5SmRHc3dQRWpUOXIxWGRtbE5COE5DUE9VY0ZVZG9jR3Ywc0lRRzRKM3JwYzBSMXhSYUFUQ0ZTU3YxWmlfVkdfMmRKT2dFRlBFUlFzZXBrekxla1QzdXRkVW9FaWpsS3dFa25R?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-11-30T13:21:54Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "16cb5a1be9cd",
-    "title": "AI Stocks Look Cheap, but Skeptics Say It’s a Mirage",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUtjOGRZckRRUERwSU5yNFE0SFczdnJoV19fMFMyTEdXZUFmYi1NMVVQZVNzTlVJNl9rNU9ZajN2LWVXR1BUOHNqMkt2SWc4a2puTTRoc0hNYTF6VXdMb3ZaSGU4ZERnX29EMFdSb002cmZIeE5aRkxjMFZoTGhQYXRoR2pZejhubk8xZm9yZTZCS2JPcW5KZEp3?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-11-30T00:01:20Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "3cd86c3ae910",
-    "title": "Amazon prepara una ofensiva con sus chips de IA para desafiar el dominio de Nvidia",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzVveVlWWlRtdjhXSUhUTmRkdVZYM3BQVmxKWENzNWZYendzZm5mNGtDdkNoQ3daX2RyLVJOTzItUTIta25JcGpGUGRLQzBZUkZuTUxNRG9FMkZCTXBrcnpZVUJtYlRxeWJBRkt2UHRBemRFT042d001dldMbUMzd0NzQ3p3NUdBU2pydU9QWnJWbWNhMFJyQ1ZzSGNwU29zRGh5R0tkOWQ1QnFSZ2lXOWYtZGl4dw?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-11-30T17:24:18Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "0f9879a0d8b2",
-    "title": "Can an AI shopping assistant make Santa's job easier?",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaEJ6LXBIYjdOSzB5RnVqcDJGYkJnRTI3M2dNdXRnUnQ5OFJYQlpaZDZ6cEluTllkWEJkNXVoU3drWHpMb3ZkTmxYd21TLXVyeEZjaWtJS2dUaEhiQXUwQkU2RjlVYjFDQlZKeGR6YkRGdmJNWmVqaFUtRC1YazlqN2VMV1ZWTFFsTmRkVDlpT1prYjJuZlZSVllZM1pRdFE?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-11-30T13:56:16Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "56e77c1086d5",
-    "title": "Andy Burnham warns of AI ‘tipping point’ after cyber attack on UK welfare system",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX2tiZlh3LVV3TDFPbWM3TURuLVhiNF8tZlZFRW05Mlg4MVBJQ1gzcTNaTG5fRjMzSWVIYkducXlpbUczN2RyZWFzVkotQ3hIQUUwajZxVjZCbzRkWDRRMDZBTlFDcEdTQjJOSUY4ODU2OGYxbENUN2ZhWE1YR2JWQmhYTjk?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-11-30T15:21:01Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8d92e38e81c4",
-    "title": "U.S. Stocks Rise as Tech Stocks Keep Moving Higher",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVl6RnJ2VVVpRTJfdFlXQ3UwVDNlNnJUTVF4bFJXUFFkR0lLQjNobGVJc2RocWI4Rmh3eDlBOW5Nb3JmSmJPRVZfY0NQZ3J2VE5BeF9MdmNfVVd3Vmt5azRRV2F2UmpXc1MtNVRJZzhXQjI3Y2ZwTTJSUjVYX3hoRXJhRHFYUzNxQ3V0TlZSUGZmR2tLRnZZR3BoZkxjaU5YNnZhYm12WDRUQQ?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-11-30T19:20:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "5cd0ac40e2ee",
-    "title": "Watermarking AI-generated text is getting easier",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYXRRRXhMbzVDSFNDcm9KX3hKNy16NzhROHBMcENZM1ltYXg2a3haTzkyaW1Td1I3OGszX3pGS0VQUVBMekxDMVF3R2czXzFYTWtzc1FUUlVjOUVueGxiTm1mdF81SUVGX3pGZllnalVRa3dmenFNX0hLYmc1M1Y1WlkzWC1McWdDMnF4dmFPb2oxNXMwWl9scHcySjdCQjJldHpqckZyR3V5RVF0?oc=5",
-    "outlet": "The Economist",
-    "domain": "economist.com",
-    "tier": 2,
-    "published": "2026-11-30T19:41:54Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d088939277a0",
-    "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLTFmd21wUnpNdnAtYlRFM3pTc2hVaTZibzR4ejRhdnhHMkZEM1AwUmVmNTlsWm03OXV3R3B1Ulhnd3JYWnBWQ2tabTRpMVlCUkVtcW9lNTJkTWxMQWJNTXpxc3dsVG9JU2lIbXNTdGU4NG1XSnRWY3BzQUFPcEF0ZXRwaEowcGVwbzdVSFZidnU2cEZRM2lNRU1HaW9WR1U4V19fUDFlaDNCSDZCTHhFQW5JNHJyMk1xblhoOXpDZW9GVVZHUkVRM2tzVjU5b1E?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-11-30T19:25:53Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "35b6a257d1a6",
-    "title": "FirstFT: Jensen Huang in Washington",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGRMX0lzQ1NjeV9hN3pESDBRaVhwMFhtT18tSFJsQllNSlhiZzhOdDdPbC1rN1NoR2o0QllHekNyN3Z4WHNvYnV6UUxoZ3lYS2xTTWx4SXhsT1kybXFwdllINmFoTVBJNlViRHNObmRPV0F0M3NsNTd0U0F1R0F3UDRoTHk?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-11-30T21:21:53Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c085d2dd5f62",
-    "title": "SpaceX, others cut from Golden Dome software contracts, Bloomberg News reports",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1BCZmlYQzdNQlZRbEgzdFVDb0s0cTViYUxJdnE0YzlET29NZS0wam1XWU80Y1JmMzJUVVhBR3lSeXRmcU5MU3pndUZ5SWlwWHJKLVZlNHJGaTl5Z1gwZWdnSk5CX0RWalhOaE54dVpLRjBjaENsSmh4Qmw1ckFUWjlBbTV4Tk1lWWhpZHNGNmFxLWxJZ3RkdzM5QjYwQXotQ05NQ0RCMUFwRGE0b0tXakh6R0ZQajJWZFF3MWFhbE1pazVNXzBsRTNn?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-11-30T21:50:14Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "2dc59fa9a97d",
-    "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmRCTkUwYmVpYzJxOUpNVGhMcEVKcjh6R2NzTXAyVDFKcUJqNk5McHZpbU82U0tFVWdUOThGZ3Z3eU0zc2tYZEtyTFVhSE9PdGFGOWc3RVJTZXN6UFhrcEJVMmN2N2dJdkRYZ2NzTVJCWlhfU3IxYzdENzNBVUZ4WmEzeEU?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-11-30T14:53:05Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "5b1d88da853c",
-    "title": "AI trade's wild November ride batters Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMUFoX3BOa3ZyYzVrUVU1bjZ0bUFWNTJFMzdzX1VEcmRXTU1QSzJhMThTcWR2UHFfRlpPbW9RMlB4a1V6Vk81ZV9lZ2JkRmpUcjZRbjB2bV9KQjF5QmdhcnU5Zk16QzJlOTZCb3BLdnhvUXR0LUwxay05Z29MaUd4cXg4VXFUYmFzMDRudEdmQ3gtMEw0QktzOVJlV29jRVVy?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-11-30T22:45:54Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "e4592d83ae8e",
-    "title": "SpaceX and Tesla Gets Closer to a Merger | Markets P.M. for November 30",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGVlbXZ2TWZxdFcxM1VkVHg1MnVJMHAtNXhHNWdEdVI4c3pTYTZEdW5FQXlCdnVmaXRfendhUXY3T1FVcWxUTWREMEJ6NEpRRVdXUlBHYjY5NXVPaFpNeUtTRHpLZmFyVk50ZVMzYXhkMkY0c3Z2eW1hVVFGUXJhcEV4Q3BqcmFaUXc4?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-11-30T21:28:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "0783579e843b",
-    "title": "Clariant Agrees to $4.7 Billion Acquisition of New-York Listed Ashland",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0NCU19EbDZ0VERYb2V2WEpPb0VyTW9fd093alBESnNVWmtlVDZSbHV6S1FsOHQ3MEx0Ykc2NzFXMmpBVFZFRllOcDVadG0tSWFHdFc1ejFBRHF3cnpJWVQtcWoxeVY5bmFIcFp5NTdrTEd2U3BCb3BEel9sbEc3T2JaenY2ZDM3WmdIeTBQNGlLMEFrbV95dTY0RFNsRWRhTm8tQ2xCcGFEWVlVX1M0UUF6QQ?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-11-30T07:50:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d22450f46453",
-    "title": "U.S. Stocks Rise as AI Rebound Continues",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkhCVzE1TWtjbjJoR0VKYTlneTRreXNJcHhDVVpIZXFrRWhJRDNrdzlHUlBIZXNvZmVQUE9INENncEd4TWxjYlFwVlhmTDB0SUN5cVRDLUtpQ0pReHdaQTFTbURlMFZ0eEFhemFrVldxUnBRbmtFaEZPZG1sZ1MzWE5rTzV0UXJFLW9V?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-11-30T21:53:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "2bc4f22b2784",
-    "title": "Gold Futures Fall for Third Straight Month in November",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGJaOVkxU0lHc2gxT004N2tYSnBaTUJIWU1RUEpPa3ltMVFtM1U0SXVITVl0dWZoSjQwZmREMlFoTksxZlJqdk9vVTYyb1N0T0VGb0JNQ2dsQ0xyWnRmVGV5ZTdYaEhpaV83Q3pteHkwTnNFRXdFUnNsUnhPX0t5VGU3N0J2TVgtTFY4MXV0am1IeGViT1dUTHZn?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-11-30T19:33:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "03c430b84c41",
-    "title": "U.S. Natural Gas Futures Decline on Mild Near-Term Weather",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3lSOENtXzdTc0RxSzdqdDNMRk42dHVSM19XekFTLWVmNlpaSm1rMC1HdG5QaEJSdDFlcjRFSHZzSkNPbF9KUUFINjY0TGtJc0NQSDN2RGZERnp4S1IzRjNGYzBwcF9va2JQWWpDU0toaVBpQ3BTcGhoMU1NMGtkSUV3ZjU2TjM1aHdfWmtYWkx5VjlYNkg3MS1aWUdROEQyd01GM3hQYnRST2JqVjNHRGRJQQ?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-11-30T20:44:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "cb45fb9d3716",
-    "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkZRQVRhTDFxSXFNTWxKSHM0RFFrWGVQMjc3Tl9aVVd5dUxOUjZJeXRkOHNkdVdjbWktdjM5U2x2anpBQjJDeDh0QkhVdFBTRjJsZi10N1BQMk8wX010SFp4cnIxQTBtWjFNdUowcU95SVhMRTFMZDdneXZKZ2Jsazd2TGg?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-11-30T23:19:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "screened": true
   }
 ]

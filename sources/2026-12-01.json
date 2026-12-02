@@ -8,9 +8,11 @@
     "tier": 1,
     "published": "2026-12-01T00:14:00Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "product"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "a0749ae82fab",
@@ -21,9 +23,11 @@
     "tier": 2,
     "published": "2026-12-01T08:30:14Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "product"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "11565b8b7b48",
@@ -34,22 +38,11 @@
     "tier": 2,
     "published": "2026-12-01T08:59:05Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "product"
+    ],
     "why": "",
-    "screened": false
-  },
-  {
-    "id": "f6dc1a99e49e",
-    "title": "Anthropic, Nvidia, Bloom Energy, Marvell, Cerebras, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTFVqZHRjQUMyQV9ycnZxa0k2SVhFSGhESHRsRXB0OUpJMWFabmJFYUotNnIxTTRuZXUyeEU5ZzBPcFBDNF9WYXpXbEJsYXBycnZtWDJNSlZITVhDMFFDbGs2WnU?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-01T13:57:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "103ff9858bee",
@@ -60,9 +53,11 @@
     "tier": 1,
     "published": "2026-12-01T11:19:41Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "product"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "453ac25fee15",
@@ -73,9 +68,11 @@
     "tier": 2,
     "published": "2026-12-01T13:20:17Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "A bullish analyst view supports the valuation multiple even as sentiment cools.",
+    "screened": true
   },
   {
     "id": "8fe873016adc",
@@ -86,35 +83,11 @@
     "tier": 2,
     "published": "2026-12-01T05:24:37Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "23b65a3f123f",
-    "title": "US Futures Rally as Nvidia’s Surge Ripples Across the AI Complex",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVhzaGdvRDJVdENKMXctUU5iVTBQenZYZWtidG95TUNNczdRYWc5S2xkUklKM2tWeWR0cERJbXlsMVR2YllnMlhOeXNJUzBWSFA1NEZvZjVWLVo0V1hoeXo5UUZ5ZkdjV2U5OE54VmdaQWlsNkQ5dlhlbG54bDI3WW5pSDlMaVNQODMxMHM1UUtZSGdfUHpURjZhRzR2a1NOZDJHOVhTNFZEXzh2WEJ4S3BtZGU2QQ?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-01T16:31:31Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "fc2c32cf733c",
-    "title": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzdlhETXluXzBZV0ttaHUzb0QtTk9SV3IzT1ItMGpha1hwb1c5Nl9kMjBHTmotX2otQ01GeGM0OXRaelBhNFpOakRuNEl1MndaWGlEWGJ5ZkxJNFZod3JmZ3RNaDFLdkZQRl9wUGZsMFlTS0FjQWhz?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-01T15:57:52Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product"
+    ],
+    "why": "Next-model delay pushes back revenue from the new generation.",
+    "screened": true
   },
   {
     "id": "634506883ff1",
@@ -125,411 +98,10 @@
     "tier": 2,
     "published": "2026-12-01T13:26:13Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "822d0c65dcff",
-    "title": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlg0MHhXa3QzRkU0azBPblNqa2toWkdhQW5MT09FTHE4Mm93a1I1YTYxQWdHOVdSbWpjcUVETkVNTWwwdWhnUHVfRzFOVW5mZmNnazFXNGh3SG1mdmVHN0tuOVBTN29QTkpNTW1PTXVVY1h5ZERqVzVUSzlNZlVZLV9XUTMwcGFyYzVUd3FfdDdUOXBiUXlBaUZ2OTR5SFVTSUg3Smp6OXVkOXpqb2RGamtB?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-01T14:35:25Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "eacb51431410",
-    "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN1l3Z0ZXR1ViNk9ZbjdfQ2M3U0NmLWlxN1NtSUotcUVJeGdzWGZFaFdnbTE1eEFWUWRkTzlXZHM2eUdDeExsQzh4amp6WHlER0U0S1M2N0dMR1Vzeld4SEJtVnBZMW9NSUc4czIxenk2ZTlMWXV0MDZ5anJwUmlRQmNWSHdLcUROZmVNZ08tdXE5Y0J1bUotc0ZrdXkzbm5hUmozZE9DYTV0a2RDSFF1MNIBtgFBVV95cUxQV3Q5QldOMTBfZEIwcGFtaXowMFpabmFXdW5xOGpJQ2x4bVRoOUsyaFJUaGRraXh2eHEzbmFpZDhhY055MVVLUUlrc3U1SkFtQ3cxTTlSVkl3RkZoLXpTQ3hMc1VIWXBhbUNKUTJERXBtc0hNb1RJY09IZEh6dEp3R21RREJta0dhMzQwdnF4NGJrSlR2N182WlozVkt0STl4TmpMZVQ5UDA3bXdiNFYyMFU2OUtrZw?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-01T13:19:09Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "0413c091e0c9",
-    "title": "OpenAI investor doubts grow over valuation and cash needs",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYmV6Ql82MmpuUXNxZlNUY1dhUTNqSlBmNGJOdkpXT0FDZVlqUDdEYXRNTjNqMktBZ2VPN0FPemNfaHBxTXNTTDJ2Z25rbWloQkc3Xzg2dTVkYlFyWVpEb1daZWdYZ1gwaHpaZWoyMDc1Sk1COWxKUHpWbXd0RWxWNVBZMWY?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T05:09:53Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7cbddf7cb9c3",
-    "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YaGN2WkRMNmtueF9rZ09YUDBZc2pLM1NqZDlVWGt6QU1PQTRGRU1iYzFKQlBNcTdaeVlldXZKdkxxVDZMQ1cyc09FR2dzSGJaSy1FRzZJMEdNejlERUt5cHVrTFJSMmNIZzRaVU15MHliUXNZZU1PbtIBfkFVX3lxTE9sOXpjUzJmTnhQVHRMRGpUY3pNS3ptemRYRWFSY1dCbWtORC15M0g3VkZTcXhpeTdPWXB3NnJtNzNNYW5EY0t6TVYzM0kzNE56S2R6Vm1wZG1PZHQ4eDdMbUZsejZyMzBuT0pQV2ZfYlktazRTMHR3bkgxVTVQUQ?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-01T10:00:01Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "b278e27821c3",
-    "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xUFhacExBVDZONW42Wm1Lbm8xZ0o4LS1RV1ZmWkRfV1pCeVR2UmFPdzZudTJpSEJuQlZtSGF5MGc5X1RKVWxLQ0xiS3g5Z0twRzBQSDI4MFAxMEM5TzhLUTBVUWdHRWNEQ1k2ejNKbUlTZ2560gF6QVVfeXFMTngzMG5xTkRpRlJBeGpYMTZadENSVHhiUU41U1k2QWhlWjloRDh1V1FqMVJfa3M0QnB5aWszbW9NOEJmUjF3UXF0cVVuUEJMQ1BENzhpanp0R014TFh3LTA1RkJ1cTVGMUJwRkptTzRqa0R2SVBhUTlrRHc?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-01T10:00:01Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "0162f9646b1e",
-    "title": "Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1RHUUFnMEE5bzFrOG5VSVE3Q0xkT0s1S2d1dXB3M1h6MWpYWUJ0Q1dKZDlXNjNZN1J4TDZTLS0yWUlEdTlLS3NMeTh3TkZ6Y2dZQ3VkUVhkbm9sei1xSmFmY1llV2NuZ2FtNW9mOWNkQkJMMnMzXzUzandmUURDWU1vWWFCWUlSb2ZJZDN6QVB1RmZVLVVVeFpyakRpZTZQVHBRVHFHa29fVjRENkhpd1dDMXVJZw?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-01T05:33:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "6b78ad895601",
-    "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-01T05:12:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7defc424acce",
-    "title": "OpenAI’s high-stakes fundraising",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUotUmNIdEhRNE1qcUVUcUNXT2pSZ0F1VGRGNTdLSndranBHN0hBMVVaZllZLTNiT0pQWGVTdS1JNTVuMmlxcXlrblotbmZoMDlZU3hOWGZLVGhCeUk0ZUNnWXZPTzk0M0hSXzBIZFVEaGh2MG4zVnEtd21EcGp3Y2NYNlM?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T05:00:38Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d989fde0bee6",
-    "title": "PODCAST: Valuing OpenAI",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNREhoNWZtUWFuN0d2bTBZUmFPNUNvWjFLWUJ4cjdTYVAzRUVDWjFlUHJHdVZIb2tIc3UzeGFRT1FtekM5cFRjeF9fejFJRkJvblF6aTRXQUluaExpTWtEd0xGNHRGdTZYTXdHazBkcVRxdlVzc2dTelpYanpTaWtUVlN4SENpdw?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-01T14:36:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "08e27ec12b9a",
-    "title": "Bernstein says Palantir is primed to jump 60%. Here's why",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5acm5CM09STnBBNG8zRFVtajk4WGVmcXd6ZE95UkJOaFNZRmEtc2szV19rcTB4bkRndVV2OWYyd284a2RsUTNiZzRxbTZKbTZFT2FnOEdDRG1GVFNlNTRFaTZoMllFb3NOdTJfYmtzRUNTa000eHZJ?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-01T11:41:57Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "794c0a05556e",
-    "title": "COMMENTARY: Morning Bid: Final hurdles of wild 2026",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUxtdldJN1lld0VsS1BSVzVEbDBQcUNvdFdTLXk5dzA2WmF5WnhFMVR2Y0NLOFpmTkV2S3VXcWhlM29BSWVRMV9vRWMwdEhzM2MxMzdUT1NmcjdySVRaYU55bXBwdC0zMjg3WnNRVlpFZ0RPSWJPMTFqUERQOUZQYnFZR0Yyc0J2cVZGV1BiblpSRmpFVHZZ?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-01T11:36:36Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8a00d76a7ada",
-    "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-01T12:29:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "1b05dc0cb5ae",
-    "title": "Insiders Are Loading Up on Their Companies’ Shares",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWC1reURNY01PaVpLZHloSnlnSGdZTTMzZ3Z1UGQxa1NNYTZaVURMSWliVnFQeVM3Tm5oLVdVVnRycjRsalo5dHp4T2NVWGFxQ2ZKUHVBVnZqempUOGJNUkVac2dGSzZVT0FQRUcwNzhkZEZBQVBtdTltY09YMEQ2VjdQMVA4VHZ3eEg2QVVwYU9kaWN6QjdGMV80di1hSjJtU04xOVRR?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-01T14:48:31Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "282ec9d1e33f",
-    "title": "The age of AI uncertainty",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMF9QN2Fwd1h2NTA1QTVPbUtGWlRkZXZOVnpPZXNROGI5amR4aGV5U2E4cGxYQ2RhM2RFNWx5U1BMcnFGYmlnZmJ3MmhNenZySEpyRXY5MzdLcmw0YnA1dERqQ3pWT09UUGJucXU4dVE1THpzZ0RBV2w2Y1VYak56Q2tKdGg?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T05:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8136b457da50",
-    "title": "Nvidia to Tout Space Computers, US Production at DC Event",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeTVOY1BEVGEyaGdPSTJ2SjUwUHl5RFdDZTVGcEczeUhIX1NnZE1FSjYwd3A0em5WSHkyY25rQktCZUo0NHFLbGRzNzJhdVZDZjYxSHd6TFNNMGJrV2w3bVVhd0lQaXF0dy00WU1zclRCMjhERzJRM3ZoRGN4QjNvNFFDdHNkV3ZCMTB5bUpVRUdwMjI3WVJQellxdDRicHVDTGllcldHcXV5VEY3RnIyYzlTRy0?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-01T14:48:32Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "25908592284a",
-    "title": "The Fed Shouldn’t Raise Interest Rates? Get a Grip",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMnpTZFpJSmFoWk83MU43anRTbU1uVDZMVVRQSnVueFNjZ3hKbHlaOWJLSjdnZ1RkMVVRUDZldmhVMnQ1TGR2TTdzT3JfREVucmkxeWU0eVVKc29LMUE0M2VoT09ZVnExSUlhQWVKX2JKbmp6SXpkNUlUUjdiNThhdEs2dTlDckp4MmR6SEtPelI1YzhDeXhGZkNYWVJlYjNMY2JpZ3g5WHlHZWwzSHAxVWF5ZkREQlZiLWxabA?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-01T10:00:06Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "378bca70d960",
-    "title": "Jensen Huang says he did not give sensitive information to suspected Chinese spy",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeXNRajZSRjNHUWhTOTI3dmszTVJ0YW9iMmRWamRkV3VfaS1VVncyTzktSTgzdWhVV0I2TFN3V1pqTDI1aUJFRmxuRU9OUy1hTzJSZ2FQQjNWV2szMWhJM3I2RXRDNkFFVUg0WFFLcmxxeGxKbXl1TmprdjJXUi1HSmJic3g?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T13:45:38Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "0c8d9b639626",
-    "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3R3OEZUdkFvdlhDeG8wQ21vM2wyUXZMRlAzZkJHNlBTUEE4bWp0QS1BWnFwc3NRRjlZTmdCS0sxWWx4MkpBelk2a2RyRmNJdlBhMC1wX2tXYzNCVm9CcXpyWTNfd0l5UEhWeGhoSkhWRHFHNk9hNVdLRHJmMjVUcnQ3Ylk?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T01:19:41Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "bc4fc4862136",
-    "title": "ChatGPT Turns Four With Warning Lights Flashing",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVhfczlPM19EazkwRzNpX2R2MlU3MV81UWprNHotWGJ0V3lzd084SWFpY000NVJfTlBHTUVuSTVPUlFFcEUtYVAyM0gxRTlBRU40eVRtbGtaMWJyTElFTmtCWmZlTGpmTUNlR3R5ZGdKR21iMkJrQ0I2UTQySmJQZWJsQW9nUVhtcUxYeVkxbGJzajJiZmJfOWp4WGxOQVhKeTVabUJFWQ?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-01T04:28:51Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "32b7c48b9ab6",
-    "title": "Situational Awareness 2.0 Is So Crazy It Might Just Work",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnU4ZXZTbWJIcDB1WEtMMHVyaUVqT1dEYllqLXNqUDRqdkRoMzVHYkRuOTRJaUh3dnRlczBEdEJVd0I1YTVCN1dGaXo1RG1SQWRLRW0wRUxmd3ZNWUtaVXpvU0FuN0Vmd2JNal9xbWlaNnF0UWpMX1NlNzg0SjRkYnBJcUxTZ2pnLVpYYXlQNDF6SV9uR1Y2am1GLVIyWUFQVmROc2VEZnh2SmVINnpobi1kT2F1MGd5eEtlZnBn?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-01T05:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "9b76cbc3dd39",
-    "title": "Banks must speed up efforts to protect encryption against quantum threat, says Lloyds boss",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmpvSEpPNG1qWEpSWnFDUTFQdHVIaUZoZlF3ajZfLXR3S3RHdW9DTnlpNDRwVk1XYTYxT1EtVFhUOHJDS1MteDRKVHVlcWtRYV9vSGxEQVM3RmE4LWFiZ2xkSTI2S2wya2c2blg2Ym9kVkJyT01LdUtOUkRWV201SGJQMkY?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T11:09:09Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "203d3e51b83f",
-    "title": "FTAV’s further reading",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDbkhZU193VHRscW94STd1RWtuT3BEWWp2MlQxRHBvRjNxa3Q1VHBQem1yMWcxSloxZE9Tdm5CMk9SLXl2ZFk3T1pYWHNIem1ja2c0eXNPYlczVnU4bkpfbDNIUVpNT0ZkVWZaczVBMl8?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T06:30:45Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "55d840858fe8",
-    "title": "China Warned Funds Against Heavy Selling After Stock Market Rout",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjM0Q2RNRVVWM2lIRWJBSWVXWHpNZFNlVXFPYkw3MjhCbUdwbVpYaTF0RjZpbUJNczVIQlBjdWtQUFdsanR1VGcxZGFxcDRzUXFSZWczU29NUGdRUTdhZlo3Nm5vbU1Pa2o5TnBMa1hZcjlxUEJxTzBkRjBFZ093c3dnbkdtd2tfMlpncXJFSU15NHpBTkZjU2FPX1pmTVlpLUFka1BJV0dQdHRRZ2FfalNsaGNRQQ?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-01T09:30:37Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "80c131c35497",
-    "title": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXlNVk9YYWlJXzlFdnltc2Q2eEZuNG9faHo2aldmZDhrZnFESDV3ekcyVEJEYk5WalMtODVnRkt4SG5WV1FpU2ZHWk5sRTRmWWtINTFlU2ZFSFR4Z2ZHeHUtekZVVFhURDEtQkVsNXBVOUx1cU84YXNJZEZSeXFTNDZkQ2w?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T05:02:49Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "aaf9994094f1",
-    "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81bTFVaEc0cG04bkxoUk1VNGZJcXJPZTQ2aE5XRkhjUkd0V0kzenhsM1NXMnRvWXJDSlpHOGc5ZEJ3Z3BydmZfZklzdkstTzVOaFhVVTg2aHFwTjI5VV9lRkNySlRDdDRrbzhXTEJNOGvSAXZBVV95cUxNVU1DQjQtOWIwTXdDSkhGcExmT2FoUjFxY21YZFZIeVlPSGxja2xJeFl2NHVrMU9vWVgyYlo4OUtzdS1fUWNVZ1BicUhpTHdtN3ZyNjBSNUZFUl9sRjBCanFyb0dmRTI1UURaQmc4SUMzMTk4TzNn?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-01T06:00:01Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c9fe24f5bce0",
-    "title": "Trump and Huang can’t save each other",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjJxdm4zb1BKRlFrcFpyYWx2anRBMldWTF8yZUFQY3JOUTQ4THV5cUJoWjRGc3RQNjlSU2tvQmZMOURIYVdFZEJyaEkyek0wVVh4N2ZoQ2xkQWxlNkkyb3dIclpTem1acUoyQ21ZVjhOQmloT01PQ2lOUHVoaDh1c2RvdmY?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T12:38:55Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "9647b5ef49e3",
-    "title": "Insurer ASR Nederland Sees AI Helping to Shrink Its Workforce by 15% Over Three Years",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3VhVlFTOEdKLTRuMmNkUHlSX3g5Y3BjTGxQeVg4WWkwbi1jWFY3ZTRRN0FRc0ZZNlVvRW5zckFhV2FySzBqOFZJLTgwSjB2QkQzbVRKQVU4VUMyYW53N2hfM0MzVUtDclowSE9mVlVaamhEelVkc3pkTnp1WXRfdjJYVi1sQ3BXYTVlajJXamZrd0VqWmJzTnVHTWxMS0RsbWRvOXVob0pfdnBIYnNreQ?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-01T09:52:34Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "0668a6ef1ae4",
-    "title": "World stocks kick off December with gains, dollar eases",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-01T13:37:57Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "f57d123a1c92",
-    "title": "Nasdaq Ticks Higher at Open as Markets Continue to Stabilize",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2M0eTNiWjc2eFRlLUdBeXlVQzVkOWxucU5CY3Q2a204V0h1ZlhpdFZERVFqdEVOSEpSeElKQ0hYNFQ3NUZXdkt0MUZzYmlRUF9QZUpwV0RlcG1xM09tZ3BJQXV4X2wtazB3WWxBZ3ctWU93Ul9aYnV2bHhGUlVSLXZiMGFSdmVlZERBZUI0YXpPWUZod1dyUU54WVktTlN1Sm9PQnVQVDdsQjY1VkE?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-01T14:52:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "6aae1dd39012",
-    "title": "UK house prices fall for third consecutive month, Nationwide says",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazVManhRcFk2bEZ3eVVXRGpucGdxRnFGbmFiTHN2MjFKTTFaeXRTTDMtQTBxeDRIa0ZVZ0JaQVBQbG9DNDZPaDNtSnQ2VExZUjhhOVpiNHdZV2VpUWhSNGlZeXM4b08tZUQ0NzZ0TUxLUlhpVldIeVNYT0I0dWNITFZlZ0Y?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T07:54:05Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "affbedf528a2",
-    "title": "Jewish settlers attack West Bank churches",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjhsOTEyYVAwb0RpaTN4R2RxbWRqUDhmendzaUVQekFpNW56a0xjY2F5X0ZXWGFQQXVhODhNd2dKRmNKM2ZSTTVtOXF4QVIwUFNQNTA2SUcyd0M2U3huVVdhdC0wLVVEVmluZUZqTER1b3NtcXVnV1NhOG9VM3JmWEZrdlk?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-01T10:49:45Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Analyst rating moves can shift the valuation multiple, though this headline gives no direction.",
+    "screened": true
   }
 ]
