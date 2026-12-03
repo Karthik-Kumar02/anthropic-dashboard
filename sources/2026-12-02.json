@@ -8,9 +8,11 @@
     "tier": 2,
     "published": "2026-12-02T19:24:28Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "Encryption-breaking claims invite regulatory scrutiny of Anthropic's models.",
+    "screened": true
   },
   {
     "id": "156a9be571ca",
@@ -21,9 +23,11 @@
     "tier": 1,
     "published": "2026-12-02T14:11:11Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "Wider AWS distribution could lift revenue, though added cloud compute costs may weigh on margins.",
+    "screened": true
   },
   {
     "id": "56a8ce4bf538",
@@ -34,216 +38,10 @@
     "tier": 1,
     "published": "2026-12-02T14:55:36Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c4d3457050e2",
-    "title": "Watch Warren Buffett On His Legacy And Living A Successful Life",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2VqWDlHSzdnaURfaXRsd1Q4MDdBSmRzMHJ0a2xRV1lNaThQbVdRQkx4RnhwZlZRVHBqN0JTNnNtcHhlZ2NWWVpJT0FFZEJCdlZPSnJhaXFtV2xBZkJmYVZnTzkwa2NPc3hvYmRVQ0JDX1ZnQ3hkZy1TdnAzeDlGRmlsYl9veWkxczRjNlpRa3JoZDNLSGlySmxfUngzUmpUWkY3bm1ZX3JQNmdo?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-02T12:08:14Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "6fa63819e143",
-    "title": "Goldman Raises $6.2 Billion for Fund Holding Anthropic, Revolut",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMjZHYk1xVWVRMzJVSEpfYThscDRYVEM3ZnVIUXJtWXBqQmJwNzR6UmNzeXVhcXJMSTFxTmtPNWZGTXd3Y3pUYUtnaW1NMVpCWjJQOGRhZ2RCSFZaclFFS255bmNrM3NPYzMyUHpfSnRtS0RsYVluNjF0Qk5oVkdqRGl1ekM1Tll4UjBwYW96d0VmRjVwUWZFTXJwS3dGUGtMWnBrNjBuY1NiSEUzd1JwcGp3?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-02T12:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "bc0354913b7f",
-    "title": "Watch Warren Buffett's Words of Advice, From the Archives",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcHd2YXJNTmdjdVdwT0ROM3RqRENsdDFHeEh5QmE0c2dZMkF5QTl4eElHcTZDZExDQUxXZ2dVM1Y4aHhxdTNCbEtrVWhfMUktVWhOU2N4SXA3N2FUd1c5MHJuVkJiaC1BbWtNVWhFRmpDZHc2bW5qTjBnY0FncThwR0l6c0lZSlY3ZWNLMTVKbWtkSVdLRkJMcS1lQ1RzaldoSzg3YVhPVkY?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-02T00:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "2d6e01d0de1f",
-    "title": "Nvidia CEO Jensen Huang on Capitol Hill again on Wednesday morning",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdkltTjZENHpmT1hicXNSak55aktFNkdaMWlHcjJTZDA2YjduanpjSE5vMUZHUkRuM2FwSVpVSjVvUm1sSkRCbWozUjN1cUZhcE1IeFBycTF0VEJLRnNNbEJWOUktMVp2TUd3b082Q0tpejl0QU1CWTREeGl6RFFiZ05sMGYyRWpSc282MERfc0dYWkZxRWVEVF9BYldTYldUR1RwV3pIV2g?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-02T14:39:43Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "29c5a9d63da4",
-    "title": "Watch What's Next for AI Regulation After Jensen Huang Hearing",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWh2c090Yy1xanczaEdBMm44TXBhbERRLUJ6VWxpNmNDbVdVbHNfTUF0WGhhbjBTUHBtVlZESld5V1E1UkNObXFnRnJ3UlZaemYzYW5YWkJ6YWUwd2JLdjRPR0FNZC1zYVFaT2RCRnItMC12RTVDV19UbHFGZnQwUXM0dmo3WldZQWtpRmg0ZHZzN1RpcmJ5ZEpVMXNPYXB4OUVaYUtQSWhDaFFUMXZLZQ?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-02T00:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "3c3874da2d47",
-    "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-02T04:19:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "5195df45ceac",
-    "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1RGbWROVUluczdmZlpJRWhwSXhNM2k3aGw2b2g1Ty1VMkZnMzg2VHZmYU9JaE41Rzd3dnpkbWFoSmRIMUt3clNxS1UwTlN4Tzl4UzhuUW8zb29iSHJEcWt0MWxtcjZRUkZhci1YNVFFeUpqcmZqZ21qc2ZybnlOdDIxS0hUTDYxWHJJaVl4bnRTOGkzR3RKdG82dUxkRV9RbHJjMEt5TFllalo1NHZiTmpRSXczLTFDblNYRXFuVGV0UQ?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-02T02:41:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c5ace33f962f",
-    "title": "Top Pentagon Official Defends Nvidia as America’s ‘Crown Jewel’",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRkVGdl90Q1g3VXRjWHJ1cG42M05zVEYtY2dYUERZSmxKaFNQQjg3RkhOX3VjQ042MVU0TE03dFNMb3Y5SE9xb2E0R3dQcWE5TTBJS1ZtRHlLVFgzS0U5Wk1vaGVKMnNGenF4eEVjUGoxVHptN3dhai1rVV9Fam5QaHFGdVVJaTh3X3luXzN3MjVLZEN1WGZHYjZtdEphME9RMFA4UF85X2FlM3c5OFY4VHRR?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-02T19:58:45Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "b1e236976a0b",
-    "title": "UK envoy reassured Trump officials over Andy Burnham’s AI push",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1Q1ZVpvNUhMbG1uSGxJX1RPOXFteWpCTGtnWWpBeGI3UzJnOXNMY1RXR1FYV09aQ2NnZkNWbnNYNGU1QVZhQkwwc2g1eG43TG9ncldjczUxUUZYRTQ1OFlrcnljTndyakR0cUZLY1F3N3V2OFVRUlJnS0RoZ1RFVVE0dGY?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-02T12:23:07Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d28d1af7ee84",
-    "title": "AI : Why Did Britain Spend $300 Million on a Single Computer?",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkdwWTVwWEFRd0JpRXdGTE85Vi1xSGVlNTFzVzFjV2toRGJiamt4anFpbHhmRUFIdVM3YTBPV3RrYkFMUlQxUzNXcER2WmNLcUwybnpPZEFnbGlkQVZ0UUxnNHZxQVJSdEs4ekszbTQ2WmpadVN2c2preUlrSmJJN3BHWXBTaDVmT0ZINDAxV1dvbVRFVHpqSmVrdUNKQVZ6VUMxcGhDZmFYZUtEdjhEYg?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-02T05:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "a1d8a174c7b6",
-    "title": "Google’s former top scientist raises $1.2bn for AI start-up",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkEwck9LZ0NHUURCX0UySXVRUDdsbFlwOFZJUWVpZnh0ajVxc3BMcURXY25GcFhaNmJpY25DWWFvRkQ5VWxaRlBpYkxJVkpqQkthUks2UEhmekRQendmM2hGeWtFYW04Y2VOT2QwT0Zqa0RJQ3VLVDA5Mkc0dnFTR01JX18?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-02T15:01:42Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "dcfb12b9d0e4",
-    "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YaFVwZEwwd3lEQ1VRZUwxVlFQcU1ZcnU4UHU2NGVrX3p2RzVMSHQ3OUdJUFR1NmxTVDUyQnhBbms4QmhBclJBUXM3emtTaVlGNU1VYzNQR1pHWmp4VTN1U2JCMGFNYnlkYVRITzZQWGJxWmpaUDhQUFRaNVlNbzTSAYQBQVVfeXFMTmZsWTQtZUlHeUt2STZwLUs4YmltcTVBWGQ0NlBMdDVVYVlIblh0VTROTENrUjlxSEgxRHJ6N0VLaW9LUXhLY2RHUHVaakMyUUJZbG9sWEVXQVpKSU56R00wS2hkR1ZVMG5OcmthT1NyWVZOS3dMS0hhZFJzNnZBbVEtZFE4?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-02T20:37:27Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8604b96de335",
-    "title": "Billionaire Premji Pumps $1.5 Billion into Venture Firm to Back AI, Hardware",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX291RFROUFhUdFI0Z3FWSXhIdmVZdTZpQUZTNFVMN3FJVjRkR2dKM0Fwa3dBM2NLMWt0SUt5Tk9FeFRTTVN0TVdoVTY2c1poc0FiX3cwT2R4cHdFeGMwRndURGlaQzRtVWduZGtmQjhaZE5ORWpzWk8xSU9iVUxkSHpJYl9nbVRqMEZrNmFPdGxJTFdXdWU4cm5JWnoxa1lJX1EzZnkyZVkwLW5oYWxjSnpzaHZHZnltTXdEc2lIRHhPYUE?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-02T12:00:09Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d93071d12ec9",
-    "title": "Amazon Embraces Open Model Boom",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54NWVfOTFNaWtZRlViMW9NemRYZUpCMUVQTEVTV2JqMHhmcW51MTNDSzd4RFBMd29GYUNSNkhCRDhuVkFUSDZmNzdyWnViOGotRmlLbk5ETWtBSFRCZzZmMGFET0Jzb1VDUVB4b1F0WC1rNkN4LVF5dlAzc3Q?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-02T14:38:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7ce417d3c4eb",
-    "title": "The Stock Market’s Fitting Tribute to Warren Buffett",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0dVbDdfaEJpVU9GWGR4eVhHbGtKdFZwMEpVOThlY2pCYWRzNlFoRGNFdmg1Q1NPYXNwb0VkUzFheGViZTI1UHhLVUhEQzlabWVmUTZUQUJUT01kcHBWNDNXMFF5b2FPQi10RHhIYUxFUkJoLTdaaXVFMS1oMlZERA?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-02T15:50:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "f2919be927f8",
-    "title": "‘Troubling and potentially telling’: After 11 hours, Jensen Huang admits some Nvidia chips ended up in China, putting Howard Lutnick on the spot",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMmVoS1E0UE5CdXZrQ29venhONTFDd09YdGstT0VxOGhuNEQ5X21vY2dmOUwtRXFSNkJzV21qZTZQV0ZXNVkwMXhORXhVeHM5VlVlRFVOLURDUVQ1YVFZOVpiZVFnWTFtcVlKazkyOWR0RzBSYjRBSmR2amlOOUI1V3JXQWVLbjd5RTNwYkUxMWwwNTFPcjFmZzhFUQ?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-02T16:43:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "leadership"
+    ],
+    "why": "A rally lifts the valuation multiple, so a reversal would hit the shares hard.",
+    "screened": true
   }
 ]

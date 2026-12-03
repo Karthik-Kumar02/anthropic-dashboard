@@ -1,35 +1,37 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "lines": [
     {
-      "text": "Anthropic delays its next model for safety, yet the shares still climbed above $100 on the news.",
+      "text": "Anthropic's encryption claims are the main story, drawing regulatory scrutiny and attention from security stocks.",
       "links": [
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbm1NaVZNeG1yTUxlb1hFUEF3RTZuNHFCd1c5XzFqTlNNZTk4TkRjeHU3b3piclpDWEdSc29jc1I4M252LV9jUnh6anNUX1FURTlGeVNQMmE3YmlFSWdNSGNla3U5WEE1VEk5eFkzdUFhdEtwZHFzZExhQVVPV1Y3UTJUa2E?oc=5",
-        "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5"
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDZLRDZmZTRNX3RHZGJBQlQ5QTBHTmFjR1pLaWF6MEpacHBsU2ZRTUlfXzhHMHhmR1pqSmtVb0k0WjJOb1FIMTRkSlVUcGpWMU5BeVlYLXZ6ajFfMG5rVHU3YlN0X09IdzM0bXZ1ZkFkNVdwSndSZDNNVHRhLUI3elE0TDZPMDVhOGFZN1J0aDJYUElhV3BibUNkVFJrNDdkT3V4LWFn?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGY5Vl9iXy0zcDh1eFp0Q013R1dNTWZOQXB0MnFDOGJkV0tFcUlRNWlDdFlGX0FRU2w3NDZ3M1Y4MlFpcHZlTm45cl82VE41d1VNR3pMQzJ6bzBNbVo1V3hWUktHcFo5dlhIa0R2cU1IajRncTZVYjY5ejQ5ckN1UWtRMjNaUFJC0gGOAUFVX3lxTE8tZDFTQXVPWTFwZDZYZ3Zmbzl2a2lFYXhkQktrZnJZRE45N2tpNFQwZHVickloeU91MGlaT3ROeG80VUdLYllDQ1FFNzlfUWFIWGJGdmxRcFZXdUdGempUZjQyRkx3U0oxYWpfdUNZNXZ6Y0l6UmRxWTBGazVldlZNMENHQmUxUC1za1hNcWc?oc=5"
       ]
     },
     {
-      "text": "Amodei calls for AI curbs and a speed limit on self-improvement, adding regulatory risk to the growth case.",
+      "text": "Shares recovered above their debut opening price, Reuters reports.",
       "links": [
-        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5"
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5"
       ]
     },
     {
-      "text": "An Australian state pauses Anthropic's big data centre application until 2027, slowing compute capacity.",
+      "text": "Queensland has paused its review of a major Anthropic data centre to study its impact.",
       "links": [
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2doUW9FZHY0WkFrQ1BkYUxraDlWbzJlOElUZUpPbUwwa3A2SWdOSUtfNzVlOFJETUlWX3pfRU1RalN1Vjdrdmo0VUs4dzhZMm9CM0FqX2RWbTI0N20xcmlZVWVvaklVVjRvdExzVEVyUnk0Q1F3c0hZMXoxZHZ3NkNLbHFyd043QUkxN1RSV2d2WHoxeUNfenNOQjlsR1VyRFVZem1JSnd1NTYxdGl5Z2lYaS1mVEVHc2pxYlRZT3R6QUJGY0RF?oc=5"
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHp6bV9iYmhtVGlwV0g0ZEUwLVpsYkM1VzlNSEtUZDlOX2tIdzN5WDV3d0t2VkxWOEYzQmNtUGFDdEZneTQ0M3A1YnZ6TXVxcXZmYnNVejd6WlQtUlF5WHhPU0EwLWVPaENjVGxSQ1R6b3NLMGlfaWZ0MkFkVXE4aWlMbTNJYU5tNHJ6eXV2LTZwVWJYRzJJVHpPNC1LOC1JRUdET19vOGdTMS13UGdDOWdWd2V0bHc?oc=5"
       ]
     },
     {
-      "text": "Anthropic's research suggests quantum-proof encryption standards are less robust than hoped.",
+      "text": "Anthropic expanded its AWS partnership with new AI tools.",
       "links": [
-        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2QwZ1FEYWhpWEk5VmNPSGpxRTl5NWFmLTZhT2lVd3ptZ1BKZms3YTJBeUVqLWJNeXZfVktHOERZMkltaE9jTEpFbWhxZ2VaYVVFSmlFdTR1MTBCWjFjRmpzTWhKR2gtLXlZbkFheDNSNWVwU1o0TXE2OU1RVjFUenVEZFJWTFZzSGxOZk1YdUlFTjdpUV8zOHNpcUR1MWVUdzdMOXhiRmFSNWxaRFZEbnFkUGpGZm5Xd1JfLUYzeVd4QzJP?oc=5"
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQmp6aVMxSi05MWpMYTBmcGtvb0JjZWVpaHE3dU55U056eWRGWVNwLU1FVkhNMjE2eGpXbmZfRnEyUnpDWVJFUnVWZ1RmQlFfZzZSZjBrdkg0U0xja2NkaGZ3b1pTbnpFTlEtR3NRTHZfSjcwNWF1WjBYdEJGREJZMTdQaTI0T2J3Y0NTRkRDaXBDaVp1ZXBtaFlOeTR1dE90aDk0YTVKZFl5QQ?oc=5"
       ]
     },
     {
-      "text": "Baird says Anthropic has room to run even as AI sentiment sours.",
+      "text": "Commentary is split: Cramer says it is not time to give up on Anthropic, while an ex-staffer criticises its AI race pace.",
       "links": [
-        "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEc3lObXJDV1FPMGNyU3dPNGgtalhDLVZlNzZBVk16ZFVfRlAtaXB1d3J6cTl3VU55d0ozcUYyN1dNRkN4UlJSR1pUUUNqMEozYUYyMnVRMDhqVmZXNWFrZHJkbTRIbWFURTU1WU11SFR4RjFkb0UxeFFJaE8?oc=5"
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxPYU5UX2wtbVRHZXE0OWZvMU9MTVp0dlJ6V19jZVRjTnJ4X0ZjSE9wNURweEgxZV9teUlkSGItN2ktRGI5Mm1ReVFxYnVyazJTbWhKVjBoQWZsVHAtU1NjQVBFOWpTSkdkSkY0cGFIcU5NXy1FSlN6a1hqc3NBRXJNdXZjSWxMa1B5cnFJckxMNHp1R2pSekN6WEFKOVlWdw?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0IwSzFJLTI5QkdEUUdPSk5vWk9uU295a1FOUGxVWS1QS25sd1Q0RVFiNGdKb2d5N1l1LU9LcUVCaW5EWWFjdjhDeUl3TmttWDhDWjBsXzNsTThKVVJvQ3hVYjN4VldlZUtvZTVobUh2amxnVWpVNzRLcEV0ZWhQR1lfNF9qYWtzWDFkNXl1OWdBeTlERldVOUVEajRodzFqR3p2Qjl6bldhdkt6d21hbWpBRjFBdw?oc=5"
       ]
     }
   ]
