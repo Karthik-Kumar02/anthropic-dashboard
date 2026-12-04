@@ -141,60 +141,10 @@
     "tier": 1,
     "published": "2026-11-30T19:32:22Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7e9c6c816218",
-    "title": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWHdXYzhmXzdtYnZnVkMxamtocGFBWmRSdHBXenhzOFVTZW0yQzVOWjA5em1wNmpEZlVlRGhNdS0xRHZmR3g4MHUydHVNQ3UtN3VOZHBpQkNwT25iT2JRQXYzX3RFV1ZZMkx2dlZZdlM4SHFseEhUNUprUlN6bEpxS3RCel9EZTZUYnJZM2tQZk1JOXJrYmdvQjJoZnpCUTJjX0o0MXZKSTA2c3hHdVBhVFI4N2Qtd1RwUFktSVR1SmNzckNLWDJfWXpwaGZNVmFHTnVVUkNLVXd1VkdoRGttbVFRV1dFMXNiMWVpVktJZDNPOElNTkpN?oc=5",
-    "outlet": "MarketWatch",
-    "domain": "marketwatch.com",
-    "tier": 2,
-    "published": "2026-11-30T12:09:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "882f61d17bc8",
-    "title": "Why HR may be the bottleneck and the fix to true AI ROI",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGJGMEloRDJzdHdjSkduV0FDenF0Z0dfY2ZrQzNxY0ctNjJvcThwNEZHcHgzR1dzcWtETm9KY3VtVUZpM0poTl9JbUpQbUo0a1p3VnVLb25GYUZQY01pNjVrZlhPdlhLb0ZqcDBEaGFmeTVoR0h6c1YzLWNjUi1TSjJ2TTRxU2gxRGpHWWs4SndsTlkzNEhiZzlSZFlCd29nUG4zSmtoZw?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-11-30T14:05:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c7803cd7665f",
-    "title": "AI encryption scare ebbs, but new security fears emerge",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTUteFVvUWpubHpkU0ZSNm9kWnY1ellHWkVmOWpHQk9rcVJUNnBiZ0ZsV2dRbFczTWdGWlpybEhYcFhDYl90c2VDN3ZnbmZIVC0yc043LTJBUkhGWDYxMHFSRERzZE5icjRIRGFuXzhmVVBOa25ueS1TcGk4dXNWVjRqOXpzVXhvUmFvYU1JWXRfQ3pDUm1McjR1TXY3LVprMi0yUUxR?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-11-30T22:34:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8962ecc1a5f5",
-    "title": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FSjlTZzJZVXFWdmwwM3k0aWJkb2ZTVU8zSUhIWDRwLXFSOFhjejhOblVuQ3h3OEdfYnBMbVBwckFNUm1WUGw1OXp5MDhkZXpoZ2txVk1vUzRiaVdmMEYxeFZjVGo?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-11-30T21:53:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "Calls for tighter rules on advanced AI add regulatory and compliance risk to Anthropic's model business.",
+    "screened": true
   }
 ]
