@@ -261,86 +261,10 @@
     "tier": 2,
     "published": "2026-12-01T17:20:00Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "product"
+    ],
     "why": "",
-    "screened": false
-  },
-  {
-    "id": "14d775ba1b28",
-    "title": "The China syndrome threatens America’s AI lead even with chip controls",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWWpNSFRuc0ZBaHZUVmk4djJSMzQ0bUc1STd3bzhMcUJ3UzgtbVotUWdnYlA0WU1pb0JPTTRkYWc5Vm5wbUFCeHg4bG1IdHNubDlTY3laTnpTN190T2F3bmtzbnEzdHMtZ3BLM3JCLXFzTHQ1QV9rblV2b2RUTnlha2g2Y2FJMTJQRFBSNw?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-01T17:30:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "68fd47a3f001",
-    "title": "Why Quantum Stocks Aren’t Sweating Anthropic’s Encryption Breakthrough",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQVlxbmxldWdDVFlSRTM3S0pCbjh0M3dZdXhXTlBHcmc5dzNjLXppSzlXYy1lRnNfWGdBSzVBczFCVmJyQVBJdlZpSkczVUVEdWUtUm5oMFQtYlg0SFpwak1mREhNRlBfQkdZM3VFanN2NUFVSm1OWjdaZXpnOHNGdFpOSQ?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-01T15:47:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "037be9b44ecf",
-    "title": "Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTFVqZHRjQUMyQV9ycnZxa0k2SVhFSGhESHRsRXB0OUpJMWFabmJFYUotNnIxTTRuZXUyeEU5ZzBPcFBDNF9WYXpXbEJsYXBycnZtWDJNSlZITVhDMFFDbGs2WnU?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-01T21:42:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "6e8879fa1877",
-    "title": "OpenAI’s sprawling Ohio data center could fill in 417 streams. Why are we building out, not up?",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZGZMMzN1ZHRuaDRZYkhJdHFqQVlVSkcwMFliaXlJRWJYajNGTlVGTWZxaWx1X3hwWF9BQjJ1NUF6aWZlZ3ZDLTI3TDVZOXdIZkdJRzdNbXlLSVQ5X2l3Wm5LRFo0Umw1LXhrZndnOFJTa3JGM0tEM1J0SDY1a0xqQnBWSnVHZkNkUk1DYm1tck1wdXBhRGRMS0VMU3QyVHF4VTFfZjZGWEYyemJHNEwwTEdCVk5JR1djV2NtWElqS2ZNUldEWWViLWZwWWxNdnFiUTAyLWVPb1N1S3o4MndrcA?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-01T20:10:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "281f120eec5c",
-    "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN3lTelo5WWJ3LTVyN3dveWp3NXdBaHpuX0NUYzl1YWtGLWJrME5zdXktRWhnUnRwMmczT25fWk10NzRyODN5V25FdE1NdGJtTnRaRDgxTldHcFcxMDVSOEZfYWRYMUZQTkxocEZUUnNiZi1wVC01RU1VRktZU0lTZQ?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-01T15:29:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8945906e028a",
-    "title": "Watch Massive LA Storm Charged by El Niño Threatens Deadly Floods",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ3NoejFhdG04UHpQX25KaEs4Yk90anRqcTY0Y3Q5UTVCY0xRakVURjFCMjR2MXZEMW8zZGw5c245cHRFQm9iUlNXMUNQSHdvM0k3azVON3d2bkJubUMxMGtxNjFDYklVSDRwWUFhb2ZaN0tHX3dZZXl1cWZFelBxZ290S0Q1UmlxY3doRE1CeXF1aUhUU0w5QkpZLTJHSGF4MkhwYk5RemVlNU1ZS1E?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-01T19:49:28Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "screened": true
   }
 ]

@@ -8,22 +8,11 @@
     "tier": 2,
     "published": "2026-12-04T20:00:08Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "6f11f4a58deb",
-    "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-04T16:46:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "A confirmed weakness could bring regulatory and legal scrutiny of Anthropic's security practices.",
+    "screened": true
   },
   {
     "id": "442d02086f2c",
@@ -34,9 +23,11 @@
     "tier": 1,
     "published": "2026-12-04T17:58:46Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "EU probes add regulatory and legal risk, which could weigh on the valuation multiple.",
+    "screened": true
   },
   {
     "id": "aad0569a9d83",
@@ -47,9 +38,11 @@
     "tier": 2,
     "published": "2026-12-04T12:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "competition"
+    ],
+    "why": "Ranking Anthropic as a top-two rival supports its valuation, but sharpens competition with OpenAI.",
+    "screened": true
   },
   {
     "id": "bd7ba32d2746",
@@ -60,35 +53,11 @@
     "tier": 2,
     "published": "2026-12-04T04:01:42Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "429281f6ad3f",
-    "title": "King Charles and tech giants set out principles for human-centred AI",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-04T17:23:16Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c2ebbc6dab9b",
-    "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-04T01:58:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "Partner financing for new data centres adds compute capacity, but also future commitments and costs.",
+    "screened": true
   },
   {
     "id": "81e1d0966f19",
@@ -99,9 +68,11 @@
     "tier": 2,
     "published": "2026-12-04T06:16:54Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index funds must buy ANT shares at inclusion, adding demand.",
+    "screened": true
   },
   {
     "id": "df6936ff1153",
@@ -112,22 +83,11 @@
     "tier": 2,
     "published": "2026-12-04T01:18:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "03dec3d56575",
-    "title": "As Bitcoin stumbles, Zcash surges 27% as it accelerates a quantum-resistant upgrade",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0ZyRlJ6Q21nakpWOFZMSUk0bkp0MVF6ckZId0lfc3dKcFE4cXh1cEk2SENrTERSaDhUOEU0czlxTzZ3M05Obzc2Tko0cmJLX3Q0UFUtMlI1NFNxX3ZGTU5tNFJkSHBybHFRRWJaVGtaMzRVVU14WmM2aS1sM2psZWFRUGI?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-04T18:17:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index funds must buy ANT shares at inclusion, adding demand.",
+    "screened": true
   },
   {
     "id": "a828411a28e9",
@@ -138,9 +98,11 @@
     "tier": 2,
     "published": "2026-12-04T14:53:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index funds must buy ANT shares at inclusion, adding demand.",
+    "screened": true
   },
   {
     "id": "582883a8645e",
@@ -151,22 +113,11 @@
     "tier": 1,
     "published": "2026-12-04T05:21:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "f7aa90b441ff",
-    "title": "Anthropic IPO Delivers $1 Billion Income Tax Boost to California",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWE5d19CMkxrMWczU1NsWUVPM2FCcGZsX2lCLVdpZXlreF9TSkhpYTdUb0NqYUU4TnhGZmRZQm5HSk1zSEU3d3M1TlhFRlk2QmFEVjFvaVhjRzZQXzlzS2lLX1R6cTViSFA0MnBkMi1ZUVpsekNVdmE4NmZxVVpRMUM0M0YzRlRsY1lTUHBZaFd3RnlUMFlKemVkUnBLMmpWS1Q1cC1qMHV5dE9BTURSMW9aTVE?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-04T13:51:22Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index funds must buy ANT shares at inclusion, adding demand.",
+    "screened": true
   },
   {
     "id": "639d5050e2c2",
@@ -177,99 +128,10 @@
     "tier": 2,
     "published": "2026-12-04T08:03:12Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "3b0da740aff9",
-    "title": "Akamai’s Anthropic Deal Made It an AI Stock, Encryption Panic Made It a Buy",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdTc5OE5GT3M4aUt3OTIwaFl0VG1nMTZTeHVFTnkxNGJnc1l0UENKeGNza29zMFA2OFZxY21lM19fSWJvN1VKUFJfLTYtZ3dkaEU0MTN3aFBOY2x3UnFaRl9ROC1wVDFiZHNyN0xaUk15emszakFpUC1rdkNoNHJWY182YTM?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-04T16:37:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "2a0ae9455e54",
-    "title": "Portugal could attract $28 billion in data centre investment by 2032, industry says",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWhEY1p2N0t3VURfZFpITVhIQjk1S1hBX3o3djBPLUhOcEQ2X3VpUTFTX2VGdU5mWkZqZkhRWmZWS0FJb2tPM1o1TnhORm10S1dnLU5Ga1hsV3k1MFpSdEtLdHZDcnlpMFJwWjA5VzFselpaekFNZnZOeW5seXJzNDFRVlBSeGhfRVZBZk9PR1R1cl9aVnFKZ1JCUnlaaWt5ZWhMSjU4M2dGX0N1WVNBaVY2MEpBbklrRFlvM1NzWXZRX3M?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-04T08:27:59Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "f0ce62dc5450",
-    "title": "Coatue Slashed Stock Bets to Come Out on Top After Tech Rout",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenZsNzBza1FxbDNWMzBFanhVSEZucmZxWjlJYWhqcEI1Tml2RTFIc3I0emVUaGktbVJOM2FCM1FuU0wxbWNHMTM5WExjaFBKdGNFNG9hQTBBZVVkZlBCZmlLZlhmaXZBTEtCbWNHNF9BMmJZWnFMSDlRaHNPeWFQaGRHVzRtdkFjR0ZIRnlsOHMzbldQLVFKU2xMZ2NYWXpBU2c2N1VCZlVOUFgxeVBBUA?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-04T12:30:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "969ffa27a1fd",
-    "title": "OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUU1uaWlwZXdnc3VKcHJNYUczczlNWkVYVUo4RlFqUXdFT0FBdHB6YkFIRnFmeDFoaXdGVkZ3dUh3U2hXYktJOHhDSDhvV0kwQ0x0djJJV0ZwMzVWMWo0a0VveHR2UUJ5Ym1yNkF5ZDBjeEdlSlhvd1h6OGZNOXVOQVRoQQ?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-04T20:04:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "e12fdccdb057",
-    "title": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0ZVRUQwMHl4Y0xKZjZoS2txTmdIaXhITnRaX1ZvWk9uTXhYQ3phOU0xN2FxMEE1Yk9nSjJoMGFNN0VPUFRROEpTeGNwMnp3MTFJLUJ3SC1PS21lZksxRVZkNXJYRk9yekpSZklNQ3pEc0xZcy04bVRxX3NlQmZsN04xR3h4MEgxeTlrRjVFaUsxMmIxdmZCRDFvenhHV0s1UlJDdXRMZGFrWkZVTUdGY29IWVROYUNfdWc?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-04T08:20:35Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7f1ca2e3dd8d",
-    "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-04T07:08:45Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c56949b0df31",
-    "title": "Wall Street has a new name for its dotcom-bubble-bursting playbook: ‘The toothpaste rally’",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3gwUXdCamREeDhvWVJ3WDZ6am5vUmk4NWhzc0VpWmdDaGtkWGE3dVB6LXN5ZjFucTVNbW5Fb3c0bjdRZ2Z2Z1p1ZU5IbUZQMEtoQ2RQSEtwQlJuRXlWLTBYdjhOdm5lY2Y2d191ckM3R1dBRDNza0U4NnlncG5vbXVTLTg4QkZGTWpTTno0RHJVUWladU40blhB?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-04T20:59:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index funds must buy ANT shares at inclusion, adding demand.",
+    "screened": true
   }
 ]

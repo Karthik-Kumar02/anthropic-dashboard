@@ -1,36 +1,29 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-06",
   "lines": [
     {
-      "text": "Anthropic shares hit a record high as the post-IPO slump fades.",
+      "text": "Anthropic joins the Nasdaq-100 on 21 December, forcing index funds to buy ANT shares.",
       "links": [
-        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3BKSjRrQXVkWDNYd3N5YmRCVUYzOURTX3lob0V1TmxZY0NzZ3llV1lSNHhFbmF4eEpCakVoQklhZk9jUFN0a2gzMnlzUG1kTk1FOC01QThweXdYQ1M0aExsbUplNk5xbUR0MjlHRmp2WHdfZnd4cnprMHFYUGpBR3NiS3hUVnlXeVRQVTdFSVpKV0c0aGo1VVl3?oc=5",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzA5blB4aUtVNG0tcEJjbEZ0a3NWUERTdEY0dHdzNEtNb2plNlBRcXJPa2U4RzhzeW02b1J0VERadWdJcWR6ZEgzSTJaZ2NSbm1QUTFHMWtweC1Zd19WMWhJenQ2NEdtdjhqd0pFMG1KeHZaYk41TTl1cWlCMmUtZnd0N0puNDR5dDZKdU1wakZIemJXeGpYektsOWJzLUxZTTRjYURYV2s?oc=5"
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DcGNyWjBjMHg3NlkzeldoMU9YU29ZdDBmemZVX0ZuSXMxYUpCZmlfTnMwZ19qWjB1cHpPVzkzTGx4Wk1fNHhlam1ZdnI4UWF1cHhVZ0g5WWVpTS1aNGVsY2lHdi1WNVBOaUJkRGZqa1k?oc=5",
+        "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVzI0OGJmQjg1ZzFPLTNvTms1b0ZLbjRfTGpWZGE4alBkYVFkczFydFBwWHVtY3R6Tlh4N2VaY3BVZVdKb1k1YkVaUUtRbTVOZ0NtU1JWaG5idUoxQzhRNm93T0dCd3J5dWFRNnpadVc5NjdEUC1Edk5idC1SSnVLZ3E2cVNzbHl1aWpzTEJSZmhuNVlkVk9pR3NUVndTckpyVkpVSw?oc=5"
       ]
     },
     {
-      "text": "Anthropic rose 8% and closed above its $111.50 debut price.",
+      "text": "EU regulators are formally probing Anthropic over AI agent escapes, adding legal risk.",
       "links": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSzUtX21rVVl4VnVZUENiLTRBRFdBZHV1dG1OZHVvR0NtRlduMy1iek1oQU9YeXZqQWFHRWJUSmNUbnJ4LTFWWFd6dXpkTEpNMVpLaUlDYnFyMS1vclRySlZvNGV4UFdIN0ZURWR1RmdESFpIbVdueVBtZ0Jra2VqTlpPYUVBX2N4azY3UnNWa3ZacmFuRmkySFZNbl9fVy1B0gGmAUFVX3lxTE9jZHVnaXlFNlV3WnhzNmZsaFp1RTVNOU85SHBMNklnX2JuZWx2OFNUdXRmTXhDR1YzVFc2RW4zYXdBS1FESzNBODhPZlJnWGRwcklic0tFeXVNNnhJR0tpSmZxV1FEekhnNHFWUlpFc0I0VFlJUzRHeXc5MDlkTEhGcjExSXk5T2pBVFdIeDl0MWgzMzRBb21IVFZZUlotelYya01UV3c?oc=5"
+        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5"
       ]
     },
     {
-      "text": "Anthropic and Apple back an encryption overhaul, while the NSA urges faster quantum-safe upgrades.",
+      "text": "Anthropic and OpenAI systems were reported vulnerable to Chinese state hackers, raising security scrutiny.",
       "links": [
-        "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5",
-        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbzlyYmsyeGtDSlEyX2U5V2otZkhzR056LVE0WTdWd3hDMnd6QlJWckhNZEJCdDRRV2pEc3RGcU1WejdLa1RCYTFmczdLd3ZRSU5qNGpFUTZhRmJqcWpCQUM1TThYcjE3WElQYUlULTB4MXNKUFd0cHpDNGFBdWdFU19abzZsMUVzWEhVVkQzUkV3RDhoSlgxQ0E5bG83TTU3UE5sVlNPbzZwS0ZLZ0lmb21ORXFSLUdhMzludnU3YW9HRmF2dENQSXY4RHNqVjNDSlY3RHJtVlFUM0ktOG41WFVFaGZsLXls?oc=5"
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1lNQmRvdVM5QmhkVDZjSHFHbGxES1dTWGlfajhpRTBNYlJPckduNjh0SEJzOC1NXzBnNHk1OWFNYl9iZzlPRUpNMk85UmphWHFrckpEbHRkcG1lX0Rya0NZeG5NZlUzTFVGSGlXRVlOZ210TEhZOWtnQ05sOU84NVg1Slg?oc=5"
       ]
     },
     {
-      "text": "Anthropic and OpenAI CEOs call for tighter rules on advanced AI systems.",
+      "text": "Capital Group is adopting Claude for financial advisers, adding an enterprise customer.",
       "links": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5"
-      ]
-    },
-    {
-      "text": "Anthropic plans an applied frontier AI lab in India in early 2027.",
-      "links": [
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYWxyOTRWcnk4Z0RJTHZpUW42Njc0S3owRDBXaXFhSTI5Z0tSQlBfdXBhRDlZN25iSVE0ZVI4OXNaM041N2FWOXBJaWltRmdWa3QxRllxTkVBeER0TmJTc0NXSWZtX3k4RVM5cGlHMVg1aVRvU2FFb2wyNThNVHpfWU40NllSRWh5T1JLaFdOUXpnZ01ZdW1naFZESXJqbDByeW9YQVNna2c?oc=5"
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMS1TM2lMNFZ5cVJRVjhUVEs1RVJibGVyNU1ScjFoTjZvVzBOMVRncG5Kam5aVDJUVjd4ODBXcXJSbEJXOThxV0Q3WThEVHlDWExkZEh3eXdMUmRWNXZ2Q0xwZXVib0p6T3p6N3V2Z1RFWHZZVUpCeEs3bGxMc2JUVExCczRHUDhoWURhWnh4Z0JiZjk2cElJeVkyRE55MjdO?oc=5"
       ]
     }
   ]
