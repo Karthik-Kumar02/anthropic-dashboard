@@ -71,5 +71,83 @@
     "tags": [],
     "why": "",
     "screened": true
+  },
+  {
+    "id": "b43f784a279a",
+    "title": "NSA says recent discoveries by AI firms pose 'significant threat' to encryption",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTdNUHdqTEFoaUxfaUc0TzdnSjB2Z0FBZU9Ma1BHOFlBdnFhSDJXYTdOOGFYempYQVA1WnUtQUlsamVYXzY4eFFya04zVVVWWFVETHlBYm51d01qMFhGdEtvWlBxRzVtUDBXX0RjVWZLdVRBLTF6SmlCZk1meTZVMUVwU1J2enZ4N0xJcEZxOXhhb3NMbU1QMU53WlNCZGNyRnJ5cDZxV0h4djhJSXdQaTdjeU9vQ2cwLU8xYnJsN2Y?oc=5",
+    "outlet": "Reuters",
+    "domain": "reuters.com",
+    "tier": 2,
+    "published": "2026-12-02T21:28:48Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "c686cb515017",
+    "title": "‘It’s never been that extreme’: San Francisco’s AI wealth is paying up to $300,000 for private chefs",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcDFBX0ZmQl9pYkh0NGJvMmhyeVRfRUhQTGhEN2tubFhFWmRCTE05c3J4OHlJVF9zdi1rSDR6TDI4RjNhbVVBOFd5QWhValBXVGhrbXpBeTRRT2FvVkdteWc4ZjFEd3BvZm80cm04aDZPelRZMmhJVHZGU21SbE52cDlXRWNVbWNuc1NyVHEwMWU?oc=5",
+    "outlet": "Fortune",
+    "domain": "fortune.com",
+    "tier": 2,
+    "published": "2026-12-02T18:45:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "eaab2c7c82c5",
+    "title": "Leopold Aschenbrenner’s letter is wacky—and important",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFotUFZhWWVfUHhnYjI5T1MxYnpxYW5XdGxmbE9NUk5qUUs1REY1aWZVaV9OaGVXQzBYdEwtSVlLOHVjQ3NVZUhGMlRCLWF6dmxuMl9JYWZKRHBnWlNvcGpsTkdCNjNJY0pwcFowbkVmMHFIbkNvdC1Mclo0ZXpvVHhQM3Y5Wl80aXdiT2lMczdvcW5KWFJBZWRLQVFBSG8?oc=5",
+    "outlet": "The Economist",
+    "domain": "economist.com",
+    "tier": 2,
+    "published": "2026-12-02T22:34:41Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "94f55289fa3e",
+    "title": "How the Stock Market Can Keep Rallying Without Nvidia",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ3k0QW1fWFc5MXNmaWMtMkY5ZVRITVR0X3JsUlhCV0gzUHA1LVIxMXlXS09vRXJRbmhWRzkxT2prcURmekdrQWRJM2Y3bExWaVYtc0tETU4wLVcyUExiUmJIc3JDTzVMZmlrNzVOTHRDTEIxdEhPM3FaLXZWRGV4cU53?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-02T16:49:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "a1d8a174c7b6",
+    "title": "Google’s former top scientist raises $1.2bn for AI start-up",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkEwck9LZ0NHUURCX0UySXVRUDdsbFlwOFZJUWVpZnh0ajVxc3BMcURXY25GcFhaNmJpY25DWWFvRkQ5VWxaRlBpYkxJVkpqQkthUks2UEhmekRQendmM2hGeWtFYW04Y2VOT2QwT0Zqa0RJQ3VLVDA5Mkc0dnFTR01JX18?oc=5",
+    "outlet": "Financial Times",
+    "domain": "ft.com",
+    "tier": 2,
+    "published": "2026-12-02T15:01:42Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "b1e236976a0b",
+    "title": "UK envoy reassured Trump officials over Andy Burnham’s AI push",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1Q1ZVpvNUhMbG1uSGxJX1RPOXFteWpCTGtnWWpBeGI3UzJnOXNMY1RXR1FYV09aQ2NnZkNWbnNYNGU1QVZhQkwwc2g1eG43TG9ncldjczUxUUZYRTQ1OFlrcnljTndyakR0cUZLY1F3N3V2OFVRUlJnS0RoZ1RFVVE0dGY?oc=5",
+    "outlet": "Financial Times",
+    "domain": "ft.com",
+    "tier": 2,
+    "published": "2026-12-02T12:23:07Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]
