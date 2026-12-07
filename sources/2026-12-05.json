@@ -8,9 +8,11 @@
     "tier": 2,
     "published": "2026-12-05T19:58:12Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "regulation-legal"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "e67e2a08532c",
@@ -21,47 +23,10 @@
     "tier": 2,
     "published": "2026-12-05T19:33:59Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "regulation-legal"
+    ],
     "why": "",
-    "screened": false
-  },
-  {
-    "id": "1c727072f472",
-    "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-05T00:02:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "6ec26f85c612",
-    "title": "How Silicon Valley uses ‘effective altruism’ for moral laundering",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTk1YVBqbkYtY3lQUkJFWTQwejRweWUzVzM2OHN4QkNBaHRuZXJGcWVQbEpranJPbGhLQzJOYklueW5qcGM3WmdzRVdBMjBPQkswSXNfR2ZTSmdfai1XRDA3Q2UxN1V3X3Bid3VqOFBBbGpDR21SZy1XYmluMlRYaDlPbGhiTW5DUkE?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-05T13:30:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "16bf637bf5ef",
-    "title": "Watch Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNczc4b0swZUVUMjRpcG1MY1NpX0hqc005RmxLZ1JJMjFOWkFVV0RZQVBrMXdTSDVkUmtBanNyNzZ1MVdLTWo0alhaQkJfMkVkekF0X1BLUXNoRklDYWI2WWx4bGNva2d3MkhjT29TajlsdFZDTDRUejd4cmIzR0lXV09XT2lfc0Z4emVWMUI4NHRDZzV0YzBXcnhRT1A1SHNLdUNGSDJobUQ3Zw?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-05T13:09:37Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "screened": true
   }
 ]
