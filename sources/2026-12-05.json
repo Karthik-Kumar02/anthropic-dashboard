@@ -58,5 +58,83 @@
     ],
     "why": "Accelerated security spending pulls costs forward ahead of revenue, a margin headwind.",
     "screened": true
+  },
+  {
+    "id": "a1c16ce36c1c",
+    "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+    "outlet": "Reuters",
+    "domain": "reuters.com",
+    "tier": 2,
+    "published": "2026-12-05T17:59:29Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "a4b716c0a3a4",
+    "title": "How blockbuster IPOs can widen America’s wealth divide",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmczajZJWEJ4MWNKWDNlV3B0SjBSbWxtalRsekJEaFdRS3pfMF9YUjVQNWtLRjRGdmFpVzJPdDZXbUF6MlNRd2EwcUFERU1tZFN2NVNscEdueDJkajQ4cEtwSDJoVUthazZkVVE3X3hpR19yTm9NUXhIYVFESEVzSFVKNllMUF9v?oc=5",
+    "outlet": "CNBC",
+    "domain": "cnbc.com",
+    "tier": 2,
+    "published": "2026-12-05T11:00:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "1c727072f472",
+    "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
+    "outlet": "Reuters",
+    "domain": "reuters.com",
+    "tier": 2,
+    "published": "2026-12-05T23:39:07Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "16bf637bf5ef",
+    "title": "Watch Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNczc4b0swZUVUMjRpcG1MY1NpX0hqc005RmxLZ1JJMjFOWkFVV0RZQVBrMXdTSDVkUmtBanNyNzZ1MVdLTWo0alhaQkJfMkVkekF0X1BLUXNoRklDYWI2WWx4bGNva2d3MkhjT29TajlsdFZDTDRUejd4cmIzR0lXV09XT2lfc0Z4emVWMUI4NHRDZzV0YzBXcnhRT1A1SHNLdUNGSDJobUQ3Zw?oc=5",
+    "outlet": "Bloomberg",
+    "domain": "bloomberg.com",
+    "tier": 1,
+    "published": "2026-12-05T13:09:37Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "a95724d35b58",
+    "title": "Central banks call a 24-hour payments outage a 'critical or significant' threat. Few have a fallback",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWU9VbTR2MU5tdVhZdnlKWlB3Y0JMS1diOHFhanBxdmp0VGMwb21WdW80dWI0dkY1WWpqblQxNGpBUGRqYWdia1hCNzVnMEY0R3ZLLVZQWFRpUks0MVdWUEw2clBMR09uSEczaFh6SWlIdHFwbDN3WWx1LS1zbExfb2lBdw?oc=5",
+    "outlet": "Fortune",
+    "domain": "fortune.com",
+    "tier": 2,
+    "published": "2026-12-05T10:33:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "3c65dda2d11c",
+    "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEhBbl9jVEExVmVmLTRVUXM1R0pJMnk5N1dBek04LWlzRGJsTmpGQW91V0NHQ0hSaTllTTlrOVZ3RjZTY1ZVd0J3dHkxNmlQS1hPY1lZU2RJMkQ2OFdEVlRaQkxzTzZ5NklsODdwVjRZdjNVYkM4MmJGUk9hVU5NaG5Lem9ab0RZSjhJa0t1MG1wM3ZUWUItQ0NSNk5UclhuWnRVMkwzbVAxVUJ2YVE?oc=5",
+    "outlet": "CNBC",
+    "domain": "cnbc.com",
+    "tier": 2,
+    "published": "2026-12-05T14:00:27Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]
