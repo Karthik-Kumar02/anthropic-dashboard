@@ -176,5 +176,83 @@
     ],
     "why": "A cryptography breakthrough raises regulatory and liability risk for Anthropic's models.",
     "screened": true
+  },
+  {
+    "id": "6f11f4a58deb",
+    "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-04T16:46:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "c2ebbc6dab9b",
+    "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+    "outlet": "WSJ",
+    "domain": "wsj.com",
+    "tier": 1,
+    "published": "2026-12-04T01:58:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "429281f6ad3f",
+    "title": "King Charles and tech giants set out principles for human-centred AI",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTNNdHEzT240NVlOcENFVTBCdzljdVBzbGh6SU1nVVpXQ19nVS1UX0dNSldvTW9qUEJlTjVjZXgyaF9qOHhJcENGYVJzTFg3MVZscFNFR2p4TXVyZ19WaVJHSmxLQXFvSWREdTBZUnp2RWJyc3NIbDBoYV9CZ1A1UFV4bmRfN1hnZlZkWWdXd25pR3NJNF80eTJla3poSlNpRXZNT2JOS3ZaejU0UnB3LXZVbw?oc=5",
+    "outlet": "Reuters",
+    "domain": "reuters.com",
+    "tier": 2,
+    "published": "2026-12-04T17:23:16Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "3b0da740aff9",
+    "title": "Akamai’s Anthropic Deal Made It an AI Stock, Encryption Panic Made It a Buy",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdTc5OE5GT3M4aUt3OTIwaFl0VG1nMTZTeHVFTnkxNGJnc1l0UENKeGNza29zMFA2OFZxY21lM19fSWJvN1VKUFJfLTYtZ3dkaEU0MTN3aFBOY2x3UnFaRl9ROC1wVDFiZHNyN0xaUk15emszakFpUC1rdkNoNHJWY182YTM?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-04T16:38:28Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "90f0ab02121a",
+    "title": "In the age of AI and quantum computing, we need more cryptography, not less",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPem85Ri13dDd3UGZ6c2ZzdXpVb3licngxSVlheTNGNlZ6cFMzY21jSjRkeWtQMU9fS3hscElDLWpnUzZtcUtLZnJIdHdBbkdZTE1lV1p2bmxoZFg5NmdnQ0RHWnZzT2RYRFNpLXhWZE9XYk9FbEMzZjcxM0oxekYwRVE4VUlWTkdhQVJ5M3FOU2xfM3FSeXFYUUlB?oc=5",
+    "outlet": "Fortune",
+    "domain": "fortune.com",
+    "tier": 2,
+    "published": "2026-12-04T15:30:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "379818617f6f",
+    "title": "GE Vernova Stock Drops as Analyst Cuts Price Target by More Than Half",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2V3YkdEb2FBQlUzZHlqMjVQc0tqbmxhMGQ1Q0ZoNks4ZjlKc1JDNWQ2U0NsNjBfTWVNaFZkQ29UVC1nR1NFUUpfeWttTEVUaDZaRHlSZmhYdWYxWnBaTHlEeE5XaXJtTUVXSE1DTU5tUEtTNGoxQ3NGZzktX184LXNEbTE2VjJEdEM4UnZrZGRKQWc?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-04T16:13:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]
