@@ -1,35 +1,23 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "lines": [
     {
-      "text": "Anthropic and OpenAI tighten research access and speed up security plans after the NSA encryption warning.",
+      "text": "Anthropic's CEO says the US should pause AI only if China does, keeping regulatory risk in focus.",
       "links": [
-        "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMzF1OVRsZG9WV1ZZdkpJWVdyWkJ6UUtCeTRLZHdBR0ZtUnJLaTJvUE9XZURLdmxPTkxZcnBJeHNCeUZ5WTdEby1NV0FDT2cyR0NKbTl4RnVFSmpQenJEaElXVE5wVC1MYWp0UjNuQTNJNWQzNHhGSUh3OUVoR2xXcHdrZm9VOFJtbU1zaUIzd1JOZmdTY0R6ZEJvNE5jSTRIVEZqcElkbkFubVZzU1lHUA?oc=5",
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFhTZjVrdHpPTE1ycF9NTldSUl9nOUhXbVJXYlNnYnZoSnc4WkdaSVpYY1ZnSnVycFk5SjRPajNqS2JfWFhmdkVIajhoaW1MNkJkNlJBZEd3Q21yRXhjS1A3OE1VXzFFVkZvdGFjRXJuSXV0aGhvR0lhYllyNk9CU1RtdTBSRkhaS1hJLUZlNDNRQzNVNEZCcDRDNWt3MVFSYzQ5ZG5xbzVWaGI5VHVWenFJY2dVQQ?oc=5"
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2tTMjY5N2E0MV9wWlBtRUhoZ2VFUlllV2FRNHotS1FVZnNuNi1nTE1Fd0J3cnczSzlXNnUwNER1TzNjTm9jUTRVcXRmRXZnSzZlc2xXQm81Q0Y0RTVtNTNOOE5SZ1FBa2dRSUEzQ2ZiNTM0ZUtERzZOR2EwRWVhS2picGsxb1hYTHYydkNOc1ZmejRvTUpXV3ExTEpsdzZuN3ZQRXN0TVFWZ05JLXc4?oc=5"
       ]
     },
     {
-      "text": "Anthropic joins OpenAI in restricting cryptography research, which may draw regulatory scrutiny.",
+      "text": "Amodei sees a global slowdown in AI development coming, which could temper growth expectations.",
       "links": [
-        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5"
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlJrajZDVFNQckxueUQ1VjVZT1FZRS1FTVJ6VmZVT2d0T05aQTROeHpkczNQakx1U1hOZnZKTHNYYUcyV3FKV21HMlM4V2xtdFdkdkVCOHRVeWlES0k3aHA0bzRmUTVQQTFRWExuOElvMmZOWnk4RWRrWDlzMXRfZHFvN0oyQlc3eHVMWjZIU0FEVXpPZ1A5a0pzZkl5TzBzU3JWc0pXZlNqNGdxdE9MRFpYODhPV05xRXc?oc=5"
       ]
     },
     {
-      "text": "A cryptography breakthrough at Anthropic has made quantum-era risk feel closer, raising regulatory exposure.",
+      "text": "Fortune's headline says AI's low-calorie growth is over after Anthropic, pointing to slower growth ahead.",
       "links": [
-        "https://news.google.com/rss/articles/CBMipAFBVV95cUxObHVnM1FZc2JlUTlyOEUwVlJvQ0cxdGItOThKdUg1aHNHV3NKTWN2YVM3UnExeVFaX3lyY3lFRDMxalJNdG03QnhCeS1mT3hjMEtJR1JhajkxYXdRejc3S1IwNGRkd3ZRclp1WHg1Sk9CU3JPcHlNRXJvNjRZSEV5bVBLeWdaX1hMQkI1Uk0zdFV4eDQ5Zkh2TFRRSlNWcnBMTWZCaA?oc=5"
-      ]
-    },
-    {
-      "text": "Anthropic's CEO defends the company's AI safety approach amid public criticism.",
-      "links": [
-        "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzJpSE9TVUZEcjBvbXo1dzNDN2R4NWJyMDVkUFNWR2xXcFhVSUsyS21YejRSd1ljMEVDcG52dzhCLTNWMjlEQlFqajdlQjBVTUhaX0MtazlhVXA2QWNBaUxyd2F1Q29ZckE5R1B0OEpVSURxQS05bGk5V21QbWM1QWowSzdkeDdYQ1Z2MVVmVzNocEZmdk9DN19zYXdpa0NqZnBtQkR5bEhFNFd1ejJ2VHdR?oc=5"
-      ]
-    },
-    {
-      "text": "SpaceX plans to lease data centres to Anthropic, adding a possible source of compute capacity.",
-      "links": [
-        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMS1mUHZRYzNHc29TN29QSkpkSW5ncUFHS3NadkVHckNHSzdZQmxJUkQ1U1hBbDhVbkhJcEJWbzRLMC15Q1lQNmFscjhodktuVDllQnBfSEstdW51THJXdUlsSHNUUHh3ZHJWUTc5Ymsya0ZBRWlSeHU4eXNLQ3M?oc=5"
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxQQmFtQl9zeUEzWmlBeG5mRFZ2azl1ekVVZktXOGhaZnlGRjg5N2tVTmNUOVRMRFFFekJRTUJ4X1BOVk5OWFVBM2tuMHRrYVowRVlsNFBZck9zRkQ2amV3MXlXV2FtTGtkVFhJb2NXS3N3Zkh1OThQcWp1WGM1X0tnMGd1WnFKSk1qZGc4QXJ2N1hCVjd2WjRYazNnTDdwUQ?oc=5"
       ]
     }
   ]
