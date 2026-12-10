@@ -8,9 +8,11 @@
     "tier": 2,
     "published": "2026-12-09T09:49:35Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "Barring a use case shrinks Claude's addressable security market, a possible revenue drag.",
+    "screened": true
   },
   {
     "id": "e7f470ed322f",
@@ -21,9 +23,11 @@
     "tier": 2,
     "published": "2026-12-09T08:29:02Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Passive funds would buy later, so near-term index demand for ANT shares falls.",
+    "screened": true
   },
   {
     "id": "4c24f93b0ab9",
@@ -34,21 +38,10 @@
     "tier": 2,
     "published": "2026-12-09T06:16:53Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "product"
+    ],
     "why": "",
-    "screened": false
-  },
-  {
-    "id": "41540a5d1d13",
-    "title": "ByteDance Reshuffles Leadership to Quicken AI Development",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWFUaGRVVGs0VE9yR2NqUzEtV19sdF85X3FDcHFRZjFhclJoUmVfXzFqbWRBekp2Vzlha2Q2ZE52RkRSUTh5LVRMMnl5dldDYTlrOUdtZWgyc3dpZXpIcGJKNmF2ajU0bW1EVW90d3VSaV9NajRCZ3hjWm1LUllkR1h4TlJ0R3N0bWJuZ19KTV9SN1RCcFNrUFpRZDdlZUlBdFAyM0FPTU1YNHFP?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-09T02:44:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "screened": true
   }
 ]
