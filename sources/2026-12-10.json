@@ -1,18 +1,5 @@
 [
   {
-    "id": "469cd3593b7a",
-    "title": "Why the Investment Case for AI Is on Shaky Ground",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR3NidGJ2Y0tGbHdsb1hHUHJjOFZmaUo4Q3B5TkdHRmpxYXRUanlUai1Ud21acUc1QzZWbjhyeXZzN0tXTnZPc0s0ZENQN1pWOThJMjRVTkVZaENoVUlUUWRiSmg4alNBR0JtN0NKbHFpeDdTaFpFM0Q2NzQxbnc5bUdaQWtvUFJ6VDhuS25aSU0xRm9yY1FLaGRlaXZHRjl0WWpqVTVaM1o2V0l4bTd5TEpwUkNuNU9WbGtxMkZfdTBhelU3MUxvZA?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-10T05:30:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
     "id": "8b96604a2d41",
     "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
@@ -21,9 +8,11 @@
     "tier": 1,
     "published": "2026-12-10T09:28:33Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "Delayed data-centre capacity could constrain Anthropic compute supply and raise near-term costs.",
+    "screened": true
   },
   {
     "id": "f5e097e41edb",
@@ -34,9 +23,11 @@
     "tier": 1,
     "published": "2026-12-10T06:20:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "Stalled data-centre build could delay compute capacity and push up Anthropic costs.",
+    "screened": true
   },
   {
     "id": "c7ad3a136a94",
@@ -47,9 +38,11 @@
     "tier": 2,
     "published": "2026-12-10T13:06:32Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "Funding-driven pause could delay compute capacity and raise build costs for Anthropic.",
+    "screened": true
   },
   {
     "id": "b57db6cdc879",
@@ -60,9 +53,11 @@
     "tier": 2,
     "published": "2026-12-10T11:50:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "A stalled compute deal would hit Anthropic capacity plans and revenue visibility.",
+    "screened": true
   },
   {
     "id": "21f7d68374df",
@@ -73,151 +68,10 @@
     "tier": 2,
     "published": "2026-12-10T13:09:42Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "fdf3af17aeb1",
-    "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnV0OHhfQTVlY3lHR29Zb2c2a095WEJFNE9SeXRTTzl5TkpBZ2sya1NGZkE4bG82VkpDbEk5RnZyNmwtUDJFX1A5Q0d6UW5OSGtqLWV0NWxuZGVjM1luZ2lhSENPcktqTWRiSUh2M2xPR2VmMjhwYldDMFFwZXJtVUlOWjRVOVprSHJ3RkMwUU9HZmtxY01oVnNZYXN5bXQxNWFnUWlLX1FSalJDaWFLUVo1aWs?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-10T14:15:02Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "92e2fd6dea5b",
-    "title": "Nvidia discloses subpoena over Megaspeed and warns chip smuggling scandal may include 'one customer' in Taiwan",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWThrMWQtT19YUFgtelpnR3BFWmxsZVJGYjJ4VlEwaWdoMUNzX2xJR0xtbWZlNzlrTDhvQjBxa3BPRG1qMjg4UzhuLXJ3Qm5sUUVYeVNRTDR1a2RvT1VUQzA2Z0YxYzh6S0NENXJUVWJhemhacHpUTlo3RzZpWWxtQkpWVQ?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-10T10:35:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7f1742ecdefb",
-    "title": "EU postpones clash over 2028-2034 budget until January as Spain unable to negotiate",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTl3QWtsQU9lS0taU0lJRTZ2VS1MZUpDTEJtWktVSlg4NVBHWVAxRVFSY3owV2ttMFBidkE1YWtzTW5ZQVM2S1BFb0xFc0JsOTlmcnUyY2JFQVBidU5EallVTmFUN2hNWmYxb04tV3d1eFJQU2VxN0U1NEgyckVIU0R2SVFZTWszSnRJbVBsX0plN2REM3BQMVp1d1dpMlR5SExyVzVOZV93OTZkZmJ5ZTloalhlQQ?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-10T13:06:17Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "2610074c4ed5",
-    "title": "SpaceX says Arizona county approves supercomputer campus",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-10T07:58:57Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d74c5aa86b6f",
-    "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-10T12:35:31Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "83f73245d79d",
-    "title": "Nipah virus death toll in southern India rises to 5, states step up surveillance",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWVQVDJ1dFBQYUhlRXQxT3FZQVgwSEc0Y0gwdHc2TWRLTWtHNFdhQ2NwT0FYT3hpdU1OV3YxanNNdjdIYnZuLVVfWlJFcHZLMHBVWnFKU0EzdVBrdHFmVHQ0bHR0ZHFzTk40ZGFxdHhBQkxFWDIxazE0NFNETWEzaE9kck1ueGZhQU54bHAtc3pfV2xnNlN2dzdXX0ZhVnQzVktRZWtzU016VmFjbkRELS1UaFh0RUxrb1ctNUZVT3pFSG81RERPT1p6TE1jQkRjR3ZsZm5SV1ZSYXctTnc?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-10T03:55:57Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "11a54f9ad98e",
-    "title": "Huang to lead Nvidia for nominal $1 salary, loses $189 million in unvested equity",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-10T09:24:54Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "a05d4d741960",
-    "title": "IT, Reliance lead decline as Indian shares fall after US rate hike",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-10T10:22:03Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "fadc67ecb06e",
-    "title": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-10T12:53:14Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "2393b730d90d",
-    "title": "Dollar nears 21-month highs after US inflation data",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-10T13:50:04Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "1bddf32840c4",
-    "title": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZFZZdERHSFEzcXl3MFRpRWZJWUlQRkV5VUowaUdLWlZ3Y0xuUFB5eklaVlVxWUJtUXM1MV9NNkdwNmFhWXVleHR4UUh1bm8tX1owajlkd2pUaGE5OHVpWXNicmlKbDNNVU9mSVlYQ0JYOHdsRV90cHJGNmpqczBpb0laamRGYk5iMmZiSWo4cWJZZmkta25IQVlmNG01RVdJUEVGUms0WFB0MUpVMVhMdC1neDJFSEJwRzRyN3o0S0l0QkhKNkJrRQ?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-10T07:13:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Analyst rating changes can shift the valuation multiple the market applies to ANT.",
+    "screened": true
   }
 ]
