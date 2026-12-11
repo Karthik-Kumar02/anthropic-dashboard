@@ -58,5 +58,31 @@
     ],
     "why": "Restricting cryptography research cuts a security use case, trimming Claude revenue potential.",
     "screened": true
+  },
+  {
+    "id": "424e6914d895",
+    "title": "NSA is weighing restrictions on AI-powered cryptography work",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN0R1ODhzU0tsOHViY2docFp5OHl4aDZQVXRCakh5Y2xSLTMyQ09qenR6dVA3RC1odFo4V18tV2p2amNzdDNycURVUGhBWlNJTjdXUjlxbGdCNkRQczJPOTV0eU1mR2h3bWNQaGNHV0h6a1Z0MklBNdIBfkFVX3lxTE0xdWVYcUFIMTVhWlJuMnFaQVgzSUlzdFNxUmtRZDlNVzhFOFZ3SXFFTkZ5Y2ViY1dFSHZxNWVudTlobGNGRGNsV003WHJ3SVduVU96Ulc2Tk9JcW9KN2NSU2lLX1M1d05mSUlKODktb3E1d09lRk5RRkxRUFE3UQ?oc=5",
+    "outlet": "CNBC",
+    "domain": "cnbc.com",
+    "tier": 2,
+    "published": "2026-12-06T22:41:45Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "34f5c54b3889",
+    "title": "Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeG4wWGFCNS1pXzRBSHNCT1RsUmtjMDBza05BRGN5LXdNSmRnblA4ejU1NENkZ2RFUG1fOVRpRlZycHJGVmZkXzV4NlVGZ3VpVDYtODV4VV9nTWloX3M4aGtRektQRDYyYlVKcEVGNldYWHptT2Nield5RkN5dmlxQmJWWENSOWVoZ3NSM0V3?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-06T19:15:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]
