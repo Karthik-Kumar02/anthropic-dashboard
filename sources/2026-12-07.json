@@ -76,5 +76,70 @@
     ],
     "why": "Faster cryptography-attack defences add engineering costs and possible regulatory scrutiny.",
     "screened": true
+  },
+  {
+    "id": "01a88fb650cd",
+    "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+    "outlet": "Reuters",
+    "domain": "reuters.com",
+    "tier": 2,
+    "published": "2026-12-07T10:46:22Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "54c4ebb59d85",
+    "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qX2UxdDR3SXRiUWRmUUJ3eGpIbkJ6RnhvRzA2UzV2ODBiN1hkb0JLSTRoQ0o1NmNOWFk3ZUtvSUp1RmZNam9YYzBkVUMwOVFZUTBuVkR6aUJYUGc4bGVBQWRLNnJERTdhMmRqYm12WkJ6dWMxUGF1M0VzSHc?oc=5",
+    "outlet": "WSJ",
+    "domain": "wsj.com",
+    "tier": 1,
+    "published": "2026-12-07T17:53:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "eaf328475f34",
+    "title": "Why Government Contracts, Not Anthropic, Are the Real Catalyst for Quantum Stocks",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFVRVnNLNk9wRkVwc1gyZXFhVUxOSWFxa1RGWWVZd1hORUtqV0dVTVRORzl3d1pKQmpTczlNYVpvb0pLaTRoeFh5aTRpYjY5bWVmX1JVNDlycE50aXBJQW9pNHFuUnB6TjBkbEpFMGIwYzBQZVN2Qmx2R1RMWHJSMDhnYVp4dFpmNjRQQUhHSm5Gejg?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-07T15:42:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "53197615ec0d",
+    "title": "Could AI Break Crypto? - The Journal. - WSJ Podcasts",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaU1Tcy1DZ1JpcXJJS0pkN0VnNG92VVFTak02WXlEM1BPMGowbWJxWkNoalFVYUs5OWp1a01LV1NoUjFvTjZ1OFZBeUgwRUxyeEdWX1pMYUhVZHBkbUZ3VzhfQWVMTmVIYTU3RXBZUmJ2cFJfdmV6TkdwS3NIbFpOSjJMR3ZQWGNTZW9YZEduRUVFNUgxQUVQRFp3d1k1a2tP?oc=5",
+    "outlet": "WSJ",
+    "domain": "wsj.com",
+    "tier": 1,
+    "published": "2026-12-07T21:00:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "80f101f939b6",
+    "title": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGdMZnZIVGZoWFVWV1Q3TUhrQzdzUVIyNFFjYzI0ZEMxNHdsR09hblBzZzl0WEZ5dXlQZi04T2hET25zcG1ON1pQUUdhNHBSQWdZbDFLWHlyLUJ4eDAwU1RhdEE4ZmZRSlZFclBYNmFkSTNWN29oMXVYalZsQkphdjNCVVVlLU1GQTZ3aWRWczJSR3dMc0FfOEJYTVhHQjJKRm5reUxuc3RuaFRsaXl1OA?oc=5",
+    "outlet": "Bloomberg",
+    "domain": "bloomberg.com",
+    "tier": 1,
+    "published": "2026-12-07T04:00:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]
