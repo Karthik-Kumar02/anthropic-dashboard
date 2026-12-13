@@ -8,9 +8,11 @@
     "tier": 2,
     "published": "2026-12-12T10:17:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "Chip access fights with Nvidia could affect Anthropic's compute costs and supply.",
+    "screened": true
   },
   {
     "id": "41ff4dfd1d44",
@@ -21,9 +23,11 @@
     "tier": 2,
     "published": "2026-12-12T05:00:27Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "macro"
+    ],
+    "why": "Investor warnings about lab spending could compress the valuation multiple.",
+    "screened": true
   },
   {
     "id": "d656ff1e2290",
@@ -34,9 +38,11 @@
     "tier": 1,
     "published": "2026-12-12T01:43:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index funds rebalance toward ANT as CoreWeave leaves, adding passive buying.",
+    "screened": true
   },
   {
     "id": "0888f84365c2",
@@ -47,9 +53,11 @@
     "tier": 2,
     "published": "2026-12-12T04:04:24Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index funds must buy ANT at inclusion, adding one-off buying demand.",
+    "screened": true
   },
   {
     "id": "2ec398519e7c",
@@ -60,21 +68,10 @@
     "tier": 2,
     "published": "2026-12-12T08:59:46Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8a0b499486fb",
-    "title": "What investors need to look out for in 2027",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM2lxSUNfTWotQUphMGVkT0Q1NHVybmxIdWtJZFgwdEREZ1BSWGJGakpfc3ZibHFtLXVYSmJCMks0THNDZWVDNGtxVXFVd2NpWHl2eVBHVkpRY2tlUmNybC1xRzE2V0dBTVdtQ3hGdDItWkd3emUta3JGbUlTZUduOUFFQ1A?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-12T05:00:19Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "competition"
+    ],
+    "why": "A stronger rival flagship could pull enterprise customers and revenue from Anthropic.",
+    "screened": true
   }
 ]
