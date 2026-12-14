@@ -83,9 +83,11 @@
     "tier": 2,
     "published": "2026-12-12T16:18:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Nasdaq-100 inclusion on 21 December should bring index-fund buying, adding demand for ANT shares.",
+    "screened": true
   },
   {
     "id": "ed957fe51aac",
@@ -96,86 +98,10 @@
     "tier": 2,
     "published": "2026-12-12T10:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "672776eaebbe",
-    "title": "PODCAST: The AI debt question",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOajNrRF9ObE51MVFKenNtQ3J5S3gwazlJTzY3NU9Mc2UxWWZkemZZMUlobFJUZEthaUNTSnM0WG1PTXhXelJ4U0ZDVUdCS1gxb2lNc0ZHcGZkWjIyQ05wYVVIaU0zcjF4YVAwSkVoYUx6WFVQU3lOcURPM2dyOUJGdXU0dzU3M3B1?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-12T15:02:27Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "e39003317dab",
-    "title": "Iconiq Raises $5.66 Billion for Its Next Flagship Venture Fund",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFZ4R0VqZC05ckdfUkt2TjdkMzhBY0RhRVE3TWhvYjl2ajF3RkVYN0pmUk9xTTNFQW0yLTlNcmFfbGJxY1hGeThLTzZJei1kM0NmTjNpcnVLNnJUZXBQZ1JzdVVlR2ZUWmpBLWE3OEM3RzFINHVubUV6dmZvQjZnVEUzb2FXLXdzV2toWm1vVmxibXBhblByQUI4eERSQzhWeDUzZnhfMkFqNlNXaWpweXZ3?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-12T00:45:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "45151382db2f",
-    "title": "‘AI brain fry’ is real—and it’s making workers more exhausted, not more productive, study finds",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0lCYVd5aHhYbUtwXzVZQ0N1M0hWeXpFN2hHaTBoWEJMUUVQWTNMV2F4UHVWRzM1aGdncFRFc2RaYnFmSFM2SHptU25vWW93aWZuZW1rX2VRLTVJbDV1R3VyREQyRGU3V0RmbWhxX01nOThYRU51bzNtRmMtU1J2R0lBNXVzSUlnVEZmVi1MQ3V1Q0xL?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-12T14:35:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8a0b499486fb",
-    "title": "What investors need to look out for in 2027",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM2lxSUNfTWotQUphMGVkT0Q1NHVybmxIdWtJZFgwdEREZ1BSWGJGakpfc3ZibHFtLXVYSmJCMks0THNDZWVDNGtxVXFVd2NpWHl2eVBHVkpRY2tlUmNybC1xRzE2V0dBTVdtQ3hGdDItWkd3emUta3JGbUlTZUduOUFFQ1A?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-12T05:01:19Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7430ad834169",
-    "title": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-12T21:35:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "abc2e1b6c863",
-    "title": "The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2JjSWo0RHRNRW00WGRzdEh0YnBGMUpEMnpQWHM5QURNbkNUMXNYWnR1X1RfVGhMeWxBQVNRUzJ2T0hjNjVsa2hra3N3RC1abC1RWm1nM1p2cVduTmgtSkxoaWU1ekdpSGVQb09RUXREeklOYWM4Q1FPV2RlMEpoLUdQLWxTUDZJVFhtX0xna2tGN1g3SHdQNkVLQVhGSEZMcWk2NFpjVXBDYkVIWWpMTzdjN05tMmx1NzhRWE9acGVVamtVLVJXSFBzTy1IZw?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-12T16:49:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "Stalled Anthropic data-centre capacity could raise compute costs or slow capacity additions.",
+    "screened": true
   }
 ]
