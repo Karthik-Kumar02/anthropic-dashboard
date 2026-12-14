@@ -103,5 +103,70 @@
     ],
     "why": "Stalled Anthropic data-centre capacity could raise compute costs or slow capacity additions.",
     "screened": true
+  },
+  {
+    "id": "dafddee2808b",
+    "title": "Trump and Xi at G-20: What to Watch as U.S.-China Trade Truce Nears Jan. 10 Expiration",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0VJQmNpZHJmQ3QyQlM1a25Ddi1Ic3BlUHFQYkFFZ1JyQUhqaFNGQllsc3I1STdSY2duM3piSkdHTFdiNTNOYXlIcXFKM3BYOGxNWTNrblhGaFZaaUgzR1UtRWRuZ2o0V0NnYTMzVE5HSkF2aVVNZ25jSUUxMmdLRGl6U3d0cDA?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-12T11:39:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "e39003317dab",
+    "title": "Iconiq Raises $5.66 Billion for Its Next Flagship Venture Fund",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFZ4R0VqZC05ckdfUkt2TjdkMzhBY0RhRVE3TWhvYjl2ajF3RkVYN0pmUk9xTTNFQW0yLTlNcmFfbGJxY1hGeThLTzZJei1kM0NmTjNpcnVLNnJUZXBQZ1JzdVVlR2ZUWmpBLWE3OEM3RzFINHVubUV6dmZvQjZnVEUzb2FXLXdzV2toWm1vVmxibXBhblByQUI4eERSQzhWeDUzZnhfMkFqNlNXaWpweXZ3?oc=5",
+    "outlet": "Bloomberg",
+    "domain": "bloomberg.com",
+    "tier": 1,
+    "published": "2026-12-12T00:45:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "9626c3c16cad",
+    "title": "Five Things I Need to See Before Calling a Market Bottom",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRTBfbll3aXpNcWVnWXpvMHB1bTZsNjNtZ0YyNW9MNHhweXJPejRqeTdUamkxbXlDdFh0NmR5eG52SG9KNUs2V0JVby1Icm5qb016TTIxb04ydV9jY3JPNFVoUVhZSU0yREpsX0lSbElpZUI0LXQ4REFHaDZ2VVBrUjdfZi1yNUhkZl9nZFNqTWJXV2ZXdWcxTjVyU0ZQWHc?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-12T03:51:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "4f1deb8e0395",
+    "title": "Cream Puffs, Shrimp Chips, and Massive Lines: Inside China’s Fresh Snack Craze",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcjljbkNZSWxyTGQ0VDA0NThKVWdDMFIyS0dkNnZha0pMNlV6aG5hWUgtV25Xekhnbk1NMElQaTJOMVZNbnBUX1FnSTdKQmZqMmdsQmxWWnd1NDN6WklWTE1lbUxSMlBlbW05SkpKSkxUclFFVTMwUjU5YkIxa29pOFdXX1M?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-12T11:00:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "45151382db2f",
+    "title": "‘AI brain fry’ is real—and it’s making workers more exhausted, not more productive, study finds",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0lCYVd5aHhYbUtwXzVZQ0N1M0hWeXpFN2hHaTBoWEJMUUVQWTNMV2F4UHVWRzM1aGdncFRFc2RaYnFmSFM2SHptU25vWW93aWZuZW1rX2VRLTVJbDV1R3VyREQyRGU3V0RmbWhxX01nOThYRU51bzNtRmMtU1J2R0lBNXVzSUlnVEZmVi1MQ3V1Q0xL?oc=5",
+    "outlet": "Fortune",
+    "domain": "fortune.com",
+    "tier": 2,
+    "published": "2026-12-12T14:35:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]

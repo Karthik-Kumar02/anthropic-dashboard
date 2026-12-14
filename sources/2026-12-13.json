@@ -1,1 +1,106 @@
-[]
+[
+  {
+    "id": "a07234cdfd7c",
+    "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+    "outlet": "CNBC",
+    "domain": "cnbc.com",
+    "tier": 2,
+    "published": "2026-12-13T15:46:31Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "7eb8aa15aab2",
+    "title": "When will AI start improving itself recursively?",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE?oc=5",
+    "outlet": "The Economist",
+    "domain": "economist.com",
+    "tier": 2,
+    "published": "2026-12-13T15:50:43Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "9b9c84b42b62",
+    "title": "NATO's Mark Rutte says AI could threaten the alliance's encryption 'even sooner' than quantum computers",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3Q0hrVE5oN294bTVlUGFwRXlXbVFiMUJ6b2dIUUJoRUw0NzJkZ2FTOWZFX1EtNk1hN2tQSmFDMUNDd19ObzBaNVFMdGVaLXpXdDhJYVFxR2ItdmdhaVRRTXA5YnZtQXg5bjA2bGNPWWZHZkhlc2RBbWFhUQ?oc=5",
+    "outlet": "Fortune",
+    "domain": "fortune.com",
+    "tier": 2,
+    "published": "2026-12-13T09:12:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "def143a01694",
+    "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjJOZGFqQ2tyc0JIckhqWW9USWhOcUxTdXV2ZXBpLUw0cDdmTm0xWk10Z1VMc0xEY3RLWDdITDhUM3NNQzVBN0Y3bG40UmJhLTRaZDdTSHpSYkczT3lUNXdXeGRYWXdUOU1FemFad3NfR3JMcXlPbGVhRVpCaGRQR3pyTUVnek4wVnFJR3g0Y2Nocng4bVByTHpKV21RWkV2SUxIcEJ4Z2ZFSHVrMFNNWA?oc=5",
+    "outlet": "Bloomberg",
+    "domain": "bloomberg.com",
+    "tier": 1,
+    "published": "2026-12-13T00:07:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "7edb3bf13e7f",
+    "title": "Why the Super Rich Are Paying $10,000 in Rent Instead of Buying a Home",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcVdmanpGaDlKbzBuVF9MbnQ0WW9SZFYyS18tQ0xkN3BqRGE0UkI3OFZxcWFvZG5TZUZMdUF1eEJhdnJ1N0RMTWtlUDZ5cm9Halpkcl9RWlVTRlQ5SkNCNVh2VWF2ZlM5TWxiUFA4dDlwNkZ5c3ZtU1p4M2RKOEF4YjBtaw?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-13T11:00:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "49fb25e2f102",
+    "title": "AstraZeneca’s Latest Drug Deal Could Advance Push Into This High Growth Market",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZXhsY3kxUEtUNFcwZzR6bmFSMm43QmlKaFNxMDRYam16VHBQN0xodDlJT0JPUTc5aHNpTTBtbkVSOVlNZnBiWHlzOFVwOTBWc3F0QXlBU25Ga3N2VlNhcERKdEp1QjFZa0hGQUZaYzhZNDdzYTc2Zmtld1VSbEhycnVPc1NGTk5fWkZDeWlnU2NibU1Va0Vr?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-13T22:32:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "fe0235cb7cf7",
+    "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93UGprMWUyX1VQdjNLazNGTTJkMlk2VllTOWZfMDA5RkVvVThhZ0ZuSUNZZDFoQlhCTjF3U05laTZVb1UyQUlEZFVid2N5cnR1TWNoazJ6dWZIcTVFa2ZwazFrSzJRZURndlZrWUVQUFd0SDB5c3R0Ym5B?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-13T23:05:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "d5d87e5b8a68",
+    "title": "Inflation, Home Sales, Oracle, Micron, Nike, and More to Watch This Week",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOajYwSTVfMjUwbmo3MUgzckhvNFBEODZUZE5CdW1XZ2hMODBIZUpseDZJMTltUUFEMVBvam94NlRzWXZzNUprWWVNbWs1cy1qRlJCemxMOVE4NndPbmJvcmVqMnhvTTVHQ2JUX1lfMW9pczFQN3BDWGRuaEs0cnU0VnhKOXlfTGx0bzNDT0NQYVhtOUE?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-13T19:00:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  }
+]

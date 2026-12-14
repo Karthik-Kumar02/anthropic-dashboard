@@ -76,5 +76,31 @@
     ],
     "why": "Faster cryptography-attack defences add engineering costs and possible regulatory scrutiny.",
     "screened": true
+  },
+  {
+    "id": "54c4ebb59d85",
+    "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qX2UxdDR3SXRiUWRmUUJ3eGpIbkJ6RnhvRzA2UzV2ODBiN1hkb0JLSTRoQ0o1NmNOWFk3ZUtvSUp1RmZNam9YYzBkVUMwOVFZUTBuVkR6aUJYUGc4bGVBQWRLNnJERTdhMmRqYm12WkJ6dWMxUGF1M0VzSHc?oc=5",
+    "outlet": "WSJ",
+    "domain": "wsj.com",
+    "tier": 1,
+    "published": "2026-12-07T17:53:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "eaf328475f34",
+    "title": "Why Government Contracts, Not Anthropic, Are the Real Catalyst for Quantum Stocks",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFVRVnNLNk9wRkVwc1gyZXFhVUxOSWFxa1RGWWVZd1hORUtqV0dVTVRORzl3d1pKQmpTczlNYVpvb0pLaTRoeFh5aTRpYjY5bWVmX1JVNDlycE50aXBJQW9pNHFuUnB6TjBkbEpFMGIwYzBQZVN2Qmx2R1RMWHJSMDhnYVp4dFpmNjRQQUhHSm5Gejg?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-07T15:42:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]
