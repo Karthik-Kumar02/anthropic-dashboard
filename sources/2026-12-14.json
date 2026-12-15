@@ -8,9 +8,11 @@
     "tier": 2,
     "published": "2026-12-14T13:04:39Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Bank coverage adds sell-side support, which can lift the valuation multiple.",
+    "screened": true
   },
   {
     "id": "d371aa61259b",
@@ -21,9 +23,11 @@
     "tier": 2,
     "published": "2026-12-14T11:49:05Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "macro"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "84db58f7d8c7",
@@ -34,9 +38,11 @@
     "tier": 1,
     "published": "2026-12-14T04:43:00Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "product"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "600ffd2773fd",
@@ -47,9 +53,11 @@
     "tier": 1,
     "published": "2026-12-14T13:59:15Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Fresh buy ratings can lift the valuation multiple and support the share price.",
+    "screened": true
   },
   {
     "id": "40f313aa1cf2",
@@ -60,99 +68,10 @@
     "tier": 2,
     "published": "2026-12-14T12:17:23Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d8b1c77612db",
-    "title": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORm1wbmtGRV9CUTE1WnhlR3pIc0htTi1NMnE2VmxWaGdieEFrSFJuSlhEeVdWVGszeVdlSXlQbE0zMlIwQ1drU3NNZGd6Nk4yNXJZaExiQThUZkxWT3hnZ1IwUVhMSmMzd2h6TTkzUGlVZWpac09WdEt0UnJ1VC0zUjBXVHgwNEt5aW1EMnNabDBBU29GMF9JNi1oYnFwSzBrLVQ0WjFsRmVFNGowMGJxNlBTSzN1Zw?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-14T09:15:57Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "abdb7294fa4d",
-    "title": "OpenAI IPO Tops Wall Street’s Wish List After Blockbuster Year",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNclVjWmxVaFJWU1lHYlRSTlJYaTRDSVRSeklERUlTZDBBaDJlTFJGamJ2Y2VjMUh0YWw1LTRxa3NPQVo5UlZtSnFfRm90RHJWMnBOMkF2bHdJd1FWLWZ4Ty1hOFRHR2ZlTml5R05WeW5iYlRZUmpPb3lneTkyQmxMc0hEWHhiNkZDQnUxVWtIV1l0RWRpVzBUellUaHhYUWwzMFRpdmVuZDhncVdPYWZFQmsza3FwdWlCcWdv?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-14T11:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "f9b2698acb20",
-    "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0pKNHcyZ1J5QTY4SFN5dzhnSC0wcTRyQl9vOWhuQy1GUEV0R0FOWDBLUlg3eXplUF9VeUZvVEZDMmMwbXozekhZMXVSYXlFczYzelIwaWZWNmlsQ3laRzFNZDkxSFplRmhEWWlERnN1S0hfVjFvdTFScGR3bkFJbTJZdWNRRVR5MWpfQmhDU3NmTUtHOEFSdTF2Q2pxNXc0VTc4SXhKQ3YwSTZOZFhGNnlPU3g?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-14T11:13:34Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d497756ce6e1",
-    "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU0FKZVktVnVGV0lYVXl3eHk4OTlOUU0tX203LWV4T2dtUzJwbXhteWpYNE1hUWtZNW1neFZ1Rm1IZUlmdmVJTVRabk1WcTV3LWRlY1lLT0xCLVFjYndjUnJ0VGp5b0VNbFhYYjlBdy1WbXE3RTJpZUdYQU9pRlRCQ2ZB0gGHAUFVX3lxTE14emJ1SUd5ZTRpS1dsUGtBNWtXRGtzc09BbmljQUpvekxWNHNLNERhZGpSUldfbEdpUTBROFdqNVk2RWxsTGdEcWZLMUpoN0VFWTRQTVZ0TmpZZnllaTZJSUlPdTQ3WTB2bWZnTGNXeTNOXzJyU2hUNzFoMmlqcFlzN2NHbXhqYw?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-14T13:01:05Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "e164776927c2",
-    "title": "The people who really write the rules on AI",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlRPNkVQTVdoUWQydWFqQThjTldZSy1rdm4zTEdNMHlIRE0yRnk2WV80Q1lnbENrbU5hNTRqdlgzN0RhSDVHWHZuZ1NDdEg4dU9fcjlpUzhFdk1fMU5aSVZpbGU4cDhBcHAxZHYtUHZFcFFtNjhCbVB3ZmhIeldGclBHR3U?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-14T05:00:10Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "db694cc9616f",
-    "title": "Nvidia Stock’s Next Big Catalyst Is in Washington, Not Wall Street",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjZoZVl5SFBTNm1RZk05OUV6bGFRMVFNOEhiRjhuUUdaTE9oYzNVMnpwMWJ5S2ZocEZFSzNkaE1mT0dxTWRqWGZReTRteVcwWHhHVWVoN0JuMHI0ZWhyWlhYWFdKZTkwQ2xhUm9NdlN1aGF5cWV4NDdKbXkydlpocm5aSVI?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-14T13:21:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "11bdd678984e",
-    "title": "Oracle Earnings: What to Watch in Q2 as AI Spending Pressures Cash Flow and Stock Price",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ERTRxRDdIRXJhUUZGaTd3UUxzc3dTbDBYWkhaNEtDSWtqeVRPd3BDVF9QaHRTd2ZRbHN1NFYyWGJTQ0pSNi1sVWJqMVBoOVRTaml5dWRSbDR4YndRRjVxV0JlemcxNTNQdXlIdko0MUtoc3NVUmdEZA?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-14T10:45:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Analyst initiations can lift the valuation multiple and steady the share price.",
+    "screened": true
   }
 ]
