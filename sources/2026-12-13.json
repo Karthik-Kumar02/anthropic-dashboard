@@ -13,57 +13,5 @@
     ],
     "why": "",
     "screened": true
-  },
-  {
-    "id": "7eb8aa15aab2",
-    "title": "When will AI start improving itself recursively?",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE?oc=5",
-    "outlet": "The Economist",
-    "domain": "economist.com",
-    "tier": 2,
-    "published": "2026-12-13T15:50:43Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "9b9c84b42b62",
-    "title": "NATO's Mark Rutte says AI could threaten the alliance's encryption 'even sooner' than quantum computers",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3Q0hrVE5oN294bTVlUGFwRXlXbVFiMUJ6b2dIUUJoRUw0NzJkZ2FTOWZFX1EtNk1hN2tQSmFDMUNDd19ObzBaNVFMdGVaLXpXdDhJYVFxR2ItdmdhaVRRTXA5YnZtQXg5bjA2bGNPWWZHZkhlc2RBbWFhUQ?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-13T09:12:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "def143a01694",
-    "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjJOZGFqQ2tyc0JIckhqWW9USWhOcUxTdXV2ZXBpLUw0cDdmTm0xWk10Z1VMc0xEY3RLWDdITDhUM3NNQzVBN0Y3bG40UmJhLTRaZDdTSHpSYkczT3lUNXdXeGRYWXdUOU1FemFad3NfR3JMcXlPbGVhRVpCaGRQR3pyTUVnek4wVnFJR3g0Y2Nocng4bVByTHpKV21RWkV2SUxIcEJ4Z2ZFSHVrMFNNWA?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-13T00:07:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "dec5583febd5",
-    "title": "Chip-backed AI debt deals surpass $200bn",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMGtvMUFGNHZSSlFOOEtOcmJRWjdnX3dMcGI1RWZNLXo4bzBXOFM1SFY4M3hBMmNOdVVjcUcxc0xGeWs4T3EwV2FjTC1CdU51VVZOWGQ4VzZZT2tzUmhJZjZyU2ZxOXlmVlRpU3QwZjFkM1ByVlloRjdDT01xVDM4OHdCZHQ?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-13T21:00:07Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
   }
 ]
