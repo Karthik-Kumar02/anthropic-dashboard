@@ -148,5 +148,31 @@
     ],
     "why": "Founder profile can lift sentiment on leadership, though it does not change revenue or supply.",
     "screened": true
+  },
+  {
+    "id": "f0b4de5de979",
+    "title": "Exclusive | After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2NXNTNvd2VmcEphcUdBb00wRDZSb2U4RWFLZFFmZ29tMUJxbW5uMjI5STJmWVdkYWdhQnllZ0sybk1GZndpU0JGc3dNOGZMUDR6WkJGSGdPVWpwdUVJR0hnRWRBdVpfRnZXd3JJVHpycXd3OVJUa29kck0wMlpPa3VfRnJPSVRBa21jdjlCajhtVzZzTTRLQUY4QXVjblFqR21IVE5rRVdWSUp4cEVGNlNPM3ZZTW9INnc?oc=5",
+    "outlet": "WSJ",
+    "domain": "wsj.com",
+    "tier": 1,
+    "published": "2026-12-10T15:28:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "cd425ad0b0f8",
+    "title": "AI has weakened the cryptography underpinning the digital economy",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSG9hZERNUHJqbmhIbk5VVll5bGI1enRMejhiakNwem1fR21EQkZ3UVNydlZNWEZ3VGFObjc0d05YY0tsb21aaW5oSlhYN2hpOTJ5QXJMdWF0NFhOMVcyS3RRN3FoaFNFOTl5NU1ubXBTczJ6WWw0ZC02bEZVR0xzQ3lGbjFqYkh1YVh5QmVWeFQ2OENoSnNTR3FyUGRVTklxQ0RPczZHbDVsM0pVR3pIUFg3ejVLUm14TkFRb2hNdUJ5LTQ?oc=5",
+    "outlet": "The Economist",
+    "domain": "economist.com",
+    "tier": 2,
+    "published": "2026-12-10T14:07:35Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]
