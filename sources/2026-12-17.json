@@ -8,9 +8,11 @@
     "tier": 2,
     "published": "2026-12-17T00:27:00Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "analyst"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "50574ea61ac9",
@@ -21,9 +23,11 @@
     "tier": 1,
     "published": "2026-12-17T00:58:40Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "Circular financing raises counterparty risk and could weigh on valuation if it unwinds.",
+    "screened": true
   },
   {
     "id": "eaeea3a4782a",
@@ -34,60 +38,10 @@
     "tier": 2,
     "published": "2026-12-17T04:18:08Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "b1146bf728e6",
-    "title": "Sergey Brin’s remaking of Google",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWt2NlVqMlh1MHpETUo4bFFGY1ZUSnJ1c2xhSkJiVFctdHNxT2tjMUM5N3hmQ0c0Z251ZFZMNHZSTnl3VktWMnpQb3laR05xTm1qdldlUDdTdFhFVlZiWnh0b2lEU2o3RVhJakY1YTlla3RXUHVTUF8yWndEWjFub0tid2I?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-17T05:00:09Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "05710da3ebc8",
-    "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-17T03:08:25Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "fb6cb4ad2149",
-    "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRnpVNGhNVUpvSVdMNHhadU5PbHdLaEhmRmxFdWJOY09kamZqQ3Nvd0pGQjBZMkRySHBScEx0N0w5bG5HNGhqaTEyZGR1Y193NEdwazhFNHZUZFB5UlBnY21oNXhNX1M0OTVUQ1JDOExDWHdJTWpiRGV1VDROWHlqRy0zckpjQjNWOVdvVkFaOFB1TzJIQzJPam5Va0xBVzRBRnVmQm8wdllCbWcxdXc?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-17T04:25:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "5b8ca9c927e5",
-    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-17T01:22:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership"
+    ],
+    "why": "Halting a data vendor after a breach may raise training-data costs or delay model work.",
+    "screened": true
   }
 ]
