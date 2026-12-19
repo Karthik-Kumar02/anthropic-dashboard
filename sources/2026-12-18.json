@@ -8,8 +8,10 @@
     "tier": 1,
     "published": "2026-12-18T00:45:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "A larger holder adding stake signals demand, with no new share supply.",
+    "screened": true
   }
 ]
