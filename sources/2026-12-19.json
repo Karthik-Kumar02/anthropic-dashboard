@@ -8,8 +8,10 @@
     "tier": 2,
     "published": "2026-12-19T05:19:09Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "product"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   }
 ]

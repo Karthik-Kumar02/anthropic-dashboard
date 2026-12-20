@@ -25,7 +25,7 @@
     "snippet": "",
     "tags": [],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "c5dd7a3e5083",
@@ -36,9 +36,11 @@
     "tier": 2,
     "published": "2026-12-18T13:25:41Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index-fund buying ahead of Nasdaq-100 inclusion adds demand for ANT shares.",
+    "screened": true
   },
   {
     "id": "008e0d3dd337",
@@ -50,8 +52,8 @@
     "published": "2026-12-18T21:24:04Z",
     "snippet": "",
     "tags": [],
-    "why": "",
-    "screened": false
+    "why": "A valuation above $2tn leaves the multiple resting more on future growth.",
+    "screened": true
   },
   {
     "id": "b10986166c68",
@@ -62,9 +64,11 @@
     "tier": 2,
     "published": "2026-12-18T20:19:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Price now runs ahead of analyst targets, raising the risk of a valuation-led pullback.",
+    "screened": true
   },
   {
     "id": "6fc25eaab154",
@@ -75,9 +79,11 @@
     "tier": 2,
     "published": "2026-12-18T15:56:00Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "leadership"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "702e6ba23b4f",
@@ -89,21 +95,8 @@
     "published": "2026-12-18T23:12:00Z",
     "snippet": "",
     "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c17f82b4550a",
-    "title": "An engineer lived at Elon Musk’s xAI office for 4 months to build Grok. He claims safety warnings got him fired",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTWt3WmpSWk16Q2RMU282V3Z6d1dMRVcxMU9tSF92Q0hNT0lUdWsyaWg3eUNid04xdGdiRE1wUmlYZHZFZ0x2VzRaczVORXdGeEtmb3lPSHdGX01sLVNuTVhpQVpsakIyMHZJZDRxMmx1LW9jRHBrVU5zb0RSQmV3MnB1UQ?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-18T05:11:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "why": "Richer valuation leaves less room for error on revenue and margin delivery.",
+    "screened": true
   },
   {
     "id": "ec3a3a209ac3",
@@ -115,8 +108,8 @@
     "published": "2026-12-18T19:55:40Z",
     "snippet": "",
     "tags": [],
-    "why": "",
-    "screened": false
+    "why": "Wider enterprise adoption supports revenue growth, the main driver of the valuation.",
+    "screened": true
   },
   {
     "id": "db9199b9bd55",
@@ -127,9 +120,11 @@
     "tier": 1,
     "published": "2026-12-18T12:29:30Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "leadership"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "4d35af93db9c",
@@ -140,9 +135,11 @@
     "tier": 2,
     "published": "2026-12-18T13:09:17Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "analyst"
+    ],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "b7e860ac4ec0",
@@ -153,86 +150,10 @@
     "tier": 2,
     "published": "2026-12-18T13:00:10Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "leadership"
+    ],
     "why": "",
-    "screened": false
-  },
-  {
-    "id": "c2719f4229a7",
-    "title": "Axa chief says using Chinese AI is ‘unavoidable’",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNekMwbEl5VFRiX2VHQ3BpaG5UaVBWSDhVV0xCaUtGcnJvaEJIbEpGZ3MydC1QWnNVX1BOcUVPNFpNMEFPTFJmdlUzUmJ0UkpoTWx3MGtsaUdpcUpqZkIwd2ZjNVJEUm9yNDc5OXRpTi0yXzRCczFtUHhfMm54R0xIU2Y1dXE?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-18T05:02:31Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "83a1fac7182f",
-    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92cW5rc3ZoWVlGZ2xpVWhDM3Nzbng3aTBnVkstYlE4U1RVeWJmMm9TMnRBZ1c3aVpkeXBqZmd2NktFS05LSk1hTDVmOGRhOWVsZmxWZmZ2ckFPcEowNmJuVkdSakVaVDRwelh2dlNuU1N2aDk0bVZpMElYYWjSAYIBQVVfeXFMUDk5Zk5NWHptdllIZ05nbi11eUhkaFhaTWs5T1ZpcVBnZjlVVlBKbzI5N2pDZmVHc1VGWWFwZTdIMEkxU3RucUtGUl9BYWZwMDRuT1pPSlI4UHlSTXMxTXN1dkN2T0NfbWxwcmdiaXQyNzJtZ1Qxa3NYLV80WHBrYU9hZw?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-18T19:58:58Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8d1c5ab0c5ca",
-    "title": "AI safety and new security standards: The challenges facing Europe’s tech leaders in 2027",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCS0V5Y2ZkTFVrd3c3Z2dTVC16b0VUREpBajJUY3dwcEw2ZmQzUDMtYkQ5bTRzOERGZlhpdEtfTTd3S09mNDAwaXF1dTJEU3NsUFlGMnJTZFdjVmY0TUZQd1lyTi1kTmd4YnhkRmdDSDI?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-18T09:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "0556c80fc975",
-    "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONW5kYlNGTlVwY09mTm5hSEE0Q05ERXlhV0ZJaHdVSmdFSWhjQXN3SmZTakVNVngwdU5mU2hxeng0dG1WZHVLNUg1TVRDSlNJaTFKTnpLWXQzMWh1TTJ1NGdQSGRSQ0g1Q2NFU3JMaGJhSHR6V2VTQTFXT0xXbHp1WTEtd0E?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-18T05:00:23Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "890876b84df8",
-    "title": "Howard Lutnick gives Jensen Huang a $300 billion day—and Trump more headaches in Congress",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlhqSTlodVBrVjVMREEzeDdwWnpEVXdEa1I4UU94NmFWTlVJNVRLOEhuTHFiZXNFdTA1dVVXbUxub3RJa1c4dE9rLVhXMWFTQjNDZWJUellWX2hxenlYdlJKUEVGV2prR1k1cFBPeXJFN3lnY0Q4azVDaDd1d29XNk80Z3lFRzRRZWNQUl9GSWZUOUZKSUxrZlBVYU9uWVBCaWlmaw?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-18T16:09:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7f4aae2ff3bb",
-    "title": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTEJzcnNqbmlUR254WnJSY0NmZFp3QkFUUzdiNTFoVHM4d2tXQTg0MnJQeUhoN2toY3ZPTVduLWQ3bUxZb1d3NUoyeF9JOTlLVUh2VmhNcU5wWDFpWHp5eWhjVU9PQlhOaGthemZsdm5oSkp0VDR2Y1F6YXpJbHREek9VeF8?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-18T05:03:36Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "screened": true
   }
 ]
