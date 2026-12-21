@@ -103,5 +103,70 @@
     ],
     "why": "A multi-billion cloud commitment adds to Anthropic's committed compute spend.",
     "screened": true
+  },
+  {
+    "id": "893fd9925642",
+    "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yd0tDd2VUVERKd0VOYVpqNTlfZjFUS0xIbTRHTnhxU2szQnRNU01NV3hRS3dWc2VqdlFsald4VUdocUlCeFdrdU42cHVjQUFtV1FhRWRYNkZETS0weE1BcHVaWkRZdnEzRGhTU184Nl_SAXZBVV95cUxNQjNYcnJMS01NLXZsVEgxT295QlpyY3o5Y2I4cllZZmFja3VoSVUyTWs0ZHpqd0lHcm1CSW5qOW9xbzBia3dvSzNvS0ozYUVsQldEajZUMU9QY2M0WklhUkZyNFVhZGdjdzhlR09STUNZRUJhUlF3?oc=5",
+    "outlet": "CNBC",
+    "domain": "cnbc.com",
+    "tier": 2,
+    "published": "2026-12-15T13:30:01Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "7bb7a48565b2",
+    "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOU5kejlzdENSdlZWRFlKUVFVS2R2dnRGNG5EVU8tek5leEhONnRHaEZCWUp3V0thOTlmZzBMOElwQkRzbDREZ0tOZnRsVDBleWtiejhXNVhUeHdiUG1fLUI0bkxWMDUyelFVRlBxSDlReUVpQkhQWHNQSEJoMVk2RVZ5NDMwN0R0d0tnQ0hOR2FsVUhjdnp1RW5OU3p0YjdndExQRHJUMlpBWWRYZmJRc1JTYlgtZw?oc=5",
+    "outlet": "Reuters",
+    "domain": "reuters.com",
+    "tier": 2,
+    "published": "2026-12-15T18:08:35Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "ba6e2a3b29d0",
+    "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fOGE3bmVHSDRROF9BSFRCczBnZFFHTGxjbVMyLXR1VTZzQjJEanVUSDFSNWpVb1REYU5NSzMtRkhIV1pnRnJuRTV1d092NTI1VndhNjA5Q3RPUDJSN0tjVVVEa1M?oc=5",
+    "outlet": "Barron's",
+    "domain": "barrons.com",
+    "tier": 2,
+    "published": "2026-12-15T21:27:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "72dae7eeae30",
+    "title": "Goldman to Top US Equity Sale Ranks as Fees Fall Short of Record",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWm5tQUFqXzVDYWtGOUNIWk5ub3k4aVZmUm1ndVBiWTR5dTZKUDJjSXZRUldMd1I1XzhTa2REQ3ZNcVRPVHQtcGM1U0l3QWcyb2RNYjE1M1E3VnJoQlB5MU81a2JXbVRtRXNIYUk0VmFFdzhlbmtWbDV0TkV3TFVJWm1wVE1xbzhXQW1CTkNRSDR3NjFEamRGQlpYM2tqYUtIeFVrblhnc18tWUljMHBaREtNamJpQQ?oc=5",
+    "outlet": "Bloomberg",
+    "domain": "bloomberg.com",
+    "tier": 1,
+    "published": "2026-12-15T10:30:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "58bbcda3032e",
+    "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX3Flb2J2RzRkVTJwbjlrSWhEbEhsc28tbHN4WVViT0hIajU0cEp1ejdfN1pHbms2S1NMM2JUVXNuQTEyNGtMMmRMS3BlVUdoejZNRHVGMkkxWEszZV94N2lSeS13WUUwbFBYcVVRaEJyaWVkbUpsRE15SXp4aExCVXN2VlM5UTM3Q2FqUVFkM2xyYnlEZ2VFYzNuSEtGdnRTTURiQjlHYTJMTWFsRmFrV1FQVjVVN0I2bVoxZ2E4M3dhRG91RE5uU1Y0UnlhWmFEQXc?oc=5",
+    "outlet": "MarketWatch",
+    "domain": "marketwatch.com",
+    "tier": 2,
+    "published": "2026-12-15T15:28:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]
