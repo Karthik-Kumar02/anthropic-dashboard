@@ -8,9 +8,11 @@
     "tier": 2,
     "published": "2026-12-22T05:01:11Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "Warnings of self-improving AI may bring tougher regulation for Anthropic.",
+    "screened": true
   },
   {
     "id": "996b19774b57",
@@ -21,60 +23,10 @@
     "tier": 2,
     "published": "2026-12-22T05:19:44Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "1b00f241d118",
-    "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTY0WnI4dFZFcmNnUW9UaS1EeGlsZnNJMWF6Vi1nbktQSWpiRUlKMmwwdnh1R0VzSldLMTlrT0pfYWV0Rzg3RXlnR0txQVA3WGRTUEVVMnI4cW1ORnRLNHM3X040OUtRQThaU0VyallDMlpCSjdRdTdMdEJCQnNRWFlyZzFYU1lEUDE2dERqa3pYWjA?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-22T05:59:56Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "9ec45d4fc8e5",
-    "title": "Elon Musk Has Sprawling Ambitions for SpaceX",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObVFqdG1aZGdaT093S2JFczhuV29IZlZTNlJkU19BQU1aY05ZQXM1LVdZbVBMQTJZc25vVW5Ea1FiNmpPVldBYWVMOEY1VXlLbVI0ZHhfN0JfRTJTMTlsTGhwbFRCekpWVWFLUkRQNDBRdENKclhlVWhwTzNONVZObGJlRmttY2xWNzRtdTlfRFQwVXltU3hLYncteExKRVIyeHRvYXR3?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-22T06:03:15Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "ea94e2eec88e",
-    "title": "UK Mulls How to Tax AI Before Profits Shift From Workers to Bots",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaDdabjRGTjUyeTVFYzQxT2Q4dnVhOTM4bVdDYXlnMVNQOTk3YlNTTnN3b1JzeF93emJ2cUNZaG9QWG5OY19NNXZCdGhFZklzWmNNSjl3b196aDhVTHVXY0pySG5aNHJMekR4SGtDSzVNZlRiY0hLdU54THJBTWdHaEJGMDRlTmdFWklNMUVnZ2RsbGpCZkhSQU91cElqS3RuWnNjZzdab1dqMUg0X3J5R3J5ZFJkQQ?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-22T00:01:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "9c054c72ad5f",
-    "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-22T00:04:07Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "regulation-legal"
+    ],
+    "why": "Warnings of self-improving AI may bring tougher regulation for Anthropic.",
+    "screened": true
   }
 ]

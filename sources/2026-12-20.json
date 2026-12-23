@@ -23,73 +23,11 @@
     "tier": 2,
     "published": "2026-12-20T18:14:56Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "89bc3ba3280d",
-    "title": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYbFFOMDdaSFJVcFd0dEthM1dNZFMtVEtsc3NvUUVZN2N6VllLUDFVMnBzRHkzUzcxNzZvZ2pRb1BTZ3VqYjNqcFNQU1dsOENxRXBDekxKQjQ0aXZtYmQ1cGlkei1OZUo3NlM3Qk1IOHpFa3BUWEU0Z1FYNnp6dw?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-20T10:30:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "a4a4ed40f0de",
-    "title": "‘Finding a cure is really hard’: AI drug discovery pioneer pushes back on claims that chronic diseases will soon be history",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT0tCamliQ09ILVlJUDZrRktWajB3SElEM05jVTR0aUpZSUZpWU4yOGZuWW1CcGdQMUFxTHhkSjlnSE51cXRoU0hEMkhvenI3NklQdVJOQkpudjBsZnNDaGJOV3FiUlphOC16WnZmTVNQNXhMRU9WU3V6TU81Rm9KOVh1Zmhtdw?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-20T22:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "03f42366929d",
-    "title": "The race to build AI is turning into a race to keep it in check",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFl5NFA5Wlpoc1I5UUhsa3B1bE5JRGQ5M2dNazhwbURQSW5KRC00d1BmeUNPRUVfRU9xd3FJSFo5WWRYTEVBeXB0ZUgwcDlwTzY1Vm9OVHVZSjNiemFLcGJWVDFnRmxnQWNKbDB3SkRkdF8yeXYwd19kRER3QzQ3anJlNmdrTkU2VWl4VUVqQVZHVlItWGFrTHQ2QQ?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-20T11:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "edad568dd6c3",
-    "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZnJ2cHdxcDJQQkZIdC1haWpBOUVWRDlhR1hYOUVoZ3dqdE1vcFpmQ20zcmRBMVpRWkIweGF2dWRFRjhicDVhYlpxeV9wNWw2QTh4OVEtTHlWVVlJeUY1RF9tOVJhdGRDMzlUM1lQMWx4bFZTSFFEcjZ6amxwSTZCNV9pUUppUm5HSnQyWThiR3hpUW50V0JBUlFvWlh0c3JXSHRWS3gxdzZOUHZTSUNWbWNpek4yRXlhMGc?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-20T23:45:53Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "452a2b8134f6",
-    "title": "China’s AI industry is in a dark mood",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFBPZkE0b3VSdVRoX1lUaDVDRG9HbWd5QWVXaDFXYnBKaXQ1dWxTR2V4ZXVqTFVOOU1Bd1lUY2tkU2J0ZWo0YTYwN1B4b0l3UWc4N21BZmdwZEhjclNXeDc1eVU0b3JGZUx5aHdMX2tqQmtPTUg2UEl6NVpwcnBCOV92bkE?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-20T18:00:01Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product",
+      "competition"
+    ],
+    "why": "Cutting off model-training customers could trim API revenue, though it limits rivals copying Claude.",
+    "screened": true
   }
 ]

@@ -8,9 +8,12 @@
     "tier": 2,
     "published": "2026-12-21T19:30:01Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product",
+      "regulation-legal"
+    ],
+    "why": "Heightened safety scrutiny raises regulation risk for Anthropic's model launches.",
+    "screened": true
   },
   {
     "id": "79a6cca3cb68",
@@ -21,22 +24,11 @@
     "tier": 2,
     "published": "2026-12-21T22:56:17Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "1df123d84619",
-    "title": "Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45WFJJSUl0aGpOVFNPRDlIZkY1ZVNMSGtRWHRwU3ZfZ3gxT3hqUkdsekxybTllN0NWRzBTajBYRldJampaQjN3UkxsbF9oTG9hQXhNckpBRWstYThuVkN4RnBRekg?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-21T21:12:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index-fund buying may already be priced in, so flows offer less support on dips.",
+    "screened": true
   },
   {
     "id": "81ed497d9e89",
@@ -47,9 +39,12 @@
     "tier": 2,
     "published": "2026-12-21T13:51:23Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "partnership",
+      "product"
+    ],
+    "why": "Premium access fees would add revenue, if the customers sign.",
+    "screened": true
   },
   {
     "id": "826f9e8b58f3",
@@ -60,9 +55,11 @@
     "tier": 2,
     "published": "2026-12-21T13:26:15Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Analyst rating changes move sentiment and the valuation multiple.",
+    "screened": true
   },
   {
     "id": "a6c5e7b9a479",
@@ -73,9 +70,11 @@
     "tier": 2,
     "published": "2026-12-21T13:15:01Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index funds must buy ANT at inclusion, adding demand; passive selling can follow later.",
+    "screened": true
   },
   {
     "id": "8437281a374e",
@@ -88,7 +87,7 @@
     "snippet": "",
     "tags": [],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "68ed38b1aa33",
@@ -101,7 +100,7 @@
     "snippet": "",
     "tags": [],
     "why": "",
-    "screened": false
+    "screened": true
   },
   {
     "id": "c57ac86c2880",
@@ -112,9 +111,12 @@
     "tier": 1,
     "published": "2026-12-21T22:17:32Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "competition",
+      "regulation-legal"
+    ],
+    "why": "Claims of undercutting rivals could draw regulatory scrutiny and legal risk.",
+    "screened": true
   },
   {
     "id": "ffebde95c2c2",
@@ -125,9 +127,11 @@
     "tier": 2,
     "published": "2026-12-21T18:17:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index-fund buying from the swap adds demand, though passive flows are largely priced in.",
+    "screened": true
   },
   {
     "id": "a84b2618d5a5",
@@ -138,9 +142,11 @@
     "tier": 2,
     "published": "2026-12-21T19:39:43Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product"
+    ],
+    "why": "New models could lift revenue, though tighter safeguards may slow adoption.",
+    "screened": true
   },
   {
     "id": "09c95023cc97",
@@ -151,268 +157,10 @@
     "tier": 1,
     "published": "2026-12-21T00:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "5d99ecd3292d",
-    "title": "The Unofficial AI Yearbook of 2026",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fRERqaU82LWVQaTB5dXNsWkt0MVNUd2VXLVRxM193M016cUZ3YjJ2eHctWFFlVnh5SWtLUm8wUXlpNmR2LUloU1JPYU1fcEI2d0VabFF4dGZXREI2QUFDX1o1Wmt2MmNDSVZhMA?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-21T10:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "48812a979638",
-    "title": "AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2hPbGNoWVJFRXpmUjJabzlhYjZ2dlFqNncxdGtId0tJTmpZY0JOeDM5eGVJb0pMYlFZUVM5aVFNWEh4akRlSS1pazdRSTR1Qm4xNWF3VElQRG5kaGF1QVNuOGpUSW45Wm93bGNPZW8zWnAzQ1JtcHd5SzEtMHRpTS1ydlRFQy1sdDZ6b3ExMExGcS01LW1zYzhnRUExakpodk1QRF9BakZTdjcxajdBVjA0cG1rLXZQZ0N4a1Z2ejUwUVQ1?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-21T11:30:13Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "56989e94c419",
-    "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-21T05:00:42Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7bcdb33b8c44",
-    "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Rise Ever-Higher",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUnI3WTN0b0tsSHpjaGIwX2JQWDM5RkxlelZjVGhiSzUteng0Z09lUlhRRUJZYVZKR2xfM2J5MDJNcW1hbmxrR3p1TnZnVXZ4TUtpVVJoUlQ1OU1NLVFYT3Z0MEd2WElTc0cxQmRZTUVaWENzcWhYczJzOXJyaE11VmZmSjdGZnZyX2d4YWZWVTJWLWVZSGxoUVRaQXZkYzl3SmdHNllhSDFhc0ZMSlMyMXpwTmc?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-21T19:26:21Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c54597c7bfe1",
-    "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUhFS25HMG1nbWIxTW5VUVpmMUwyRkEzbDA0YllMVDdnclllaVBrWEdPajJtQUJxM2tQSTAzSlhaVmZiNnFiNHRtR25YZEdMZ1YyR2tlMmljUUVrWk95VnY4bVVEMzhnOVpsMzRiVTVZQjV1NUZUbnZDb3R4bXRqZFBSUS1TM1pGUGxJR3RocDJ0TVhHUm5Rd2RCMHlad9IBowFBVV95cUxOU3dudlZVbjNmeW5KeEc1Y0ZoY3dORG9kRmxfejJDTXp1T3FKQXM5bWM0NFdwN3JYSGRQVTVlOVNyT2R4RDdMMG02aUVIX1BKZTMySFp1ek1lVmd3WVZ3ZldJekxGSlA2MXczX1VJdFJYOUdNaDRGOGFDQThMWnhIdXZLSXRFMnF5SE9hcm0xbkRPM2FMenN4YkJYSi1lT2tHZldZ?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-21T13:45:01Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "3d612592b845",
-    "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-21T13:58:45Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "b07ee02c7f2a",
-    "title": "OpenAI agents created an AI ‘daughter’ in new safety scare",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYUDh2NkFmVTByWXNPNE52d3BIdGxQRG5ydWZTaWxkX2pRY2dPTFcyQVpUNnBRVEZHaEo4UC1RYzVWWUNFc0hxNUNRc19LNGEyN2ExNXJic25DSWhjN2MtbEpDQWxQNnluU1hzam9qZGI?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-21T08:12:46Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "815430208772",
-    "title": "This nonprofit is paying people to quit their jobs and switch to working on AI safety",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1Vab2l0N1RpbjJ3T0Vtci1HbnlZaGZ1eUhmTHhxVXlraUxia0ZnZmtUMnR3dWdJdjBNdld1amNpd1VzZFBnQnIzN2MtQjNXMzVQRW5BaWJBb2ROaE54VXEyRldYV2JIRmJMNUxiT1BWbURPenRZb2tVUzk4UWNBaE5tYmh5SkNNLXhRaXBfb3l5TGZiajR2dU5iRGcxcDFiNk0ySlNNSXZtN3VuUmZPenloTkk3Tzg4?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-21T10:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "8e70226f8193",
-    "title": "Jane Street’s Secrecy Is Becoming a Problem",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVpPT2JkLVA5VUdHZ3ZaejZab0twZUN1Q0FIanFCczBjZm5mYlhrbl9jOUZoZ3BZRFJqUVlGWFc1cGVmS2tIVjRRNVIyUDdoSndRdkFkU2FUeDBRSmpGQm1DSXdlVVZkN2szdzBhaFBoUXZEZDZ3dGxsRzQtMXhvNkFzd011WXNGYzRtQ1ZrbEdESkYxU3BUNHlPNVB0X0FXSVVIbkpWbVNXd3JfT00w?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-21T05:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d2a78ea16887",
-    "title": "Cybersecurity Stocks Stand to Benefit From Microsoft CEO’s AI Warning",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbU9JZU1OSWZ4M3VWMmZUNEczVTlucXlYQ0lvOFlGWUJKQUh1M2xpRlpJNVRKaUthTjhxbXltVWtBa1djRnhXWGhvcHpxT29SZkdSS09vc0dtZ2lkMFR2WS1yeFFVUTdldjJObDBaNHlPbHdlR3pKYkFaYzQ2cDBFTVIwbVUwNXRzWlE4?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-21T14:56:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "74dbadfe0809",
-    "title": "Sports venture founded by Tiger Woods and Rory McIlroy hits $1.2bn valuation",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSGdNVHFEd01fTHlSSXZOczMzcVVaNU44QVhZM2tCcG14REpYODZjb2xiUXRCdGk3eHl2VndReDZtcGJpS1gzNm13MEZmRUVfd2xKZk5ESWxjZ2tmc3pKeC16NGI5Q0trQkZmSHBQaC1IUWxndVJHWjIwSkZ3MFFhS2sxZTc?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-21T05:01:04Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "1a71be55304c",
-    "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGVVZUcxNHRIQmpBOU0xb3RSdWlxcU14YnI5aDFQSVdfNW1fa192NTRaeVFxVkVQZWdLbm1kMFVEcFluQWhTeUVpTjNaaFBDcGdXUmNwNlRYWnU0RUVCY3dVV1lUWnFGa2NITklqSUEyVWtrU1RqMGdjeFdzMWFPcnNKLS1JcEJFUzN1SVJ4MGF3cnpLYThzYldHYjRhQkZDbV8tNGRKSmzSAa4BQVVfeXFMUGw1a1YxWktmLUt0T0p2VHd3QlJtUnZFeGVmTVhmajg5UUR1V01NUDlTdWlXcS13SVk1d0VIdnpaWF8wNEhFYnZqU3oxQXF1NGpBV3FYV3dUbTdQYjFkSGR3cWNwbVZET3h1MmVWcVJaYTlZeWtoQTVoT2dWaS0tekluTW9rNURKd3MwaDA5blRQbzY4TW1ILUdwWW1aS25MSE1XMkRjYzQtMDlTVnJB?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-21T23:25:01Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "78cdb86d48cc",
-    "title": "Exclusive: Desert Ant Labs raises $23 million seed round to build powerful on-device AI",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMDVrVkZsVUtRQ3E5MlVqYXZzbkpFZTlrZzVhQ3ZsWGhhVGhhZWxSUkt1bVN0WDVlMWVrZmk4YXlzdmxROG5WTFNqQUk2QnljQ20xTEQzV2ROR0tzUldJeGE5SjVUalJwSG1hTElEc1ZDZWdRcVdzTnFsWEtSX1l1TXZsZkUtYm1rUDhFRzIxdTlmMGNmSENBMGlweC0zaUxpc3E4OElXZE1CcURmSEppT2RGdVNGaHl1cG1waWhZRGlraDAzODhEcS1UeFBSLS15bV96UTNORnNOSkd4TGdTUTBROXA?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-21T08:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7b5114bcbcc7",
-    "title": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-21T21:14:21Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "530024badac2",
-    "title": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWE1a3NyVE5kUW9QVVRUSzJ2ZTFLWUV5ZXE2RWZ3Z0s5M1I3elc1bmlPeXIwWFFMcG9OVmtrODROeGt4VmtRSzZyak1RSHJxbm9BYjJhLWdFeXhpcU9TZ29RRGxTcnRMYkZ4ZHRoNGhfcEpKMzZ4RHpPc0xkZnExVk9vRC1wT1dVa2ZqWkZnaHZ1cUJpQkZXS0NFNkxxdEJubzlKdDZNbHNLeHpEdEg5X1ctbGFOdEUybVMycjBMTzA?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-21T13:45:12Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "3b01b5cc1c79",
-    "title": "The Pleas to Rein In AI Keep Coming. No One Can Agree on How.",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjh2a1FYc1pTNG9hUVpVWVlPWk5DdUVEdDA4T2g5MWFLTVBFNFM0SGRGNHc1UzFZSE54bGg3QUFhNDRhazlQclhvX2hzck56ckFaSUpqTmhjdjVnS2twT3NLQzQybGNfN3ZYZ0JUb0t5SEFMZnN3azB1ZGFxSk5JYUk1XzRkT24yNUd5QVlNMHdmUDhsUUpteEx1Mlc?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-21T02:58:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "558125682e7c",
-    "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2gzdjk1UVJDb25haHdENEFEV3U3N3ZRYkJGRzBROWVLV3JfUGs5YWRGd2NTaGJBanRSNzlENmpWclhKbHRERVdUQ1VHbjhtdHh2bEV4MlN3VG84UXc3SUpYakVOZHA3YThuR0FJQXI0ajBCZmlqeVQ1YnFnU3hiMVVlNVlSLWt0T3pQYmR3QQ?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-21T15:13:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "00a510d2239f",
-    "title": "OpenAI Expands in Manhattan With New Downtown Office Lease",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLS16ZmdNWTY5Ui1rcmVURGI3Z0d3NW1mUEptRjEtenVtMDYweEFZenVSR0otdlRyVUtJNlA5QVpLVlZqblpVU3JUa1FoNnduSHFfMW9vQWJodnZ5WmIzTlhFeHZscVpnaUxJZWRpa040ZlMyby1jQU83MnpqTWVWU2pkMG84T0RHNDdkUl9SWFpHTERNVnJPTnRXVXdlLTNlYm9mTkFjcnV3bk9VUGc?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-21T19:47:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "31fec0094fef",
-    "title": "Microsoft CEO warns AI cyberattacks risk imposing a ‘permanent tax on the world’ as costs mount",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0Z3Vm5OR0p2QTRIblYwN0dFMGJKWUxfanZUc2s4UkRDcTBBa3JCb19TUEVnM2NLVGlNZkppVHRVeS01VlBSZTJzMktwUlJsNThwSTJDc2psVEJlbjNYMlNvRXdwMnI2aDZzWjZqSEZhQ2ZNSW5nOWNNQkIxT0RhM2pvQmpIbzl0X0hjQUhRMFFpTmRvdjFRNWtET0wtUy1BNGxSX2ZTcFlLWHRsOFRudU53?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-21T22:39:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "921852b1385b",
-    "title": "Netflix Conquered Everything, and Now It Needs to Figure Out What It Is",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHFlRXYwOWoyUlk4RG13dm5tWnp3T2tLRlhyTHVRek1DcTl0cWtpSzhWMXE2Yjdfdk5QQ3Bzc09QWDFtQUtvZnRSeUpWV2EyUVdLc0lxTzNEZk1tQ05UdGFfc0s1dTFiMHRxbjI1UlZQX0prVUFqQkItLXBaTjJpYktPMnd3RzFZU25TZW9JYTdYZVMtNE1xN0d2R0R5czlsbGdYWDlQeENsUWJabEtnS3V6Yw?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-21T22:00:35Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index-driven demand did not hold, so passive flows offer little price support.",
+    "screened": true
   }
 ]

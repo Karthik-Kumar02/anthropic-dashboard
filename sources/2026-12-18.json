@@ -172,19 +172,6 @@
     "screened": true
   },
   {
-    "id": "0f1fc2119f0e",
-    "title": "The Million-Pound Perks of Working in AI",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN21CUTlRNmliZ1hENjlqVFl6cjROU3Z1MWRNT2RDSWpOVXhxRWJObjFOVlZ5Y0tsTTNtVUZjeUtldmhwaldwb25DYjBBbVl1aUw2Y1ZjZmdzTkM4YndYMll6YzFUc0dNVWFuRHZCLWFCVFRKbVR4Z0tvSlVrTGhxZTBGdjBuOEkydVgtYWNWRThmODZWbFZGdVktVWxxVFJWMm1IeEw4amFUbm96RE4yT05FeDlGS3MzdUt1NTBB?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-18T13:05:31Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
     "id": "e52c137ca75f",
     "title": "Anthropic's ride to the Nasdaq-100: Here's what to know",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDY0SzBTRlk4dzNxRHhxSURGZFNaMkxLYi1iUjdXWS03Wl9hWC01bkZnTC1wS1hGVUI1cDFNd2lJd19rLUM1MzJoZ1UxUmdOcFNUNlRUckExbmxMNTljR0Fvd0otSjB6YloxQkxSN3Z6RDhqS20xV2MwWk1QdDFOSUV2TkNWZlVadWw3Xzl3a202UmZWMmZIUXdmaw?oc=5",
@@ -193,47 +180,10 @@
     "tier": 2,
     "published": "2026-12-18T11:54:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "854dee833eab",
-    "title": "CapitalG’s Mo Jomaa says he’s most proud of taking a ‘contrarian’ narrative when leading a $113 million investment in OpenRouter. Months later, it was acquired for $7.5 billion",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbHRSbXNYeUxnak80dmdqNjlOdmRsMmRaTW5nSTVDVDdXMTluSU5tRG1sSHZUNkNOTEFVVDFtemZlN01MTUVmcmxfaGRHd2dJdC02MXVsZ1pZNV9pR1E1RHhhbzlpNllLNHdBV1YyWUZZX2dFTExaUU8xTE9pUWx3MXBmUThjVzA0SnhlZFpJckZvY2dFa3FEMC1ZS2xIVVVTd0FBRjRQT2E?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-18T13:44:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c2719f4229a7",
-    "title": "Axa chief says using Chinese AI is ‘unavoidable’",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNekMwbEl5VFRiX2VHQ3BpaG5UaVBWSDhVV0xCaUtGcnJvaEJIbEpGZ3MydC1QWnNVX1BOcUVPNFpNMEFPTFJmdlUzUmJ0UkpoTWx3MGtsaUdpcUpqZkIwd2ZjNVJEUm9yNDc5OXRpTi0yXzRCczFtUHhfMm54R0xIU2Y1dXE?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-18T05:02:31Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "83a1fac7182f",
-    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92cW5rc3ZoWVlGZ2xpVWhDM3Nzbng3aTBnVkstYlE4U1RVeWJmMm9TMnRBZ1c3aVpkeXBqZmd2NktFS05LSk1hTDVmOGRhOWVsZmxWZmZ2ckFPcEowNmJuVkdSakVaVDRwelh2dlNuU1N2aDk0bVZpMElYYWjSAYIBQVVfeXFMUDk5Zk5NWHptdllIZ05nbi11eUhkaFhaTWs5T1ZpcVBnZjlVVlBKbzI5N2pDZmVHc1VGWWFwZTdIMEkxU3RucUtGUl9BYWZwMDRuT1pPSlI4UHlSTXMxTXN1dkN2T0NfbWxwcmdiaXQyNzJtZ1Qxa3NYLV80WHBrYU9hZw?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-18T19:58:58Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "index"
+    ],
+    "why": "Index inclusion adds passive demand, a key driver for the share price.",
+    "screened": true
   }
 ]
