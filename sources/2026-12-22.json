@@ -151,84 +151,6 @@
     "screened": true
   },
   {
-    "id": "7fabe9a0f20d",
-    "title": "'An insane gamble': Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZU1CXzBwX0p4ckVlTENBaEIxNS1OUUFzV0JoZWJZTmM3TUl4Zjg1b0c1M0twYXRlUG0zUU4zcmk1LUREeDZRV0l1am9ZNWRkbjlrZGU1bkFPa0Nua21SbmpZdmhwSm5XQmtGWEhoQ2ZKWlNFYkFkdUoyNldSZWFrUHhlUXNOaWNy?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-22T11:17:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "489c2da82761",
-    "title": "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXJwek5aSlZfX1Q3ZGY1VFpSeEFKSjFrSS1VN3NUNWduMVh6U094VWE3VzVScWFDSmJ2M1R6SWJuX0ZYczlleXZ4X0lzWGNmM0VQV1JUTk5Pczh1RWdrZnM4bGlTanhqR2FESmpxNTVIcTAtMTN4YmhyeTg3Nm9mQS1UWFNuVEhIMUlpUmNybUVaTEJvMnVnWmdYZnhMc255Sll4Tkt0azRRdF9ZU2wxY2tjaExxZ1FpRXU3d25QLUVCZw?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-22T12:00:12Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "bfd85b8583f3",
-    "title": "Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today’s Market",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-22T21:36:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "9355d8b49e73",
-    "title": "Timothée Chalamet’s SNL AI plea draws fire from Winklevoss twins, Musk over Anthropic",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNek9teS0xMWxRMV8zMXlwcWxvdFY1LUxzdVFvbGZVUFEtR2YyLWFoTUJTTmxmTlhFNFJJd3hLMGlxYWN4UkZKWjN4aW5oZVhOSEhlVGphWENENG14Q2N6RlM2UkxCc2JaR0VWaE1lOXNRSFNMbUlsTDQyYWg5WURkSkFpM1hFRFgwZ3J3TXBVS0pnLWNVa0RicG1GU2R4MExCeE9R?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-22T14:51:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "412371b6e0e5",
-    "title": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbnNGUW14b2c5RmZ2MG0tWUhiQnZmOXpjdXpBdEJnUDFuQi1NSTVUX0VMRGpZUExGTldKWV83ZVRVc01XQ0FDTnZHN0RJd3B0VlMxWFRDT3p3TnB4OWdhVzhNaTNNa20yUjFmRjBLdDFPWHAtU1RvLVZNMDZRMGkzSDVjd1RfbHQ3dXlXWEU2WDI1dzItVHFGODJCZmpINWdqOVp1VEJFcXExaVBFajljQi1rU3RGUQ?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-22T19:56:08Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d50fb8ace3d3",
-    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-22T23:17:58Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
     "id": "8e715f9db97b",
     "title": "Watch Wedbush Sees Long-Term Opportunity for Anthropic Shares",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGl5YnQ4RXJuLUJlYkRGakZtZ1YyanB2YlBPSEZSNXlKQThySHZ2RnQ3Y2FEaW9kUWVNdDcwNUJuUGp6N283MGd3OHFqRUhZSzN1MnZiVFhSRUNzZDV3UFZBY0Z1WnRkRU1RZXVySnlrQWN6TXNGamJnNktLZFFlemZmME41Y0xuc1licW5pdUQwcHc0Tm5pX0YzelBIelR3QThzYndaVUJfdTgwZzRR?oc=5",
@@ -237,9 +159,11 @@
     "tier": 1,
     "published": "2026-12-22T00:00:00Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "A bullish Wedbush view could support a higher valuation multiple for ANT.",
+    "screened": true
   },
   {
     "id": "12e0cc8d7817",
@@ -250,22 +174,11 @@
     "tier": 2,
     "published": "2026-12-22T13:12:16Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "5641f3e0bf97",
-    "title": "Nvidia, Anthropic, Stock Market | December 22 Barron's Daily",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORW1VZGcydzdNYTlqdzJoSFNtU25EQVNidG1sZTFqanRfT29ib2dZUjU0SEw3SlpyNHd1UEs5VDNJTDItUzBkREctRmR3alpydzJ2YmxBWURCeG5YUFlyMUNnd1YzZE1sekxpWGlqUkFhWk5HT0NWSng2SHRHb3NNMA?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-22T12:48:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "analyst"
+    ],
+    "why": "Analyst ratings on ANT can shift the valuation multiple investors are willing to pay.",
+    "screened": true
   },
   {
     "id": "b1f588147a8b",
@@ -276,125 +189,10 @@
     "tier": 2,
     "published": "2026-12-22T19:11:52Z",
     "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "a9f709b279ef",
-    "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3RUUS1HR0dLUGZwQWg4QjBNUWk4Vy1fTjJQeVQ2a05xeWtMNXFtS1ZwSVpfc1lsUTJ6UTJvVWJhMy1vRVRYaWhfUEpMZTd4X00tbFhIS2k4bklmdVdyT1A3eG9mUVpfZnh0dDZScDVkWk0tWV94aVlWUGMzYXNqYk9CRVNHWmdxbU1tSUVOc05Na0tJREVmb3dwcGhHRFh2ckROUG1yOFHSAa4BQVVfeXFMUFNQd19fUENTVTZ6c0lTaHdrX3BEaWtiUEdUMmtCSmtVZXFmNWRMOFFEeGtieTJaX202Nl9tSmkyNEp3dmRyMmJKNDdONHg3Rzk5VnU4QWRxb003QXlqVFBSSk12dEZVRVdmbmRwQzcwTnU0djdZSE5MX3Q4c1V6NEVnM19PVUdlTy1mNWNpYTJLVzl1OGpUaHNjUF8tTzh2UFhRZXk1cWs0SDhWWDVn?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-22T23:56:51Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "d975e5e769b9",
-    "title": "Why the AI boom’s biggest risk is the one we can’t see",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORHlWVzg3Qnkwa1Etem9XMnFyM2JiWThseFk4X1JRSlRuREZZT3RNbTdQOXBjZTRrdGc1V2RWSXliNmZTTENMQXpWN1NLOUF6cE5scEw1amJBMjZjYWVSbllRSl9wQkFNZVRxUEJUWXdZU3dGUmpCTXdMelFMbzE3UktVX1VzaEhjeWtNSGQ2cVNxUUYwanhsbGxKbllDRTRfU3Zr?oc=5",
-    "outlet": "Fortune",
-    "domain": "fortune.com",
-    "tier": 2,
-    "published": "2026-12-22T11:40:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "88b405ca52cb",
-    "title": "It’s Hard to See Where Congress Is Going With AI Policy",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUZkaXZFSDYxcWZaUWNGZHFpMTlkRlA2N2RSaXFZa0dPd2Y4MFVqLUFRUFFiWjVGdUpaaXcwai1IaEpEaU04R0l0YnVfTXBPY1FqZDVYZWZ6NnlBTWFSa19RbFNaSjJQN1RsVnByeHRnNFJjSEJQWjNBQUlxM3VNelRsajJyQ3k0R0RGRVBsNWZXUnUyYk04RF81QWpvX2o1cWdtMll3dTQ2NU8zSkE?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-22T08:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "6ea3aab1c427",
-    "title": "Four investing themes emerging on Wall Street for 2027",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DN0Y0RGZTbE50TnVRTU1la0tUeWQyWDlwS3RuOFdmQXJUcjJjZzFwS0VaWEg2UEluWjJfVWFWQWtFcUtDVlk3OWhiX19fWFE3WjgzM1pOUGRqSmM5cGRaaHRqVzM2MDhrRTAxaGNEcDdBVTdHUzU5enBB0gF_QVVfeXFMT08wYUllRW8wZ3VlQ3lMM09lcGFpV3FVMlA3dUZHb3p6Vm9BTk9IRUQzMUtJdzNPRm0tSFJFWEV1LTNLU1dqQUpCeWRCdUpLTGZxOXpUR3VSZ1g2dS04LTZFdXdPR05QT19Qc1NHUm9mWDFZM19hSkNnZlA2WXZwVQ?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-22T12:39:55Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "7565d0270547",
-    "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUmZFSjZxM0tTejlHQ3dGVy1ienI3eV9POXp0Smk5TE54aHI5TDFwSDVtN0l0TW5qOTZCeVlZVV9LRlY2UGVVOC1yMVFMVUU1SFRXMnBSNEs2VEN4NXZMcW5JZ05DUjZlUVY2am1WOEVtMWkwZXFlOXBVU1VyTTlWWmZSTFB2VFZOTmNZTVdFSHl5dkNNbkIxSXpkYm85RTVhRTVYaFQzemVLbDFVa0VGaHRxUHVTdEhXTTFj?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-22T22:00:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "2ec88ee299f5",
-    "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV1VHdpeGF1ZWhxR2hvRUVpRG8zMTNDTWgxQlEyN2pBM0NxSDEzMFdSUnlzQkM1SjlzLXlkV3hiUmJUZW4welczR3NvTkVwVEFJV2thVFNaWEJSZ2dNMkR4LUVrY2tXcTZUakh6VmJNSG1SelZGdmctX2NDYlBIUklyUlhyZTlMSWVzZXpDOERGNjBpNlZqTl9IbnFfOG55dFlMVlpLaktQcm1PbWkwaE9R?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-22T21:25:43Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "c5ac00eee9e4",
-    "title": "Stocks Weighed Down by US Crackdown on China Access to AI Chips",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeEhXaVhHWGJqdnl4aVc1MC1jbm1CUjJtSHpFUFhpZ0hERTFzOWdYbnJCcGxya0lhZ0U1SFJSN1gtMlk3dGc3cWVwUTloVFJtSTJ3Y1hvTVBVdGhXT3ZqclpYYkxoRWNMOVJKbXZJTVI1NEFaMFo3LW1GbXJJS1NnSkZkOWRjb0drb19wTTQxcjZBOXJvTXB3NVUxaWxRWVNxNUViX2FWSVc5OC1XM1lQU0VHUFRIdEVJ?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-22T21:33:52Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "76f8f7f7a861",
-    "title": "AI firms seek to shape US rules before Democrats take control of Congress",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
-    "outlet": "Reuters",
-    "domain": "reuters.com",
-    "tier": 2,
-    "published": "2026-12-22T18:10:15Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "3aa15d927590",
-    "title": "Nobel Prize Winner Demands UK Start Taxing AI to Save Jobs",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaDdabjRGTjUyeTVFYzQxT2Q4dnVhOTM4bVdDYXlnMVNQOTk3YlNTTnN3b1JzeF93emJ2cUNZaG9QWG5OY19NNXZCdGhFZklzWmNNSjl3b196aDhVTHVXY0pySG5aNHJMekR4SGtDSzVNZlRiY0hLdU54THJBTWdHaEJGMDRlTmdFWklNMUVnZ2RsbGpCZkhSQU91cElqS3RuWnNjZzdab1dqMUg0X3J5R3J5ZFJkQQ?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-22T13:37:47Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "tags": [
+      "product"
+    ],
+    "why": "New models could support revenue expectations, but the safety debate adds regulatory risk.",
+    "screened": true
   }
 ]
