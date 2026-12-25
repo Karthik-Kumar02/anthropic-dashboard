@@ -29,5 +29,31 @@
     ],
     "why": "Cutting off model-training customers could trim API revenue, though it limits rivals copying Claude.",
     "screened": true
+  },
+  {
+    "id": "89bc3ba3280d",
+    "title": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYbFFOMDdaSFJVcFd0dEthM1dNZFMtVEtsc3NvUUVZN2N6VllLUDFVMnBzRHkzUzcxNzZvZ2pRb1BTZ3VqYjNqcFNQU1dsOENxRXBDekxKQjQ0aXZtYmQ1cGlkei1OZUo3NlM3Qk1IOHpFa3BUWEU0Z1FYNnp6dw?oc=5",
+    "outlet": "WSJ",
+    "domain": "wsj.com",
+    "tier": 1,
+    "published": "2026-12-20T10:30:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "35bf58d2327f",
+    "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5",
+    "outlet": "Financial Times",
+    "domain": "ft.com",
+    "tier": 2,
+    "published": "2026-12-20T11:00:01Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]
