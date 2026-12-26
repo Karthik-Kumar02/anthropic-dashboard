@@ -1,18 +1,5 @@
 [
   {
-    "id": "9b601ffd5f69",
-    "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZkdFN5YXZkWFhxdGJ6eEdKMFZqczBFb2Y4WWdpMVdiTk5Cc0FKaEtfUnJDQ1RTTHJyU3ZfdWh6Nm96ZjNIdF9UR2FNZm85NVVvcWxOR0NkNG5DWGQtRURXYmhZRnRnVFFnZmd6ZWhFQl9VU3VhVzhVNnJIT25VWWZseHlKRDZMbkZtcVBqakoxVTNTaXpiWGdLd3RzM3A3a3FJVU1haDVicXZCV1J2bW1vdk5ya2pFcnNNaUxFNTE1bERtanFnOEdiQQ?oc=5",
-    "outlet": "CNBC",
-    "domain": "cnbc.com",
-    "tier": 2,
-    "published": "2026-12-24T00:32:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
     "id": "3605dd6aee5e",
     "title": "Anthropic Workers Can’t Keep Up With the AI They Are Building",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTnRRS2RrcjlGZ3B3aUNyUnJzWFVRU0U1UTk4eDh2Q1FoUFhWTHAtbGNsbkJwMEdsODY2blM2VzJfYk43Zkl4Y1RSVG1GeVRoeEFPTHdQQjhHb3ZjU2FXYzFPNVRqeEFwNWdXenZMR21jUXdZUU1XWW9HY01SQXNtZ1lSTUZWemZRdlZOQy1sWGpoWlp4V0VMNU1teW1kaEVVNFF1U0xyTy1JQlU?oc=5",
@@ -21,73 +8,10 @@
     "tier": 1,
     "published": "2026-12-24T13:03:00Z",
     "snippet": "",
-    "tags": [],
+    "tags": [
+      "leadership"
+    ],
     "why": "",
-    "screened": false
-  },
-  {
-    "id": "accc368ac754",
-    "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
-    "outlet": "Bloomberg",
-    "domain": "bloomberg.com",
-    "tier": 1,
-    "published": "2026-12-24T17:10:03Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "36eb466d31ae",
-    "title": "A Year of Historic IPOs Masks a Shrinking Pool of Public Companies",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbVNZQUFsamcyVmd2N0tDaG9tbnFNNjlEdzlxUTRvYUduYk9TekhiOU05UV9tUGRHSTI0aW5rUUlxTkp3TXFNUE1VMUJISFdOaHJxSnhQeVhVMWdKeEpsUmZiMWY2UEpxdXozSmcyZC05OHFwNjRsLXNvTUpoaXdmcXZSQUpNRi16QkdwSVNnRUxxZzZSQjNCMlJkMTJIVUE5bmVBRkoyZUhvUEYzY0tJ?oc=5",
-    "outlet": "WSJ",
-    "domain": "wsj.com",
-    "tier": 1,
-    "published": "2026-12-24T10:30:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "64458b131495",
-    "title": "The SpaceX moonshot | FT Film",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94UVBDVGhiZ0JOTFc0VEJucFh1T0hPMDMyaFRQWERYR3NGRWhYSjcwci0wNTBaYXV1bEpFaE5mNE96UmJkdE01RVJkbmF3MDI0UGtoWTNvTlJRRXFpU0RSYkltczMtd29KZ0NGaHJ3?oc=5",
-    "outlet": "Financial Times",
-    "domain": "ft.com",
-    "tier": 2,
-    "published": "2026-12-24T05:01:52Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "661df4f54563",
-    "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa3VUeGFHVE5FVG9HVUlYTkVoMjQydlctUG9VcVltQnFvZUpOQ2R5NlYxM3dQQUdMYlZyc1pUN096bi0zZG9uT1lqSzd4VmQ3MTdxSzdFSHMwRXJ1MkNtUnp5TmhIbTRXcEZuVFZLZ1VEeVdEb29QUjk4NjRESTdfN0tjcGJqamxmSFdfMjJfa3pyazJxbWQycHZKdW9NcEdtX1lrdk5WWVN0QmpHc2Zrb2k5V0pnbUJnNy1XdUdvM2xSajVZMHQzWXVR?oc=5",
-    "outlet": "MarketWatch",
-    "domain": "marketwatch.com",
-    "tier": 2,
-    "published": "2026-12-24T13:05:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
-  },
-  {
-    "id": "96383c7ba0b2",
-    "title": "Nvidia, Robinhood, MP Materials, Fed and Futures",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNlIzTHhzMzYtRzU5REV5LU1nY0g2ZGR5N281VFJuMjVVWk12cXZUSjdiVGhrOWstcG11X0xJMndWWVc0bTcydFVrWWpqdXFFSWJCYlJFeDBEREhXT1hGbDZJYW5UZkI1NWk2SXlHOFFYR3dkSVBvUzVQX2RTTmx0MQ?oc=5",
-    "outlet": "Barron's",
-    "domain": "barrons.com",
-    "tier": 2,
-    "published": "2026-12-24T13:01:00Z",
-    "snippet": "",
-    "tags": [],
-    "why": "",
-    "screened": false
+    "screened": true
   }
 ]
