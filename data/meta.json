@@ -1,10 +1,10 @@
 {
-  "last_sweep": "2026-12-27T06:44:43Z",
-  "news": "failed",
-  "new_articles": 0,
+  "last_sweep": "2026-12-28T07:35:00Z",
+  "news": "ok",
+  "new_articles": 66,
   "price": "ok",
   "price_source": "yahoo",
-  "screen": "ok",
+  "screen": "pending",
   "screened_at": "2026-12-27",
   "screened_articles": 60
 }
