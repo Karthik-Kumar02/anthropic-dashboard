@@ -43,5 +43,57 @@
     ],
     "why": "Court evidence on lowered safety standards adds legal and reputational risk for Anthropic.",
     "screened": true
+  },
+  {
+    "id": "88ff12d74d6e",
+    "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVnBlOFp5TkNUTHktQXFSYXVicnNZODVoM1FXc3ZpVzBWSHBBYkRpSzdfZnFmdTdPcVozSWsxaXFETWNLUDVoM2x2blJVa3ZtVS1Udjc4NnRFZ3RHeG1kNTM2U05mUk95b3VubnJVdEJuRzhUellhNlNVbGZXb2xpeXA4SlY3TWJrY2h0YzA0Yjk4ZTltNThJNUNjYkRhSDNNbzhqRWszTzhBcHNwTTc1NzBHRkwyenY5bG0xZ3lvQ2M?oc=5",
+    "outlet": "CNBC",
+    "domain": "cnbc.com",
+    "tier": 2,
+    "published": "2026-12-28T16:35:16Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "3bad0ba5f772",
+    "title": "OpenAI’s rocky road to IPO",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazk2SDZhRG8wclJHRlFPbzRNc1ZKaVBkdHRLaFVTMXFjdUlXZHBjSlVOUG5GN21MdlRKd0Q5VTlvUGczV2x6Zk5HWFZfbGFQSV9IWHRaZFhrUS1YejltM3F3dER6TzVDcnlhNVJWMS1TcU5HOHJSWHdtTFVMVi1QdnhqU0c?oc=5",
+    "outlet": "Financial Times",
+    "domain": "ft.com",
+    "tier": 2,
+    "published": "2026-12-28T05:01:44Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "9299b6b74811",
+    "title": "AI is so eager to please that chatbots will abandon life-saving medical advice when users push back",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQndnN0pIZ05MVl93dEVJTnlNb3dJaTVLNzZJMWpYeXFwSXFfZXVYNVUtWkxBWEN6NzBWcUFqVzI0cFpnLTk5R1dRUmFpRVcyWmhWVmtRV2IxSG1NZ09SQkZpN2VCUndTMVhZMWRiTDRQMUdUUmVLZko4WUJEOEpQTnlGVGg3elhncDJuZ0FjR1VEaXFLN0hReUhJUzduam1YMUZRaVRuWFNNcGE1OFhkZXBtOTFLRGc?oc=5",
+    "outlet": "Fortune",
+    "domain": "fortune.com",
+    "tier": 2,
+    "published": "2026-12-28T21:59:00Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
+  },
+  {
+    "id": "04b7354b987b",
+    "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+    "outlet": "Reuters",
+    "domain": "reuters.com",
+    "tier": 2,
+    "published": "2026-12-28T10:10:57Z",
+    "snippet": "",
+    "tags": [],
+    "why": "",
+    "screened": false
   }
 ]
