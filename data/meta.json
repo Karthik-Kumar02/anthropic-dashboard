@@ -4,7 +4,7 @@
   "new_articles": 81,
   "price": "ok",
   "price_source": "yahoo",
-  "screen": "pending",
-  "screened_at": "2027-01-01",
-  "screened_articles": 83
+  "screen": "ok",
+  "screened_at": "2027-01-02",
+  "screened_articles": 81
 }
